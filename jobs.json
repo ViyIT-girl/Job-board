@@ -1,30 +1,32 @@
 {
  "schema": 1,
- "updated": "2026-11-27T15:43:00.847158+00:00",
+ "updated": "2026-11-28T14:39:03.240034+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 102,
+   "raw": 96,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 24,
+   "raw": 18,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 179,
+   "raw": 178,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
-   "status": "ok",
-   "raw": 703,
-   "errors": [],
+   "status": "partial",
+   "raw": 699,
+   "errors": [
+    "404"
+   ],
    "invalid": 0
   },
   "Lever": {
@@ -35,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 279,
+   "raw": 278,
    "errors": [],
    "invalid": 0
   },
@@ -50,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 458,
+   "raw": 507,
    "errors": [],
    "invalid": 0
   },
@@ -62,7 +64,7 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 45,
+   "raw": 128,
    "errors": [],
    "invalid": 0
   },
@@ -116,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2349,
-  "kept": 58
+  "raw": 2463,
+  "kept": 55
  },
  "jobs": [
   {
@@ -202,6 +204,46 @@
   },
   {
    "source": "WeWorkRemotely",
+   "title": "Senior Digital Project Manager",
+   "company": "AirVu Media",
+   "url": "https://weworkremotely.com/remote-jobs/airvu-media-senior-digital-project-manager",
+   "location": "Africa Only",
+   "desc": " \n\n \n   Headquarters:  Cape Town, Western Cape, South Africa\n      URL:   https://airvumedia.com \n \n\n The Senior Digital Project Manager takes ownership of website projects from discovery and planning through design, development, launch and ongoing support.  Working closely with our CTO, designers, ",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Africa Only"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-11-28",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Senior Partner Operations Manager",
+   "company": "Fivetran ",
+   "url": "https://weworkremotely.com/remote-jobs/fivetran-senior-partner-operations-manager",
+   "location": "Anywhere in the World",
+   "desc": "\n\n \n   Headquarters:  Remote, Texas, United States, AMER\n \n\n  From Fivetran\u2019s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineeri",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-11-28",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "WeWorkRemotely",
    "title": "Data Strategy Operations Manager",
    "company": "Abnormal",
    "url": "https://weworkremotely.com/remote-jobs/abnormal-data-strategy-operations-manager",
@@ -219,6 +261,26 @@
    "salary_hint": false,
    "posted": "2026-11-27",
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Executive Assistant 3",
+   "company": "Twilio",
+   "url": "https://weworkremotely.com/remote-jobs/twilio-executive-assistant-3",
+   "location": "Anywhere in the World",
+   "desc": "\n\n \n   Headquarters:  Remote - Colombia\n \n\n   Who we are   \n At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to  hundreds of thousands of businesses  and empower millions of developers worldwide to craft personalized customer ",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-11-27",
+   "first_seen": "2026-11-28"
   },
   {
    "source": "Workable",
@@ -239,6 +301,26 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-27",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Commercial Credit Operations Manager",
+   "company": "Stripe",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-commercial-credit-operations-manager",
+   "location": "Anywhere in the World",
+   "desc": "\n\n \n   Headquarters:  Chicago, Atlanta, US-Remote, Toronto \n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their reve",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-11-26",
    "first_seen": "2026-11-27"
   },
   {
@@ -511,29 +593,6 @@
   },
   {
    "source": "WeWorkRemotely",
-   "title": "Commercial Credit Operations Manager",
-   "company": "Stripe",
-   "url": "https://weworkremotely.com/remote-jobs/stripe-commercial-credit-operations-manager",
-   "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Chicago, Atlanta, US-Remote, Toronto \n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their reve",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [
-    "Location: Anywhere in the World",
-    "Sources disagree about eligibility"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [
-    "Jobicy"
-   ],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "WeWorkRemotely",
    "title": "Executive Assistant",
    "company": "Mercury",
    "url": "https://weworkremotely.com/remote-jobs/mercury-executive-assistant",
@@ -639,9 +698,7 @@
    ],
    "conflict": false,
    "open": false,
-   "also_on": [
-    "RemoteOK"
-   ],
+   "also_on": [],
    "score": -1,
    "salary_hint": false,
    "posted": "2026-11-23",
@@ -871,6 +928,26 @@
   },
   {
    "source": "WeWorkRemotely",
+   "title": "Corporate & Integration Operations Associate",
+   "company": "3Y Health",
+   "url": "https://weworkremotely.com/remote-jobs/3y-health-corporate-integration-operations-associate",
+   "location": "Europe Only",
+   "desc": " \n\n \n   Headquarters:  Remote - Athens\n \n\n  Remote role based in Athens, covering mostly US East Coast hours (afternoons and evenings in Athens). Independent contractor engagement at $3,500\u2013$4,500 per month (USD), depending on experience. As a contractor, you\u2019ll invoice us monthly and handle your ow",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Europe Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-11-28",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "source": "WeWorkRemotely",
    "title": "Food Operations Manager",
    "company": "Foodsmart",
    "url": "https://weworkremotely.com/remote-jobs/foodsmart-food-operations-manager",
@@ -908,26 +985,6 @@
    "salary_hint": true,
    "posted": "2026-11-25",
    "first_seen": "2026-11-26"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Creative Operations Manager",
-   "company": "Toptal",
-   "url": "https://jobicy.com/jobs/156587-creative-operations-manager",
-   "location": "Canada",
-   "desc": " About Toptal \n Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue  and team members based around the globe , Toptal is the  world\u2019s largest fully remote workforce . \n We take the b",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Canada"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-23"
   },
   {
    "source": "Jobicy",
@@ -990,26 +1047,6 @@
    "first_seen": "2026-11-14"
   },
   {
-   "source": "Jobicy",
-   "title": "Demand Generation & Campaign Operations Manager",
-   "company": "Spotify",
-   "url": "https://jobicy.com/jobs/164518-demand-generation-campaign-operations-manager",
-   "location": "Sweden,  UK",
-   "desc": " The Platform team creates the technology that enables  Spotify  to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, tooling, frameworks, and capabilities n",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Sweden,  UK"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-27"
-  },
-  {
    "source": "WeWorkRemotely",
    "title": "Pursuit & Channel Operations Manager (R-20201)",
    "company": "Dun & Bradstreet",
@@ -1070,46 +1107,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "source": "Jobicy",
-   "title": "Business Operations Manager",
-   "company": "Motive",
-   "url": "https://jobicy.com/jobs/164401-business-operations-manager-3",
-   "location": "USA",
-   "desc": "  Who we are:  \n  Motive  empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Project Manager (Service Operations)",
-   "company": "Thumbtack",
-   "url": "https://jobicy.com/jobs/156993-project-manager-service-operations",
-   "location": "Philippines",
-   "desc": "  Thumbtack helps millions of people confidently care for their homes.  \n Thumbtack is the one app you need to take care of and improve your home \u2014 from personalized guidance to AI tools and a best-in-class hiring experience. Every day in every county of the U.S., people turn to Thumbtack to complet",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Philippines"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-25"
-  },
-  {
    "source": "RemoteOK",
    "title": "Real Estate Executive Assistant 21370",
    "company": "Wing Assistant",
@@ -1131,11 +1128,11 @@
   },
   {
    "source": "Jobicy",
-   "title": "Customer Experience Operations Manager",
-   "company": "MagicSchool AI",
-   "url": "https://jobicy.com/jobs/164076-customer-experience-operations-manager",
+   "title": "Project Manager",
+   "company": "Echodyne",
+   "url": "https://jobicy.com/jobs/156677-project-manager-6",
    "location": "USA",
-   "desc": "  WHO WE ARE:  MagicSchool is the premier generative AI platform for teachers. We're just over 2 years old, and more than 7 million teachers from all over the world have joined our platform. Join a top team at a fast growing company that is working towards real social impact. Make an account and try",
+   "desc": " \n Radar Reinvented. \n \n Echodyne offers the world\u2019s first compact solid-state true beam-steering radar for a wide range of industries and applications. Our high-performance radars work in all weather and are designed for autonomous vehicles, uncrewed aircraft   drones, and security of borders, crit",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -1146,28 +1143,8 @@
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Campaign Strategy & Operations Manager",
-   "company": "Stripe",
-   "url": "https://jobicy.com/jobs/163665-campaign-strategy-operations-manager-2",
-   "location": "USA",
-   "desc": " Who we are \n About  Stripe  \n Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world's largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to incre",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-21",
-   "first_seen": "2026-11-23"
+   "posted": "2026-11-23",
+   "first_seen": "2026-11-28"
   },
   {
    "source": "WeWorkRemotely",
@@ -1189,47 +1166,6 @@
    "salary_hint": false,
    "posted": "2026-11-20",
    "first_seen": "2026-11-21"
-  },
-  {
-   "source": "Jobicy",
-   "title": "GPU Compute Partnerships & Commercial Operations Manager",
-   "company": "Nebius",
-   "url": "https://jobicy.com/jobs/163605-gpu-compute-partnerships-commercial-operations-manager",
-   "location": "USA",
-   "desc": "  About  Nebius :  \n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Description: \u2019re welcome to work remotely from the United States . Your responsibiliti",
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-20",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "Jobicy",
-   "title": "3PL Operations Manager",
-   "company": "Nebius",
-   "url": "https://jobicy.com/jobs/163561-3pl-operations-manager-2",
-   "location": "Europe",
-   "desc": "  About  Nebius :  \n Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Europe"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-20",
-   "first_seen": "2026-11-23"
   },
   {
    "source": "WeWorkRemotely",
