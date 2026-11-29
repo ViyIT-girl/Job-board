@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-28T14:39:03.240034+00:00",
+ "updated": "2026-11-29T14:39:53.302899+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,19 +11,19 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 18,
+   "raw": 21,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 178,
+   "raw": 176,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 699,
+   "raw": 700,
    "errors": [
     "404"
    ],
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 507,
+   "raw": 538,
    "errors": [],
    "invalid": 0
   },
@@ -64,7 +64,7 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 128,
+   "raw": 147,
    "errors": [],
    "invalid": 0
   },
@@ -118,7 +118,7 @@
   }
  },
  "stats": {
-  "raw": 2463,
+  "raw": 2515,
   "kept": 55
  },
  "jobs": [
@@ -927,6 +927,26 @@
    "first_seen": "2026-11-13"
   },
   {
+   "source": "Jobicy",
+   "title": "Executive Assistant - C-suite",
+   "company": "Rithum",
+   "url": "https://jobicy.com/jobs/164825-executive-assistant-c-suite",
+   "location": "USA",
+   "desc": "  Rithum \u2122 is the world\u2019s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimize operations across channels, sca",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-29"
+  },
+  {
    "source": "WeWorkRemotely",
    "title": "Corporate & Integration Operations Associate",
    "company": "3Y Health",
@@ -985,26 +1005,6 @@
    "salary_hint": true,
    "posted": "2026-11-25",
    "first_seen": "2026-11-26"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Customer Onboarding Operations Manager",
-   "company": "Dandy",
-   "url": "https://jobicy.com/jobs/163828-customer-onboarding-operations-manager-2",
-   "location": "Mexico",
-   "desc": "  Dandy  is transforming the massive and antiquated dental industry\u2014an industry worth over $400B. Backed by some of the world\u2019s leading venture capital firms, we\u2019re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach glob",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Mexico"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-11-22",
-   "first_seen": "2026-11-23"
   },
   {
    "source": "WeWorkRemotely",
