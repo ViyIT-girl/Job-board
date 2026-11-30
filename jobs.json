@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-11-29T14:39:53.302899+00:00",
+ "updated": "2026-11-30T17:36:36.834241+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 96,
+   "raw": 90,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 21,
+   "raw": 33,
    "errors": [],
    "invalid": 0
   },
@@ -23,7 +23,7 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 700,
+   "raw": 705,
    "errors": [
     "404"
    ],
@@ -31,13 +31,13 @@
   },
   "Lever": {
    "status": "ok",
-   "raw": 43,
+   "raw": 45,
    "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 278,
+   "raw": 272,
    "errors": [],
    "invalid": 0
   },
@@ -52,25 +52,25 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 538,
+   "raw": 558,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 38,
+   "raw": 39,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 147,
+   "raw": 152,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 439,
+   "raw": 440,
    "errors": [],
    "invalid": 0
   },
@@ -82,7 +82,7 @@
   },
   "HackerNews": {
    "status": "ok",
-   "raw": 2,
+   "raw": 1,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2515,
-  "kept": 55
+  "raw": 2548,
+  "kept": 56
  },
  "jobs": [
   {
@@ -141,6 +141,26 @@
    "salary_hint": true,
    "posted": "2026-11-24",
    "first_seen": "2026-11-24"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Senior Provider Operations Manager",
+   "company": "Maven Clinic",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager",
+   "location": "Anywhere in the World",
+   "desc": "\n\n \n   Headquarters:  New York, NY; Remote, US (Hub cities)\n \n\n  Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 3,
+   "salary_hint": true,
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-30"
   },
   {
    "source": "WeWorkRemotely",
@@ -201,6 +221,26 @@
    "salary_hint": true,
    "posted": "2026-11-02",
    "first_seen": "2026-11-10"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Fraud Operations Manager",
+   "company": "Stripe",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager",
+   "location": "Anywhere in the World",
+   "desc": "\n\n \n   Headquarters:  US-Remote\n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new busi",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-30"
   },
   {
    "source": "WeWorkRemotely",
@@ -382,27 +422,6 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-25",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "Ashby",
-   "title": "Virtual Assistant",
-   "company": "Scale%20Army%20Careers",
-   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/003e0509-13fe-42cd-9a1f-73e4b46b8ead",
-   "location": "Remote Egypt",
-   "desc": "This role is open to candidates based in LATAM, Africa, and Eastern Europe. Please note that as this role supports U.S.-based clients, candidates must be available to work during U.S. business hours aligned with the client\u2019s time zone.\n\n\u00a0\n\nOur client is seeking administrative and operational support",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Description: This role is open to candidates based in LATAM, Africa, and Eastern Europe. Ple",
-    "Location lists only: Remote Egypt"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-24",
    "first_seen": "2026-11-25"
   },
   {
@@ -685,6 +704,26 @@
    "first_seen": "2026-11-20"
   },
   {
+   "source": "Lever",
+   "title": "Sales & Marketing Project Coordinator",
+   "company": "assist-world",
+   "url": "https://jobs.lever.co/assist-world/e7c5a4d9-c10f-4d42-b17d-b61ebe991d7d",
+   "location": "Philippines",
+   "desc": "We're looking for a highly organised, creative and tech-savvy Sales & Marketing Project Coordinator to join a small, established residential construction company specialising in highend custom homes and renovations.\n\u00a0\nThis is a varied, hands-on role combining digital marketing, social media manageme",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Philippines"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
    "source": "Greenhouse",
    "title": "Senior Executive Assistant, Office of the CRO (EST / CST)",
    "company": "gitlab",
@@ -907,26 +946,6 @@
    "first_seen": "2026-11-24"
   },
   {
-   "source": "Lever",
-   "title": "Virtual Executive Assistant & Content Strategist",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/871d7c4b-6525-4440-9535-b169538531da",
-   "location": "South Africa",
-   "desc": "Company Overview\nAn established coaching and creative business based in the US led by a performing musician, college professor, and coach with a background in mental health and music. The founder has developed a unique method that explores the relationship between voice and trauma, offering private ",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: South Africa"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-10-30",
-   "first_seen": "2026-11-13"
-  },
-  {
    "source": "Jobicy",
    "title": "Executive Assistant - C-suite",
    "company": "Rithum",
@@ -1048,6 +1067,46 @@
   },
   {
    "source": "WeWorkRemotely",
+   "title": "Sr Project Manager",
+   "company": "EVERSANA",
+   "url": "https://weworkremotely.com/remote-jobs/eversana-sr-project-manager",
+   "location": "USA Only",
+   "desc": "\n\n \n   Headquarters:  Chicago, IL, United States\n \n\n Company Description  EVERSANA INTOUCH\u00ae\u202fis a global, full-service marketing agency network serving the life sciences industry, and is the first \u2013 and only \u2013 agency network to be part of a fully integrated commercialization platform through EVERSANA",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Project Manager, Quantitative (Remote)",
+   "company": "M3USA",
+   "url": "https://weworkremotely.com/remote-jobs/m3usa-project-manager-quantitative-remote",
+   "location": "USA Only",
+   "desc": "\n\n \n   Headquarters:  Fort Washington, PA, United States\n \n\n Company Description  M3 USA is at the forefront of healthcare innovation, offering digital solutions across healthcare, life sciences, pharmaceuticals, and more. Since our inception in 2000, we\u2019ve seen remarkable growth, fueled by our miss",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-11-29",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "source": "WeWorkRemotely",
    "title": "Pursuit & Channel Operations Manager (R-20201)",
    "company": "Dun & Bradstreet",
    "url": "https://weworkremotely.com/remote-jobs/dun-bradstreet-pursuit-channel-operations-manager-r-20201",
@@ -1127,26 +1186,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "source": "Jobicy",
-   "title": "Project Manager",
-   "company": "Echodyne",
-   "url": "https://jobicy.com/jobs/156677-project-manager-6",
-   "location": "USA",
-   "desc": " \n Radar Reinvented. \n \n Echodyne offers the world\u2019s first compact solid-state true beam-steering radar for a wide range of industries and applications. Our high-performance radars work in all weather and are designed for autonomous vehicles, uncrewed aircraft   drones, and security of borders, crit",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-28"
-  },
-  {
    "source": "WeWorkRemotely",
    "title": "Part-Time HUBZone Business Operations & Support Specialist",
    "company": "Global Dimensions, LLC",
@@ -1199,26 +1238,6 @@
    "evidence": [
     "Description: a. You will work remotely from the Philippines, partnering with auction",
     "Location lists only: Asia Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-11",
-   "first_seen": "2026-11-14"
-  },
-  {
-   "source": "HackerNews",
-   "title": "Senior Technical Project Manager (Full Stack)",
-   "company": "RAIDS AI",
-   "url": "https://news.ycombinator.com/item?id=50451710",
-   "location": "REMOTE | Python, Django, FastAPI, React, TypeScript",
-   "desc": "RAIDS AI | Senior Technical Project Manager (Full Stack) | REMOTE | Python, Django, FastAPI, React, TypeScript RAIDS AI is a Cyprus-based AI runtime monitoring and assurance company. We're looking for a hands-on engineering leader to manage a small team of full-stack developers and AI researchers wh",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: REMOTE | Python, Django, FastAPI, React, TypeScript"
    ],
    "conflict": false,
    "open": false,
