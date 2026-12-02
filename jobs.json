@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-11-30T17:36:36.834241+00:00",
+ "updated": "2026-12-02T00:35:25.374095+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 90,
+   "raw": 96,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 33,
+   "raw": 18,
    "errors": [],
    "invalid": 0
   },
@@ -23,7 +23,7 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 705,
+   "raw": 708,
    "errors": [
     "404"
    ],
@@ -31,13 +31,13 @@
   },
   "Lever": {
    "status": "ok",
-   "raw": 45,
+   "raw": 46,
    "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 272,
+   "raw": 263,
    "errors": [],
    "invalid": 0
   },
@@ -52,25 +52,25 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 558,
+   "raw": 604,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 39,
+   "raw": 68,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 152,
+   "raw": 157,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 440,
+   "raw": 436,
    "errors": [],
    "invalid": 0
   },
@@ -81,8 +81,8 @@
    "invalid": 0
   },
   "HackerNews": {
-   "status": "ok",
-   "raw": 1,
+   "status": "empty",
+   "raw": 0,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2548,
-  "kept": 56
+  "raw": 2609,
+  "kept": 69
  },
  "jobs": [
   {
@@ -384,26 +384,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "source": "WeWorkRemotely",
-   "title": "Executive Assistant",
-   "company": "LaunchDarkly",
-   "url": "https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant",
-   "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Remote - US\n \n\n  About the Job:  \n LaunchDarkly is seeking an Executive Assistant to partner closely with our Chief Revenue Officer and support the broader global Revenue organization as it scales. \n This role will help the CRO stay focused on the highest-priority work by manag",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-25"
-  },
-  {
    "source": "Workable",
    "title": "Operations Associate",
    "company": "pearltalent",
@@ -422,27 +402,6 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-25",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "Workable",
-   "title": "Remote Executive Assistant to the CEO",
-   "company": "pearltalent",
-   "url": "https://apply.workable.com/j/A512621C97",
-   "location": "Remote",
-   "desc": " Work From Anywhere in LATAM or the Philippines  Work Schedule: US Timezone (Flexible) \u2502 Overlap with US business hours, 40\u201350 hours per week    About Pearl Talent  Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients ",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Description: the top 1% of candidates from around the world and connects them with t",
-    "Description: Work From Anywhere in LATAM or the Philippines Work"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-24",
    "first_seen": "2026-11-25"
   },
   {
@@ -505,26 +464,6 @@
    "salary_hint": false,
    "posted": "2026-11-21",
    "first_seen": "2026-11-22"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Contract Operations Associate",
-   "company": "Elation Health",
-   "url": "https://weworkremotely.com/remote-jobs/elation-health-contract-operations-associate",
-   "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  US - Remote\n \n\n Our team is committed to enhancing physician and patient quality of life through Elation, a SaaS cloud-based clinical platform. Since inception, we've been focused on building a world-class technology solution that creates an experience of delight and ease for p",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-20"
   },
   {
    "source": "Ashby",
@@ -609,6 +548,175 @@
    "salary_hint": false,
    "posted": "2026-11-05",
    "first_seen": "2026-11-10"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Executive Assistant",
+   "company": "LaunchDarkly",
+   "url": "https://jobicy.com/jobs/165117-executive-assistant-5",
+   "location": "USA",
+   "desc": "  About the Job:  \n  LaunchDarkly  is seeking an Executive Assistant to partner closely with our Chief Revenue Officer and support the broader global Revenue organization as it scales. \n This role will help the CRO stay focused on the highest-priority work by managing their calendar, travel, meeting",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [
+    "Location lists only: USA",
+    "Sources disagree about eligibility"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [
+    "WeWorkRemotely"
+   ],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Himalayas",
+   "title": "CPT-11837 Executive & Operations Virtual Assistant",
+   "company": "20four7VA",
+   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
+   "location": "",
+   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Himalayas",
+   "title": "CPT-11691 Administrative & Client Communications Virtual Assistant",
+   "company": "20four7VA",
+   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11691-administrative-client-communications-virtual-assistant?utm_source=api",
+   "location": "",
+   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Himalayas",
+   "title": "CPT-11762 Medical Scribe & Charting Virtual Assistant",
+   "company": "20four7VA",
+   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11762-medical-scribe-charting-virtual-assistant?utm_source=api",
+   "location": "",
+   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Ashby",
+   "title": "Billing Operations Manager",
+   "company": "elevenlabs",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613",
+   "location": "Remote London",
+   "desc": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Remote London"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": true,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Himalayas",
+   "title": "CPT-11092 Bookkeeping & Administrative Support Virtual Assistant",
+   "company": "20four7VA",
+   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11092-bookkeeping-administrative-support-virtual-assistant?utm_source=api",
+   "location": "",
+   "desc": " \n  APPLICATION INSTRUCTIONS:  If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. Use any valid email address to log ",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Himalayas",
+   "title": "T-CPT-11654 Kajabi Website Development & Automation Virtual Assistant",
+   "company": "20four7VA",
+   "url": "https://himalayas.app/companies/20four7va/jobs/t-cpt-11654-kajabi-website-development-automation-virtual-assistant?utm_source=api",
+   "location": "",
+   "desc": " \n  APPLICATION INSTRUCTIONS:  If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -iss",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Himalayas",
+   "title": "CPT-11672 Social Media & Marketing Virtual Assistant",
+   "company": "20four7VA",
+   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11672-social-media-marketing-virtual-assistant?utm_source=api",
+   "location": "",
+   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Himalayas",
+   "title": "CPT-11767 Photoshop Graphic Design & Photo Production Virtual Assistant",
+   "company": "20four7VA",
+   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant?utm_source=api",
+   "location": "",
+   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "WeWorkRemotely",
@@ -1007,26 +1115,6 @@
   },
   {
    "source": "WeWorkRemotely",
-   "title": "Business Operations Manager",
-   "company": "Davies",
-   "url": "https://weworkremotely.com/remote-jobs/davies-business-operations-manager",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Home, West Virginia, United States\n      URL:   https://davies-group.com \n \n\n Business Operations Manager   Department:  Forensic Accounting   Employment Type:  Permanent - Full Time   Location:  Home United States   Compensation:  $92,800 - $139,200 / year    Description  MDD",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-11-25",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "WeWorkRemotely",
    "title": "Operations Manager, Community",
    "company": "Taste Labs",
    "url": "https://weworkremotely.com/remote-jobs/taste-labs-operations-manager-community",
@@ -1064,6 +1152,168 @@
    "salary_hint": true,
    "posted": "2026-11-06",
    "first_seen": "2026-11-14"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Project Manager (Oncology/Neurology)",
+   "company": "Ergomed",
+   "url": "https://weworkremotely.com/remote-jobs/ergomed-project-manager-oncology-neurology",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  Raleigh, NC, United States\n \n\n Company Description  Medicine moves forward here. So will you.   Ergomed is a specialist clinical research organization focused on rare disease and select oncology indications. We focus on the most complex trials, the studies where experience, ju",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Technical Project Manager \u2013 Technical Support, Eastern Time Zone (USA Remote)",
+   "company": "Turnitin, LLC",
+   "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-technical-project-manager-technical-support-eastern-time-zone-usa-remote",
+   "location": "USA Only",
+   "desc": "\n\n \n   Headquarters:  Washington, DC, United States\n \n\n Company Description  When you join Turnitin, you'll be welcomed into a company that is a recognized innovator in global education. For over 25 years, Turnitin has partnered with educators and institutions to develop learning integrity solutions",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only",
+    "Title suggests a region: Technical Project Manager \u2013 Technical Support, Eastern Time Zone (USA "
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Project Coordinator",
+   "company": "Anovia",
+   "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator",
+   "location": "Asia Only",
+   "desc": "\n\n \n   Headquarters:  India\n \n\n Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical suppor",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Asia Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Business Operations Associate",
+   "company": "BJAK",
+   "url": "https://jobicy.com/jobs/165269-business-operations-associate-2",
+   "location": "Singapore",
+   "desc": "  About  BJAK   \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. \n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. T",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Description: but candidates must be based in Singapore . We are hiring specifically for this market, so applica",
+    "Location lists only: Singapore"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Chief of Staff",
+   "company": "BJAK",
+   "url": "https://jobicy.com/jobs/165266-chief-of-staff-2",
+   "location": "Thailand",
+   "desc": "  About  BJAK   \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. \n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. T",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Thailand"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Associate Project Manager, Market Access Marketing",
+   "company": "Precision Medicine Group",
+   "url": "https://jobicy.com/jobs/165146-associate-project-manager-market-access-marketing",
+   "location": "USA",
+   "desc": " Do you believe the best ideas happen when people work together? We\u2019re looking for a Rhythm Coordinator who turns meetings into momentum and transforms diverse perspectives into shared success. If you love connecting dots, and people, this is your stage.  \n The  Associate Project Manager  oversees p",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-01",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Senior Project Manager, Market Research (Remote)",
+   "company": "M3USA",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-market-research-remote-m3usa-1138351",
+   "location": "US Only",
+   "desc": " Company Description  M3 USA is at the forefront of healthcare innovation, offering digital solutions across healthcare, life sciences, pharmaceuticals, and more. Since our inception in 2000, we\u00e2\u0080\u0099ve seen remarkable growth, fueled by our mission to utilize the internet for a healthier world and more",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Project Manager, Business Transformation",
+   "company": "Apryse",
+   "url": "https://weworkremotely.com/remote-jobs/apryse-project-manager-business-transformation",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  North Carolina\n \n\n  The Role:  \n \n \n  The Project Manager, Business Transformation is a hands-on execution leader responsible for driving assigned cross-functional transformation initiatives from planning through implementation, stabilization, and outcome validation.     \n \n \n",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "WeWorkRemotely",
