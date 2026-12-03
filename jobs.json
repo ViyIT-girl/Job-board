@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-02T00:35:25.374095+00:00",
+ "updated": "2026-12-03T05:47:04.362491+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,19 +11,19 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 18,
+   "raw": 13,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 176,
+   "raw": 161,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 708,
+   "raw": 709,
    "errors": [
     "404"
    ],
@@ -31,13 +31,13 @@
   },
   "Lever": {
    "status": "ok",
-   "raw": 46,
+   "raw": 47,
    "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 263,
+   "raw": 265,
    "errors": [],
    "invalid": 0
   },
@@ -52,31 +52,31 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 604,
+   "raw": 641,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 68,
+   "raw": 66,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 157,
+   "raw": 159,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 436,
+   "raw": 437,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 36,
+   "raw": 38,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2609,
-  "kept": 69
+  "raw": 2633,
+  "kept": 71
  },
  "jobs": [
   {
@@ -201,26 +201,6 @@
    "salary_hint": true,
    "posted": "2026-11-05",
    "first_seen": "2026-11-12"
-  },
-  {
-   "source": "Himalayas",
-   "title": "Virtual Assistant (Flex-Time) (Remote/Global)",
-   "company": "Motu Novu LLC",
-   "url": "https://himalayas.app/companies/motu-novu-llc/jobs/virtual-assistant-flex-remote-global?utm_source=api",
-   "location": "",
-   "desc": "  Basics    Type:  Independent Contractor  Schedule:  Flex-Time (5-15 hours/week)  Education:  Any  Work Experience : Any  Location:  Remote  Motu Novu seeks a virtual assistant fluent in American English who will work remotely as an independent contractor to support the firm\u2019s partners in several d",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Title: Virtual Assistant (Flex-Time) (Remote/Global)"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 3,
-   "salary_hint": true,
-   "posted": "2026-11-02",
-   "first_seen": "2026-11-10"
   },
   {
    "source": "WeWorkRemotely",
@@ -550,6 +530,45 @@
    "first_seen": "2026-11-10"
   },
   {
+   "source": "Greenhouse",
+   "title": "Project Manager - India (Gift City)",
+   "company": "alpaca",
+   "url": "https://job-boards.greenhouse.io/alpaca/jobs/6277380004",
+   "location": "Remote - APAC",
+   "desc": " div class= content-intro   p  strong Who We Are: /strong  /p \n p  strong Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure nbsp; /strong for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more. br  br Amongst our subsidiaries, Alpaca is a licensed f",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Remote - APAC",
+    "Title suggests a region: Project Manager - India (Gift City)"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": true,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "Himalayas",
+   "title": "Senior Executive Assistant",
+   "company": "International Youth Federation",
+   "url": "https://himalayas.app/companies/international-youth-federation/jobs/senior-executive-assistant?utm_source=api",
+   "location": "",
+   "desc": " Position title: Senior Executive Assistant to Secretary-General  Location: Worldwide  Category: FTA International  Level: S5  Duration: 4 Years  Supervisor/Report to: Secretary-General  Job type: volunteer Service (VS) Part-Time  Deadline:  30 April 2022   The  International Youth Federation  is an",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-12-02",
+   "first_seen": "2026-11-20"
+  },
+  {
    "source": "Jobicy",
    "title": "Executive Assistant",
    "company": "LaunchDarkly",
@@ -759,24 +778,6 @@
   },
   {
    "source": "Himalayas",
-   "title": "Senior Executive Assistant",
-   "company": "International Youth Federation",
-   "url": "https://himalayas.app/companies/international-youth-federation/jobs/senior-executive-assistant?utm_source=api",
-   "location": "",
-   "desc": " Position title: Senior Executive Assistant to Secretary-General  Location: Worldwide  Category: FTA International  Level: S5  Duration: 4 Years  Supervisor/Report to: Secretary-General  Job type: volunteer Service (VS) Part-Time  Deadline:  30 April 2022   The  International Youth Federation  is an",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "source": "Himalayas",
    "title": "Program Coordinator, AI Initiative",
    "company": "Pulitzer Center",
    "url": "https://himalayas.app/companies/pulitzer-center/jobs/program-coordinator-ai-initiative?utm_source=api",
@@ -810,6 +811,26 @@
    "salary_hint": false,
    "posted": "2026-11-18",
    "first_seen": "2026-11-20"
+  },
+  {
+   "source": "Lever",
+   "title": "Virtual Administrative Assistant",
+   "company": "assist-world",
+   "url": "https://jobs.lever.co/assist-world/9155a543-3e43-47d1-9852-3268553b5942",
+   "location": "Philippines",
+   "desc": "Company Overview\n\u00a0\nThis is a consulting practice in Maine, founded by Marjorie Hunt, a nurse practitioner who specializes in geriatrics and dementia. The practice is consultative, not clinical, and guides families and clients through the complex, nuanced world of dementia care. It's a new kind of bu",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Philippines"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03"
   },
   {
    "source": "Lever",
@@ -1155,11 +1176,11 @@
   },
   {
    "source": "WeWorkRemotely",
-   "title": "Project Manager (Oncology/Neurology)",
-   "company": "Ergomed",
-   "url": "https://weworkremotely.com/remote-jobs/ergomed-project-manager-oncology-neurology",
+   "title": "Project Coordinator",
+   "company": "Commence",
+   "url": "https://weworkremotely.com/remote-jobs/commence-project-coordinator",
    "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Raleigh, NC, United States\n \n\n Company Description  Medicine moves forward here. So will you.   Ergomed is a specialist clinical research organization focused on rare disease and select oncology indications. We focus on the most complex trials, the studies where experience, ju",
+   "desc": " \n\n \n   Headquarters:  Virginia Beach, Virginia, United States\n      URL:   https://www.livantaqio.cms.gov/en \n \n\n Description  At Commence, we\u2019re the start of a new age of data-centric transformation, elevating health outcomes and powering better, more efficient process to program and patient healt",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -1170,8 +1191,48 @@
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Senior Business Operations & Strategy Manager",
+   "company": "Tailscale",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-senior-business-operations-strategy-manager",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  United States\n      URL:   https://tailscale.com \n \n\n  Thank you for considering Tailscale. If this job description resonates with you, please apply.  Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs on",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Risk and Recovery Contact Operations Manager",
+   "company": "Branch",
+   "url": "https://jobicy.com/jobs/165487-risk-and-recovery-contact-operations-manager",
+   "location": "USA",
+   "desc": "  About us:  \n  Branch  is on a mission to empower workers with financial freedom. We do this by helping companies accelerate payments and providing working Americans with accessible, free financial services. We\u2019re committed to building and delivering more inclusive, transparent, and frictionless fi",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-03"
   },
   {
    "source": "WeWorkRemotely",
@@ -1216,16 +1277,15 @@
   },
   {
    "source": "Jobicy",
-   "title": "Business Operations Associate",
-   "company": "BJAK",
-   "url": "https://jobicy.com/jobs/165269-business-operations-associate-2",
-   "location": "Singapore",
-   "desc": "  About  BJAK   \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. \n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. T",
+   "title": "Associate Project Manager, Market Access Marketing",
+   "company": "Precision Medicine Group",
+   "url": "https://jobicy.com/jobs/165146-associate-project-manager-market-access-marketing",
+   "location": "USA",
+   "desc": " Do you believe the best ideas happen when people work together? We\u2019re looking for a Rhythm Coordinator who turns meetings into momentum and transforms diverse perspectives into shared success. If you love connecting dots, and people, this is your stage.  \n The  Associate Project Manager  oversees p",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Description: but candidates must be based in Singapore . We are hiring specifically for this market, so applica",
-    "Location lists only: Singapore"
+    "Location lists only: USA"
    ],
    "conflict": false,
    "open": false,
@@ -1246,26 +1306,6 @@
    "eligibility": "excluded",
    "evidence": [
     "Location lists only: Thailand"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Associate Project Manager, Market Access Marketing",
-   "company": "Precision Medicine Group",
-   "url": "https://jobicy.com/jobs/165146-associate-project-manager-market-access-marketing",
-   "location": "USA",
-   "desc": " Do you believe the best ideas happen when people work together? We\u2019re looking for a Rhythm Coordinator who turns meetings into momentum and transforms diverse perspectives into shared success. If you love connecting dots, and people, this is your stage.  \n The  Associate Project Manager  oversees p",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
    ],
    "conflict": false,
    "open": false,
