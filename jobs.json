@@ -1,29 +1,29 @@
 {
  "schema": 1,
- "updated": "2026-12-03T05:47:04.362491+00:00",
+ "updated": "2026-12-04T06:28:55.898414+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 96,
+   "raw": 90,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 13,
+   "raw": 23,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 161,
+   "raw": 160,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 709,
+   "raw": 706,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 265,
+   "raw": 258,
    "errors": [],
    "invalid": 0
   },
@@ -52,31 +52,31 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 641,
+   "raw": 686,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 66,
+   "raw": 65,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 159,
+   "raw": 156,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 437,
+   "raw": 433,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 38,
+   "raw": 39,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2633,
-  "kept": 71
+  "raw": 2664,
+  "kept": 72
  },
  "jobs": [
   {
@@ -204,6 +204,46 @@
   },
   {
    "source": "WeWorkRemotely",
+   "title": "Operations Manager",
+   "company": "Coinbase",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-operations-manager",
+   "location": "Anywhere in the World",
+   "desc": "\n\n \n   Headquarters:  Remote - Singapore\n \n\n  Ready to do the most impactful work of your career?   Coinbase   is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI ag",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Customer Success Business Operations Manager",
+   "company": "Dropbox",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager",
+   "location": "Anywhere in the World",
+   "desc": "\n\n \n   Headquarters:  Remote - Canada: Select locations\n \n\n  Role Description  \n  As a Business Operations Manager supporting Customer Success at Dropbox, you will own the day-to-day business operations of Planhat and related Customer Success applications. You will translate business needs into reli",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "WeWorkRemotely",
    "title": "Fraud Operations Manager",
    "company": "Stripe",
    "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager",
@@ -233,26 +273,6 @@
    "eligibility": "confirmed",
    "evidence": [
     "Location: Africa Only"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-28",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Senior Partner Operations Manager",
-   "company": "Fivetran ",
-   "url": "https://weworkremotely.com/remote-jobs/fivetran-senior-partner-operations-manager",
-   "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Remote, Texas, United States, AMER\n \n\n  From Fivetran\u2019s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineeri",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
    ],
    "conflict": false,
    "open": true,
@@ -301,27 +321,6 @@
    "salary_hint": false,
    "posted": "2026-11-27",
    "first_seen": "2026-11-28"
-  },
-  {
-   "source": "Workable",
-   "title": "Executive Assistant (SR) - B126",
-   "company": "pearltalent",
-   "url": "https://apply.workable.com/j/9AF9353108",
-   "location": "Remote",
-   "desc": " Work From Anywhere in LATAM or the Philippines  Work Schedule: PST | 7:30 AM \u2013 3:30 PM, Monday to Friday     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggregate ",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Description: the top 1% of candidates from around the world and connects them with t",
-    "Description: Work From Anywhere in LATAM or the Philippines Work"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-27"
   },
   {
    "source": "WeWorkRemotely",
@@ -509,38 +508,17 @@
    "first_seen": "2026-11-10"
   },
   {
-   "source": "Workable",
-   "title": "Remote Chief of Staff",
-   "company": "pearltalent",
-   "url": "https://apply.workable.com/j/C998687407",
-   "location": "Remote",
-   "desc": "  Work From Anywhere in LATAM    Work Schedule:  EST | Full-time with US Eastern business hours overlap, including early mornings and occasional weekend availability     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in t",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Description: the top 1% of candidates from around the world and connects them with t",
-    "Description: Work From Anywhere in LATAM Work Schedule: EST |"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-10"
-  },
-  {
    "source": "Greenhouse",
-   "title": "Project Manager - India (Gift City)",
+   "title": "Project Manager - India",
    "company": "alpaca",
    "url": "https://job-boards.greenhouse.io/alpaca/jobs/6277380004",
-   "location": "Remote - APAC",
+   "location": "Remote - India",
    "desc": " div class= content-intro   p  strong Who We Are: /strong  /p \n p  strong Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure nbsp; /strong for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more. br  br Amongst our subsidiaries, Alpaca is a licensed f",
    "direct": true,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Remote - APAC",
-    "Title suggests a region: Project Manager - India (Gift City)"
+    "Location lists only: Remote - India",
+    "Title suggests a region: Project Manager - India"
    ],
    "conflict": false,
    "open": false,
@@ -1175,6 +1153,106 @@
    "first_seen": "2026-11-14"
   },
   {
+   "source": "Jobicy",
+   "title": "Chief of Staff",
+   "company": "LaunchDarkly",
+   "url": "https://jobicy.com/jobs/158589-chief-of-staff",
+   "location": "USA",
+   "desc": "  About the Job:  \n LaunchDarkly is hiring a Chief of Staff to report to the CEO and partner with the Executive Leadership Team (ELT) as the company continues to scale. This is a senior, individual contributor role for a strategic operator and trusted advisor who thrives at the intersection of strat",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Content Operations Manager",
+   "company": "Democracy Forward",
+   "url": "https://jobicy.com/jobs/166672-content-operations-manager",
+   "location": "USA",
+   "desc": "  Position Summary:  \n  Democracy Forward  Foundation (\u201cDemocracy Forward\u201d) is looking for a Content Operations Manager to serve as the operational backbone of our content team.  \n This is a connective project management role, liaising between internal stakeholders, content and communications team m",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Senior Project Manager, Platform",
+   "company": "Amplify",
+   "url": "https://jobicy.com/jobs/166460-senior-project-manager-platform",
+   "location": "USA",
+   "desc": "  About  Amplify   \n Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K\u201312 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculum, assessment",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Administrative Assistant",
+   "company": "Kairos Power",
+   "url": "https://jobicy.com/jobs/165564-administrative-assistant",
+   "location": "USA",
+   "desc": "  Company Overview  \n  Kairos Power  is a new nuclear energy technology and engineering company whose mission is to enable the world\u2019s transition to clean energy, with the ultimate goal to dramatically improve people\u2019s quality of life while protecting the environment. This goal will be accomplished ",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Senior Project Manager, IT",
+   "company": "Alimentiv",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-it-alimentiv-1138453",
+   "location": "Canada Only",
+   "desc": " Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Canada Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-04"
+  },
+  {
    "source": "WeWorkRemotely",
    "title": "Project Coordinator",
    "company": "Commence",
@@ -1205,26 +1283,6 @@
    "eligibility": "excluded",
    "evidence": [
     "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Risk and Recovery Contact Operations Manager",
-   "company": "Branch",
-   "url": "https://jobicy.com/jobs/165487-risk-and-recovery-contact-operations-manager",
-   "location": "USA",
-   "desc": "  About us:  \n  Branch  is on a mission to empower workers with financial freedom. We do this by helping companies accelerate payments and providing working Americans with accessible, free financial services. We\u2019re committed to building and delivering more inclusive, transparent, and frictionless fi",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
    ],
    "conflict": false,
    "open": false,
@@ -1313,26 +1371,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Senior Project Manager, Market Research (Remote)",
-   "company": "M3USA",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-market-research-remote-m3usa-1138351",
-   "location": "US Only",
-   "desc": " Company Description  M3 USA is at the forefront of healthcare innovation, offering digital solutions across healthcare, life sciences, pharmaceuticals, and more. Since our inception in 2000, we\u00e2\u0080\u0099ve seen remarkable growth, fueled by our mission to utilize the internet for a healthier world and more",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: US Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-30",
    "first_seen": "2026-12-02"
   },
   {
@@ -1434,26 +1472,6 @@
    "salary_hint": false,
    "posted": "2026-11-26",
    "first_seen": "2026-11-26"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Virtual Assistant - AI, Marketing and Operations",
-   "company": "Fresh Prints",
-   "url": "https://jobicy.com/jobs/164433-virtual-assistant-ai-marketing-and-operations",
-   "location": "Philippines",
-   "desc": "  Virtual Assistant: Marketing and Operations  \n About Frontier: \n At  Frontier,  we help companies grow full-time, cross-functional teams abroad. We hire the smartest people, and we place them in the best companies. We have placed over 800 hires across 50 different US based startups and high growth",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Philippines"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-26",
-   "first_seen": "2026-11-27"
   },
   {
    "source": "RemoteOK",
