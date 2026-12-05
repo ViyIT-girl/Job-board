@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-04T06:28:55.898414+00:00",
+ "updated": "2026-12-05T14:48:56.452453+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,19 +11,19 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 23,
+   "raw": 17,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 160,
+   "raw": 161,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 706,
+   "raw": 697,
    "errors": [
     "404"
    ],
@@ -31,13 +31,13 @@
   },
   "Lever": {
    "status": "ok",
-   "raw": 47,
+   "raw": 48,
    "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 258,
+   "raw": 255,
    "errors": [],
    "invalid": 0
   },
@@ -52,37 +52,37 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 686,
+   "raw": 693,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 65,
+   "raw": 67,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 156,
+   "raw": 148,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 433,
+   "raw": 418,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 39,
+   "raw": 37,
    "errors": [],
    "invalid": 0
   },
   "HackerNews": {
-   "status": "empty",
-   "raw": 0,
+   "status": "ok",
+   "raw": 1,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2664,
-  "kept": 72
+  "raw": 2633,
+  "kept": 71
  },
  "jobs": [
   {
@@ -146,7 +146,7 @@
    "source": "WeWorkRemotely",
    "title": "Senior Provider Operations Manager",
    "company": "Maven Clinic",
-   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
    "desc": "\n\n \n   Headquarters:  New York, NY; Remote, US (Hub cities)\n \n\n  Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end",
    "direct": false,
@@ -160,13 +160,13 @@
    "score": 3,
    "salary_hint": true,
    "posted": "2026-11-29",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Executive Assistant",
    "company": "Maven Clinic",
-   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
    "desc": "\n\n \n   Headquarters:  New York, New York, United States; New York, NY; Remote, US (Hub cities)\n \n\n  Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employ",
    "direct": false,
@@ -180,7 +180,7 @@
    "score": 3,
    "salary_hint": true,
    "posted": "2026-11-22",
-   "first_seen": "2026-11-23"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "Greenhouse",
@@ -204,9 +204,29 @@
   },
   {
    "source": "WeWorkRemotely",
+   "title": "Prime Operations Assistant",
+   "company": "Coinbase",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "location": "Anywhere in the World",
+   "desc": "\n\n \n   Headquarters:  Remote - Argentina\n \n\n  Ready to do the most impactful work of your career?  Coinbase  is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agen",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-04",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "WeWorkRemotely",
    "title": "Operations Manager",
    "company": "Coinbase",
-   "url": "https://weworkremotely.com/remote-jobs/coinbase-operations-manager",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
    "desc": "\n\n \n   Headquarters:  Remote - Singapore\n \n\n  Ready to do the most impactful work of your career?   Coinbase   is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI ag",
    "direct": false,
@@ -220,13 +240,13 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-12-03",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Customer Success Business Operations Manager",
    "company": "Dropbox",
-   "url": "https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "location": "Anywhere in the World",
    "desc": "\n\n \n   Headquarters:  Remote - Canada: Select locations\n \n\n  Role Description  \n  As a Business Operations Manager supporting Customer Success at Dropbox, you will own the day-to-day business operations of Planhat and related Customer Success applications. You will translate business needs into reli",
    "direct": false,
@@ -240,13 +260,13 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-12-03",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Fraud Operations Manager",
    "company": "Stripe",
-   "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
    "desc": "\n\n \n   Headquarters:  US-Remote\n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new busi",
    "direct": false,
@@ -260,13 +280,13 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-29",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Senior Digital Project Manager",
    "company": "AirVu Media",
-   "url": "https://weworkremotely.com/remote-jobs/airvu-media-senior-digital-project-manager",
+   "url": "https://weworkremotely.com/remote-jobs/airvu-media-senior-digital-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Africa Only",
    "desc": " \n\n \n   Headquarters:  Cape Town, Western Cape, South Africa\n      URL:   https://airvumedia.com \n \n\n The Senior Digital Project Manager takes ownership of website projects from discovery and planning through design, development, launch and ongoing support.  Working closely with our CTO, designers, ",
    "direct": false,
@@ -280,13 +300,13 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-28",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Data Strategy Operations Manager",
    "company": "Abnormal",
-   "url": "https://weworkremotely.com/remote-jobs/abnormal-data-strategy-operations-manager",
+   "url": "https://weworkremotely.com/remote-jobs/abnormal-data-strategy-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
    "desc": "\n\n \n   Headquarters:  Remote - USA\n \n\n About the Role \n As the Data Strategy and Operations Manager at Abnormal AI, you will own our go-to-market data quality strategy and serve as the steward of data across Salesforce and the systems around it. You will design the processes, controls, and intellige",
    "direct": false,
@@ -300,33 +320,13 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-27",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Executive Assistant 3",
-   "company": "Twilio",
-   "url": "https://weworkremotely.com/remote-jobs/twilio-executive-assistant-3",
-   "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Remote - Colombia\n \n\n   Who we are   \n At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to  hundreds of thousands of businesses  and empower millions of developers worldwide to craft personalized customer ",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-27",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Commercial Credit Operations Manager",
    "company": "Stripe",
-   "url": "https://weworkremotely.com/remote-jobs/stripe-commercial-credit-operations-manager",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-commercial-credit-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
    "desc": "\n\n \n   Headquarters:  Chicago, Atlanta, US-Remote, Toronto \n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their reve",
    "direct": false,
@@ -340,13 +340,13 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-26",
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Project Manager, Financial Benefits",
    "company": "Justworks",
-   "url": "https://weworkremotely.com/remote-jobs/justworks-project-manager-financial-benefits",
+   "url": "https://weworkremotely.com/remote-jobs/justworks-project-manager-financial-benefits?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
    "location": "Anywhere in the World",
    "desc": "\n\n \n   Headquarters:  Remote - U.S.A.\n \n\n   Who We Are  \n  At Justworks, you\u2019ll enjoy a welcoming and casual environment, great benefits, wellness program offerings, company retreats, and the ability to interact with and learn from leaders in the startup community. We work hard and care about our mo",
    "direct": false,
@@ -360,7 +360,7 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-26",
-   "first_seen": "2026-11-26"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "Workable",
@@ -428,7 +428,7 @@
    "source": "WeWorkRemotely",
    "title": "Chief of Staff, CTO",
    "company": "Coinbase",
-   "url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
    "desc": "\n\n \n   Headquarters:  Remote - USA\n \n\n  Ready to do the most impactful work of your career? At  Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it\u2019s a place to be p",
    "direct": false,
@@ -442,7 +442,7 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-21",
-   "first_seen": "2026-11-22"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "Ashby",
@@ -487,24 +487,21 @@
    "first_seen": "2026-11-17"
   },
   {
-   "source": "Workable",
-   "title": "Remote Operations Coordinator",
-   "company": "pearltalent",
-   "url": "https://apply.workable.com/j/1BF07B81F3",
-   "location": "Remote",
-   "desc": "  Work From Anywhere in LATAM or the Philippines    Work Schedule:  ET | 9:00 AM \u2013 6:00 PM     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggregate and are backed ",
-   "direct": true,
+   "source": "Himalayas",
+   "title": "Program Coordinator, AI Initiative",
+   "company": "Pulitzer Center",
+   "url": "https://himalayas.app/companies/pulitzer-center/jobs/program-coordinator-ai-initiative?utm_source=api",
+   "location": "",
+   "desc": "  The  Pulitzer Center  champions the power of stories to make complex issues relevant and inspire action. We have a bold vision: to be the venue for the world\u2019s most innovative and consequential reporting, with journalism as the key element for mobilizing society through audience engagement strateg",
+   "direct": false,
    "eligibility": "verify",
-   "evidence": [
-    "Description: the top 1% of candidates from around the world and connects them with t",
-    "Description: Work From Anywhere in LATAM or the Philippines Wo"
-   ],
-   "conflict": true,
+   "evidence": [],
+   "conflict": false,
    "open": false,
    "also_on": [],
-   "score": 2,
+   "score": 0,
    "salary_hint": false,
-   "posted": "2026-11-09",
+   "posted": "2026-12-05",
    "first_seen": "2026-11-10"
   },
   {
@@ -719,7 +716,7 @@
    "source": "WeWorkRemotely",
    "title": "Executive Assistant",
    "company": "Mercury",
-   "url": "https://weworkremotely.com/remote-jobs/mercury-executive-assistant",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
    "location": "Anywhere in the World",
    "desc": "\n\n \n   Headquarters:  San Francisco, CA, New York, NY, Portland, OR, or Remote within United States\n \n\n At Mercury, we\u2019re building financial products that help businesses operate and grow.Delivering that work requires strong coordination across Product, Engineering and Design, along with thoughtful ",
    "direct": false,
@@ -734,7 +731,7 @@
    "score": 0,
    "salary_hint": false,
    "posted": "2026-11-23",
-   "first_seen": "2026-11-24"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "Himalayas",
@@ -753,24 +750,6 @@
    "salary_hint": false,
    "posted": "2026-11-21",
    "first_seen": "2026-11-21"
-  },
-  {
-   "source": "Himalayas",
-   "title": "Program Coordinator, AI Initiative",
-   "company": "Pulitzer Center",
-   "url": "https://himalayas.app/companies/pulitzer-center/jobs/program-coordinator-ai-initiative?utm_source=api",
-   "location": "",
-   "desc": "  The  Pulitzer Center  champions the power of stories to make complex issues relevant and inspire action. We have a bold vision: to be the venue for the world\u2019s most innovative and consequential reporting, with journalism as the key element for mobilizing society through audience engagement strateg",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-10"
   },
   {
    "source": "RemoteOK",
@@ -849,28 +828,6 @@
    "salary_hint": false,
    "posted": "2026-11-23",
    "first_seen": "2026-11-24"
-  },
-  {
-   "source": "Greenhouse",
-   "title": "Senior Solutions Architect Operations Manager",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957097002",
-   "location": "Remote, Canada",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Remote, Canada"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [
-    "WeWorkRemotely"
-   ],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-20",
-   "first_seen": "2026-11-21"
   },
   {
    "source": "Greenhouse",
@@ -1076,7 +1033,7 @@
    "source": "WeWorkRemotely",
    "title": "Corporate & Integration Operations Associate",
    "company": "3Y Health",
-   "url": "https://weworkremotely.com/remote-jobs/3y-health-corporate-integration-operations-associate",
+   "url": "https://weworkremotely.com/remote-jobs/3y-health-corporate-integration-operations-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
    "location": "Europe Only",
    "desc": " \n\n \n   Headquarters:  Remote - Athens\n \n\n  Remote role based in Athens, covering mostly US East Coast hours (afternoons and evenings in Athens). Independent contractor engagement at $3,500\u2013$4,500 per month (USD), depending on experience. As a contractor, you\u2019ll invoice us monthly and handle your ow",
    "direct": false,
@@ -1090,13 +1047,13 @@
    "score": -2,
    "salary_hint": true,
    "posted": "2026-11-28",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Food Operations Manager",
    "company": "Foodsmart",
-   "url": "https://weworkremotely.com/remote-jobs/foodsmart-food-operations-manager",
+   "url": "https://weworkremotely.com/remote-jobs/foodsmart-food-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "USA Only",
    "desc": " \n\n \n   Headquarters:  Remote (US)\n \n\n \n  About Foodsmart:  Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change ",
    "direct": false,
@@ -1110,13 +1067,13 @@
    "score": -2,
    "salary_hint": true,
    "posted": "2026-11-26",
-   "first_seen": "2026-11-26"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Operations Manager, Community",
    "company": "Taste Labs",
-   "url": "https://weworkremotely.com/remote-jobs/taste-labs-operations-manager-community",
+   "url": "https://weworkremotely.com/remote-jobs/taste-labs-operations-manager-community?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "USA Only",
    "desc": " \n\n \n   Headquarters:  United States\n      URL:   https://tastelabs.com/ \n \n\n  About the company   Taste Labs is building the data and infrastructure layer for taste.  Our goal is to end AI slop. To make AI feel right, not just be correct. We raised $18.5M in seed co-led by Amplify and CRV, and most",
    "direct": false,
@@ -1130,13 +1087,13 @@
    "score": -2,
    "salary_hint": true,
    "posted": "2026-11-21",
-   "first_seen": "2026-11-22"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Offshore Virtual Executive Assistant to the CEO",
    "company": "Collective Residential",
-   "url": "https://weworkremotely.com/remote-jobs/collective-residential-offshore-virtual-executive-assistant-to-the-ceo",
+   "url": "https://weworkremotely.com/remote-jobs/collective-residential-offshore-virtual-executive-assistant-to-the-ceo?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "North America Only",
    "desc": "\n\n \n   Headquarters:  Mexico\n      URL:   https://jobs.workable.com/company/mtMNHaRbeR9tHWxvLonEZk/jobs-at-collective-residential \n \n\n Applications must be submitted in English to be considered for the role.  Location: Offshore (Remote) \u2013 Must work EST hours (ideally located in EST time zone)   Repo",
    "direct": false,
@@ -1150,7 +1107,7 @@
    "score": -2,
    "salary_hint": true,
    "posted": "2026-11-06",
-   "first_seen": "2026-11-14"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "Jobicy",
@@ -1173,16 +1130,16 @@
    "first_seen": "2026-12-04"
   },
   {
-   "source": "Jobicy",
-   "title": "Content Operations Manager",
-   "company": "Democracy Forward",
-   "url": "https://jobicy.com/jobs/166672-content-operations-manager",
-   "location": "USA",
-   "desc": "  Position Summary:  \n  Democracy Forward  Foundation (\u201cDemocracy Forward\u201d) is looking for a Content Operations Manager to serve as the operational backbone of our content team.  \n This is a connective project management role, liaising between internal stakeholders, content and communications team m",
+   "source": "RemoteOK",
+   "title": "Technical Project Manager, Commercial Integrations",
+   "company": "QIMA",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526",
+   "location": "UK Only",
+   "desc": " Company Description  At QIMA, we are on a mission to help our clients make products consumers can trust. We have developed compliance solutions for testing, inspection and certification (TIC) that enable supply chain agility, sustainability and product innovation. Our services are used by 30,000 bu",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: USA"
+    "Location lists only: UK Only"
    ],
    "conflict": false,
    "open": false,
@@ -1190,7 +1147,27 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-03",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-05"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Partnerships Operations Associate",
+   "company": "TRM Labs",
+   "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
+   "location": "US Only",
+   "desc": " Build a Safer World.  TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies an",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-03",
+   "first_seen": "2026-12-05"
   },
   {
    "source": "Jobicy",
@@ -1256,7 +1233,7 @@
    "source": "WeWorkRemotely",
    "title": "Project Coordinator",
    "company": "Commence",
-   "url": "https://weworkremotely.com/remote-jobs/commence-project-coordinator",
+   "url": "https://weworkremotely.com/remote-jobs/commence-project-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "USA Only",
    "desc": " \n\n \n   Headquarters:  Virginia Beach, Virginia, United States\n      URL:   https://www.livantaqio.cms.gov/en \n \n\n Description  At Commence, we\u2019re the start of a new age of data-centric transformation, elevating health outcomes and powering better, more efficient process to program and patient healt",
    "direct": false,
@@ -1270,13 +1247,13 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-02",
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Senior Business Operations & Strategy Manager",
    "company": "Tailscale",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-senior-business-operations-strategy-manager",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-senior-business-operations-strategy-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "USA Only",
    "desc": " \n\n \n   Headquarters:  United States\n      URL:   https://tailscale.com \n \n\n  Thank you for considering Tailscale. If this job description resonates with you, please apply.  Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs on",
    "direct": false,
@@ -1290,13 +1267,13 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-02",
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Technical Project Manager \u2013 Technical Support, Eastern Time Zone (USA Remote)",
    "company": "Turnitin, LLC",
-   "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-technical-project-manager-technical-support-eastern-time-zone-usa-remote",
+   "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-technical-project-manager-technical-support-eastern-time-zone-usa-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "location": "USA Only",
    "desc": "\n\n \n   Headquarters:  Washington, DC, United States\n \n\n Company Description  When you join Turnitin, you'll be welcomed into a company that is a recognized innovator in global education. For over 25 years, Turnitin has partnered with educators and institutions to develop learning integrity solutions",
    "direct": false,
@@ -1311,13 +1288,13 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Project Coordinator",
    "company": "Anovia",
-   "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator",
+   "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "location": "Asia Only",
    "desc": "\n\n \n   Headquarters:  India\n \n\n Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical suppor",
    "direct": false,
@@ -1331,7 +1308,7 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "Jobicy",
@@ -1377,7 +1354,7 @@
    "source": "WeWorkRemotely",
    "title": "Project Manager, Business Transformation",
    "company": "Apryse",
-   "url": "https://weworkremotely.com/remote-jobs/apryse-project-manager-business-transformation",
+   "url": "https://weworkremotely.com/remote-jobs/apryse-project-manager-business-transformation?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "USA Only",
    "desc": " \n\n \n   Headquarters:  North Carolina\n \n\n  The Role:  \n \n \n  The Project Manager, Business Transformation is a hands-on execution leader responsible for driving assigned cross-functional transformation initiatives from planning through implementation, stabilization, and outcome validation.     \n \n \n",
    "direct": false,
@@ -1391,13 +1368,13 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-30",
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Sr Project Manager",
    "company": "EVERSANA",
-   "url": "https://weworkremotely.com/remote-jobs/eversana-sr-project-manager",
+   "url": "https://weworkremotely.com/remote-jobs/eversana-sr-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "USA Only",
    "desc": "\n\n \n   Headquarters:  Chicago, IL, United States\n \n\n Company Description  EVERSANA INTOUCH\u00ae\u202fis a global, full-service marketing agency network serving the life sciences industry, and is the first \u2013 and only \u2013 agency network to be part of a fully integrated commercialization platform through EVERSANA",
    "direct": false,
@@ -1411,13 +1388,13 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-29",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Project Manager, Quantitative (Remote)",
    "company": "M3USA",
-   "url": "https://weworkremotely.com/remote-jobs/m3usa-project-manager-quantitative-remote",
+   "url": "https://weworkremotely.com/remote-jobs/m3usa-project-manager-quantitative-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "USA Only",
    "desc": "\n\n \n   Headquarters:  Fort Washington, PA, United States\n \n\n Company Description  M3 USA is at the forefront of healthcare innovation, offering digital solutions across healthcare, life sciences, pharmaceuticals, and more. Since our inception in 2000, we\u2019ve seen remarkable growth, fueled by our miss",
    "direct": false,
@@ -1431,13 +1408,13 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-29",
-   "first_seen": "2026-11-30"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Pursuit & Channel Operations Manager (R-20201)",
    "company": "Dun & Bradstreet",
-   "url": "https://weworkremotely.com/remote-jobs/dun-bradstreet-pursuit-channel-operations-manager-r-20201",
+   "url": "https://weworkremotely.com/remote-jobs/dun-bradstreet-pursuit-channel-operations-manager-r-20201?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "USA Only",
    "desc": " \n\n \n   Headquarters:  Vienna - Virginia - United States\n \n\n  Shape the Future with Dun   Bradstreet  \n  At Dun   Bradstreet, we believe data has the power to create a better tomorrow. As a global leader in business decisioning data and analytics, we help companies worldwide grow, manage risk, and i",
    "direct": false,
@@ -1451,13 +1428,13 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-26",
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Senior Webflow Project Manager (Contract)",
    "company": "N4 Studio",
-   "url": "https://weworkremotely.com/remote-jobs/n4-studio-senior-webflow-project-manager-contract",
+   "url": "https://weworkremotely.com/remote-jobs/n4-studio-senior-webflow-project-manager-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Canada Only",
    "desc": " \n\n \n   Headquarters:  Vancouver, British Columbia, Canada\n      URL:   http://www.n4.studio \n \n\n  Role Overview     We\u2019re looking for a  contract   Senior Project Manager  to own the end-to-end delivery of website and digital projects at N4 Studio, from initial scoping through to launch.  You\u2019ll be",
    "direct": false,
@@ -1471,7 +1448,7 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-26",
-   "first_seen": "2026-11-26"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "RemoteOK",
@@ -1497,7 +1474,7 @@
    "source": "WeWorkRemotely",
    "title": "Part-Time HUBZone Business Operations & Support Specialist",
    "company": "Global Dimensions, LLC",
-   "url": "https://weworkremotely.com/remote-jobs/global-dimensions-llc-part-time-hubzone-business-operations-support-specialist",
+   "url": "https://weworkremotely.com/remote-jobs/global-dimensions-llc-part-time-hubzone-business-operations-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "location": "USA Only",
    "desc": " \n\n \n   Headquarters:  Houston, Texas, United States\n      URL:   http://www.globaldllc.com \n \n\n  Location:  Remote \u2013 United States (Must reside in an SBA-designated HUBZone) \n  Schedule:  Part-Time | 10 Hours per Week | Flexible Monday\u2013Friday \n  Employment Type:  Part-Time W-2 Employee \n  Anticipat",
    "direct": false,
@@ -1512,13 +1489,13 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-20",
-   "first_seen": "2026-11-21"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Cleaning Operations Coordinator",
    "company": "Stayd Collective",
-   "url": "https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator",
+   "url": "https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Latin America Only",
    "desc": "\n\n \n   Headquarters:  Argentina\n      URL:   https://stayd.co \n \n\n Cleaning Operations Coordinator  Haven  Full-time | Remote \u2014 LATAM   Department : Housekeeping   Field Ops   Schedule : Monday\u2013Friday, 8:00am\u20135:00pm ET | Occasional weekend coverage as needed   Reports to : COO, Cleaning   Compensati",
    "direct": false,
@@ -1532,13 +1509,13 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-12",
-   "first_seen": "2026-11-14"
+   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
    "title": "Vehicle Sourcing & Import Operations Manager",
    "company": "Smart Suites",
-   "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager",
+   "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Asia Only",
    "desc": "\n\n \n   Headquarters:  National Capital District, Philippines\n      URL:   https://smartsuites.com.au \n \n\n  About the Company   \n Smart Suites manages a portfolio of over 100 rooms for short-term vacation rentals across Rocklea, Sunnybank, Acacia Ridge, Carina, and Kuraby in Queensland, Australia. Gu",
    "direct": false,
@@ -1553,7 +1530,7 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-11",
-   "first_seen": "2026-11-14"
+   "first_seen": "2026-12-05"
   }
  ]
 }
