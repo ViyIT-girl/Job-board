@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-12-05T14:48:56.452453+00:00",
+ "updated": "2026-12-06T14:47:09.799674+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 90,
+   "raw": 84,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 17,
+   "raw": 24,
    "errors": [],
    "invalid": 0
   },
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 255,
+   "raw": 252,
    "errors": [],
    "invalid": 0
   },
@@ -58,13 +58,13 @@
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 67,
+   "raw": 66,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 148,
+   "raw": 140,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2633,
-  "kept": 71
+  "raw": 2622,
+  "kept": 70
  },
  "jobs": [
   {
@@ -181,26 +181,6 @@
    "salary_hint": true,
    "posted": "2026-11-22",
    "first_seen": "2026-12-05"
-  },
-  {
-   "source": "Greenhouse",
-   "title": "Crypto Operations Associate  - EMEA Coverage ",
-   "company": "alpaca",
-   "url": "https://job-boards.greenhouse.io/alpaca/jobs/6146994004",
-   "location": "Remote - EMEA",
-   "desc": " div class= content-intro   p  strong Who We Are: /strong  /p \n p  strong Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure nbsp; /strong for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more. br  br Amongst our subsidiaries, Alpaca is a licensed f",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Title suggests a region: Crypto Operations Associate  - EMEA Coverage "
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 3,
-   "salary_hint": true,
-   "posted": "2026-11-05",
-   "first_seen": "2026-11-12"
   },
   {
    "source": "WeWorkRemotely",
@@ -487,12 +467,12 @@
    "first_seen": "2026-11-17"
   },
   {
-   "source": "Himalayas",
-   "title": "Program Coordinator, AI Initiative",
-   "company": "Pulitzer Center",
-   "url": "https://himalayas.app/companies/pulitzer-center/jobs/program-coordinator-ai-initiative?utm_source=api",
-   "location": "",
-   "desc": "  The  Pulitzer Center  champions the power of stories to make complex issues relevant and inspire action. We have a bold vision: to be the venue for the world\u2019s most innovative and consequential reporting, with journalism as the key element for mobilizing society through audience engagement strateg",
+   "source": "Arbeitnow",
+   "title": "Arabic speaking Project Manager, Production",
+   "company": "LILT (Production)",
+   "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-arabic-speaking-project-manager-production-378481",
+   "location": "Remote Remote",
+   "desc": "  RESPONSIBILITIES :    Orchestrate complex workflows including translation, QA, DTP, multimedia, and linguistic sign-off for LILT\u2019s largest enterprise customers.    Engage directly with customers to clarify project requirements, ensure all assets are received, and provide accurate status updates an",
    "direct": false,
    "eligibility": "verify",
    "evidence": [],
@@ -501,8 +481,8 @@
    "also_on": [],
    "score": 0,
    "salary_hint": false,
-   "posted": "2026-12-05",
-   "first_seen": "2026-11-10"
+   "posted": "2026-12-06",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "Greenhouse",
@@ -1010,26 +990,6 @@
    "first_seen": "2026-11-24"
   },
   {
-   "source": "Jobicy",
-   "title": "Executive Assistant - C-suite",
-   "company": "Rithum",
-   "url": "https://jobicy.com/jobs/164825-executive-assistant-c-suite",
-   "location": "USA",
-   "desc": "  Rithum \u2122 is the world\u2019s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimize operations across channels, sca",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-11-29",
-   "first_seen": "2026-11-29"
-  },
-  {
    "source": "WeWorkRemotely",
    "title": "Corporate & Integration Operations Associate",
    "company": "3Y Health",
@@ -1091,23 +1051,84 @@
   },
   {
    "source": "WeWorkRemotely",
-   "title": "Offshore Virtual Executive Assistant to the CEO",
-   "company": "Collective Residential",
-   "url": "https://weworkremotely.com/remote-jobs/collective-residential-offshore-virtual-executive-assistant-to-the-ceo?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "North America Only",
-   "desc": "\n\n \n   Headquarters:  Mexico\n      URL:   https://jobs.workable.com/company/mtMNHaRbeR9tHWxvLonEZk/jobs-at-collective-residential \n \n\n Applications must be submitted in English to be considered for the role.  Location: Offshore (Remote) \u2013 Must work EST hours (ideally located in EST time zone)   Repo",
+   "title": "Technical Project Manager - Network and Infra",
+   "company": "Turner & Townsend",
+   "url": "https://weworkremotely.com/remote-jobs/turner-townsend-technical-project-manager-network-and-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "UK Only",
+   "desc": " \n\n \n   Headquarters:  UK wide, UK, United Kingdom\n \n\n Company Description   At Turner   Townsend we\u2019re passionate about making the difference \u2013 we are committed to delivering Sustainable Net Zero outcomes for our clients, helping our people to realize their potential, and doing our part to create a",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: North America Only"
+    "Location lists only: UK Only"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-11-06",
-   "first_seen": "2026-12-05"
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Project Manager",
+   "company": "Alimentiv",
+   "url": "https://jobicy.com/jobs/167757-project-manager-9",
+   "location": "Argentina,  Brazil,  Mexico",
+   "desc": "  Alimentiv  is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of I",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Argentina,  Brazil,  Mexico"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Chief of Staff, Office of the CTO - Mexico",
+   "company": "JumpCloud",
+   "url": "https://jobicy.com/jobs/167720-chief-of-staff-office-of-the-cto-mexico",
+   "location": "Mexico",
+   "desc": "  All roles at  JumpCloud \u00ae are Remote unless otherwise specified in the Job Description.  \n About JumpCloud\u00ae \n JumpCloud\u00ae is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligen",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Mexico",
+    "Title suggests a region: Chief of Staff, Office of the CTO - Mexico"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-06",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Technical Project Manager (Agile Delivery)",
+   "company": "Urrly",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624",
+   "location": "US Only",
+   "desc": " Technical Project Manager (Agile Delivery) \n  Work model: Remote  \n Our client partners with health plans and provider groups to bring preventive care and follow-up to members at home, in clinics, and by video. Its clinical teams and technology help members get recommended screenings, identify heal",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-05",
+   "first_seen": "2026-12-06"
   },
   {
    "source": "Jobicy",
@@ -1208,46 +1229,6 @@
    "salary_hint": false,
    "posted": "2026-12-03",
    "first_seen": "2026-12-04"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Senior Project Manager, IT",
-   "company": "Alimentiv",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-it-alimentiv-1138453",
-   "location": "Canada Only",
-   "desc": " Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Canada Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Project Coordinator",
-   "company": "Commence",
-   "url": "https://weworkremotely.com/remote-jobs/commence-project-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Virginia Beach, Virginia, United States\n      URL:   https://www.livantaqio.cms.gov/en \n \n\n Description  At Commence, we\u2019re the start of a new age of data-centric transformation, elevating health outcomes and powering better, more efficient process to program and patient healt",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-05"
   },
   {
    "source": "WeWorkRemotely",
