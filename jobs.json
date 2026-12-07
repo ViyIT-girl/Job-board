@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-06T14:47:09.799674+00:00",
+ "updated": "2026-12-07T17:43:02.499035+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,33 +11,35 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 24,
+   "raw": 18,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 161,
+   "raw": 162,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 697,
+   "raw": 691,
    "errors": [
     "404"
    ],
    "invalid": 0
   },
   "Lever": {
-   "status": "ok",
-   "raw": 48,
-   "errors": [],
+   "status": "failed",
+   "raw": 0,
+   "errors": [
+    "err"
+   ],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 252,
+   "raw": 247,
    "errors": [],
    "invalid": 0
   },
@@ -52,7 +54,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 693,
+   "raw": 703,
    "errors": [],
    "invalid": 0
   },
@@ -70,7 +72,7 @@
   },
   "Workable": {
    "status": "ok",
-   "raw": 418,
+   "raw": 424,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +120,8 @@
   }
  },
  "stats": {
-  "raw": 2622,
-  "kept": 70
+  "raw": 2574,
+  "kept": 59
  },
  "jobs": [
   {
@@ -364,27 +366,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "source": "Ashby",
-   "title": "AI Operations Coordinator (Marketing)",
-   "company": "Scale%20Army%20Careers",
-   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/c7b1a681-4067-42b7-9451-0c1917c73e00",
-   "location": "Remote Egypt",
-   "desc": "This role is open to candidates based in LATAM, Africa, and Eastern Europe. Please note that as this role supports U.S.-based clients, candidates must be available to work during U.S. business hours aligned with the client\u2019s time zone.\n\n\u00a0\n\nOur client operates in a fast-paced marketing environment an",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Description: This role is open to candidates based in LATAM, Africa, and Eastern Europe. Ple",
-    "Location lists only: Remote Egypt"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-23"
-  },
-  {
    "source": "Himalayas",
    "title": "Operations Manager",
    "company": "Syd Life AI",
@@ -446,6 +427,29 @@
    "first_seen": "2026-11-19"
   },
   {
+   "source": "Greenhouse",
+   "title": "Enablement Operations Manager",
+   "company": "gitlab",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943456002",
+   "location": "Remote, United States",
+   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Location lists only: Remote, United States",
+    "Sources disagree about eligibility"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [
+    "WeWorkRemotely"
+   ],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-11-16",
+   "first_seen": "2026-11-17"
+  },
+  {
    "source": "Ashby",
    "title": "Property Operations Coordinator",
    "company": "Scale%20Army%20Careers",
@@ -465,24 +469,6 @@
    "salary_hint": false,
    "posted": "2026-11-16",
    "first_seen": "2026-11-17"
-  },
-  {
-   "source": "Arbeitnow",
-   "title": "Arabic speaking Project Manager, Production",
-   "company": "LILT (Production)",
-   "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-arabic-speaking-project-manager-production-378481",
-   "location": "Remote Remote",
-   "desc": "  RESPONSIBILITIES :    Orchestrate complex workflows including translation, QA, DTP, multimedia, and linguistic sign-off for LILT\u2019s largest enterprise customers.    Engage directly with customers to clarify project requirements, ensure all assets are received, and provide accurate status updates an",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-12-06",
-   "first_seen": "2026-12-06"
   },
   {
    "source": "Greenhouse",
@@ -598,26 +584,6 @@
    "score": 0,
    "salary_hint": false,
    "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Ashby",
-   "title": "Billing Operations Manager",
-   "company": "elevenlabs",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613",
-   "location": "Remote London",
-   "desc": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Remote London"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": true,
-   "posted": "2026-11-30",
    "first_seen": "2026-12-02"
   },
   {
@@ -750,46 +716,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "source": "Lever",
-   "title": "Virtual Administrative Assistant",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/9155a543-3e43-47d1-9852-3268553b5942",
-   "location": "Philippines",
-   "desc": "Company Overview\n\u00a0\nThis is a consulting practice in Maine, founded by Marjorie Hunt, a nurse practitioner who specializes in geriatrics and dementia. The practice is consultative, not clinical, and guides families and clients through the complex, nuanced world of dementia care. It's a new kind of bu",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Philippines"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Lever",
-   "title": "Sales & Marketing Project Coordinator",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/e7c5a4d9-c10f-4d42-b17d-b61ebe991d7d",
-   "location": "Philippines",
-   "desc": "We're looking for a highly organised, creative and tech-savvy Sales & Marketing Project Coordinator to join a small, established residential construction company specialising in highend custom homes and renovations.\n\u00a0\nThis is a varied, hands-on role combining digital marketing, social media manageme",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Philippines"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-30",
-   "first_seen": "2026-11-30"
-  },
-  {
    "source": "Greenhouse",
    "title": "Senior Executive Assistant, Office of the CRO (EST / CST)",
    "company": "gitlab",
@@ -851,26 +777,6 @@
   },
   {
    "source": "Greenhouse",
-   "title": "Enablement Operations Manager",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943456002",
-   "location": "Remote, United States",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Remote, United States"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "Greenhouse",
    "title": "Executive Assistant, Marketing",
    "company": "gitlab",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937764002",
@@ -888,46 +794,6 @@
    "salary_hint": false,
    "posted": "2026-11-16",
    "first_seen": "2026-11-17"
-  },
-  {
-   "source": "Lever",
-   "title": "Executive Assistant / Personal Assistant",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/5713da92-69a2-4bec-a74d-bddb5c79838f",
-   "location": "South Africa",
-   "desc": "",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: South Africa"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-12",
-   "first_seen": "2026-11-13"
-  },
-  {
-   "source": "Lever",
-   "title": "Virtual Assistant \u2013 CRM, LinkedIn & AI Support",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/246cc975-3817-4851-9a0c-5d573cbf259f",
-   "location": "South Africa",
-   "desc": "",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: South Africa"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-12",
-   "first_seen": "2026-11-13"
   },
   {
    "source": "Greenhouse",
@@ -948,46 +814,6 @@
    "salary_hint": false,
    "posted": "2026-11-11",
    "first_seen": "2026-11-13"
-  },
-  {
-   "source": "Lever",
-   "title": "Executive Assistant & Operations Manager",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/8c9d0905-33c7-4939-ba0a-fb3a74d108a2",
-   "location": "South Africa",
-   "desc": "Company Overview A multi-location boutique fitness and wellness company with studios on the US East Coast, and a new studio opening soon. Its culture values passion, accountability, authenticity, fun, and excellence. The Founder & CEO lives in Los Angeles. Alongside the studios, the Founder is an au",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: South Africa"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-09",
-   "first_seen": "2026-11-13"
-  },
-  {
-   "source": "Greenhouse",
-   "title": "Executive Assistant, Office of the CFO",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8928552002",
-   "location": "Remote, United States",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Remote, United States"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-07",
-   "first_seen": "2026-11-24"
   },
   {
    "source": "WeWorkRemotely",
@@ -1050,16 +876,36 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "WeWorkRemotely",
-   "title": "Technical Project Manager - Network and Infra",
-   "company": "Turner & Townsend",
-   "url": "https://weworkremotely.com/remote-jobs/turner-townsend-technical-project-manager-network-and-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "UK Only",
-   "desc": " \n\n \n   Headquarters:  UK wide, UK, United Kingdom\n \n\n Company Description   At Turner   Townsend we\u2019re passionate about making the difference \u2013 we are committed to delivering Sustainable Net Zero outcomes for our clients, helping our people to realize their potential, and doing our part to create a",
+   "source": "Jobicy",
+   "title": "Business Operations Manager",
+   "company": "Airalo",
+   "url": "https://jobicy.com/jobs/167850-business-operations-manager-4",
+   "location": "France,  Italy,  Poland,  Spain,  UK",
+   "desc": " Help Us Build The Future of Travel \n At  Airalo , we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. \n Today, we're a team of 400+ peop",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: UK Only"
+    "Location lists only: France,  Italy,  Poland,  Spain,  UK"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Senior Power Delivery Project Manager",
+   "company": "AECOM",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649",
+   "location": "US Only",
+   "desc": " Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructur",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
    ],
    "conflict": false,
    "open": false,
@@ -1067,19 +913,19 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-06",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Jobicy",
-   "title": "Project Manager",
-   "company": "Alimentiv",
-   "url": "https://jobicy.com/jobs/167757-project-manager-9",
-   "location": "Argentina,  Brazil,  Mexico",
-   "desc": "  Alimentiv  is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of I",
+   "source": "WeWorkRemotely",
+   "title": "Technical Project Manager - Network and Infra",
+   "company": "Turner & Townsend",
+   "url": "https://weworkremotely.com/remote-jobs/turner-townsend-technical-project-manager-network-and-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "UK Only",
+   "desc": "\n\n \n   Headquarters:  UK wide, UK, United Kingdom\n \n\n Company Description   At Turner   Townsend we\u2019re passionate about making the difference \u2013 we are committed to delivering Sustainable Net Zero outcomes for our clients, helping our people to realize their potential, and doing our part to create a ",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Argentina,  Brazil,  Mexico"
+    "Location lists only: UK Only"
    ],
    "conflict": false,
    "open": false,
@@ -1149,46 +995,6 @@
    "salary_hint": false,
    "posted": "2026-12-04",
    "first_seen": "2026-12-04"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Technical Project Manager, Commercial Integrations",
-   "company": "QIMA",
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526",
-   "location": "UK Only",
-   "desc": " Company Description  At QIMA, we are on a mission to help our clients make products consumers can trust. We have developed compliance solutions for testing, inspection and certification (TIC) that enable supply chain agility, sustainability and product innovation. Our services are used by 30,000 bu",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: UK Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Partnerships Operations Associate",
-   "company": "TRM Labs",
-   "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
-   "location": "US Only",
-   "desc": " Build a Safer World.  TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies an",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: US Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-05"
   },
   {
    "source": "Jobicy",
@@ -1349,26 +1155,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-30",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Sr Project Manager",
-   "company": "EVERSANA",
-   "url": "https://weworkremotely.com/remote-jobs/eversana-sr-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": "\n\n \n   Headquarters:  Chicago, IL, United States\n \n\n Company Description  EVERSANA INTOUCH\u00ae\u202fis a global, full-service marketing agency network serving the life sciences industry, and is the first \u2013 and only \u2013 agency network to be part of a fully integrated commercialization platform through EVERSANA",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-29",
    "first_seen": "2026-12-05"
   },
   {
