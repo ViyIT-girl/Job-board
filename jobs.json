@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-12-07T17:43:02.499035+00:00",
+ "updated": "2026-12-08T17:19:56.454497+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 84,
+   "raw": 90,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 18,
+   "raw": 27,
    "errors": [],
    "invalid": 0
   },
@@ -23,23 +23,21 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 691,
+   "raw": 696,
    "errors": [
     "404"
    ],
    "invalid": 0
   },
   "Lever": {
-   "status": "failed",
-   "raw": 0,
-   "errors": [
-    "err"
-   ],
+   "status": "ok",
+   "raw": 51,
+   "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 247,
+   "raw": 255,
    "errors": [],
    "invalid": 0
   },
@@ -54,25 +52,25 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 703,
+   "raw": 720,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 66,
+   "raw": 65,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 140,
+   "raw": 134,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 424,
+   "raw": 430,
    "errors": [],
    "invalid": 0
   },
@@ -101,8 +99,8 @@
    "invalid": 0
   },
   "Teamtailor": {
-   "status": "empty",
-   "raw": 0,
+   "status": "ok",
+   "raw": 1,
    "errors": [],
    "invalid": 0
   },
@@ -120,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2574,
-  "kept": 59
+  "raw": 2670,
+  "kept": 68
  },
  "jobs": [
   {
@@ -150,7 +148,7 @@
    "company": "Maven Clinic",
    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  New York, NY; Remote, US (Hub cities)\n \n\n  Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end",
+   "desc": " \n\n \n   Headquarters:  New York, NY; Remote, US (Hub cities)\n \n\n  Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide en",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -170,7 +168,7 @@
    "company": "Maven Clinic",
    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  New York, New York, United States; New York, NY; Remote, US (Hub cities)\n \n\n  Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employ",
+   "desc": " \n\n \n   Headquarters:  New York, New York, United States; New York, NY; Remote, US (Hub cities)\n \n\n  Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 emplo",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -190,7 +188,7 @@
    "company": "Coinbase",
    "url": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Remote - Argentina\n \n\n  Ready to do the most impactful work of your career?  Coinbase  is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agen",
+   "desc": " \n\n \n   Headquarters:  Remote - Argentina\n \n\n  Ready to do the most impactful work of your career?  Coinbase  is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI age",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -210,7 +208,7 @@
    "company": "Coinbase",
    "url": "https://weworkremotely.com/remote-jobs/coinbase-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Remote - Singapore\n \n\n  Ready to do the most impactful work of your career?   Coinbase   is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI ag",
+   "desc": " \n\n \n   Headquarters:  Remote - Singapore\n \n\n  Ready to do the most impactful work of your career?   Coinbase   is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI a",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -230,7 +228,7 @@
    "company": "Dropbox",
    "url": "https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Remote - Canada: Select locations\n \n\n  Role Description  \n  As a Business Operations Manager supporting Customer Success at Dropbox, you will own the day-to-day business operations of Planhat and related Customer Success applications. You will translate business needs into reli",
+   "desc": " \n\n \n   Headquarters:  Remote - Canada: Select locations\n \n\n  Role Description  \n  As a Business Operations Manager supporting Customer Success at Dropbox, you will own the day-to-day business operations of Planhat and related Customer Success applications. You will translate business needs into rel",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -250,7 +248,7 @@
    "company": "Stripe",
    "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  US-Remote\n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new busi",
+   "desc": " \n\n \n   Headquarters:  US-Remote\n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new bus",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -290,7 +288,7 @@
    "company": "Abnormal",
    "url": "https://weworkremotely.com/remote-jobs/abnormal-data-strategy-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Remote - USA\n \n\n About the Role \n As the Data Strategy and Operations Manager at Abnormal AI, you will own our go-to-market data quality strategy and serve as the steward of data across Salesforce and the systems around it. You will design the processes, controls, and intellige",
+   "desc": " \n\n \n   Headquarters:  Remote - USA\n \n\n About the Role \n As the Data Strategy and Operations Manager at Abnormal AI, you will own our go-to-market data quality strategy and serve as the steward of data across Salesforce and the systems around it. You will design the processes, controls, and intellig",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -310,7 +308,7 @@
    "company": "Stripe",
    "url": "https://weworkremotely.com/remote-jobs/stripe-commercial-credit-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Chicago, Atlanta, US-Remote, Toronto \n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their reve",
+   "desc": " \n\n \n   Headquarters:  Chicago, Atlanta, US-Remote, Toronto \n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their rev",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -330,7 +328,7 @@
    "company": "Justworks",
    "url": "https://weworkremotely.com/remote-jobs/justworks-project-manager-financial-benefits?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Remote - U.S.A.\n \n\n   Who We Are  \n  At Justworks, you\u2019ll enjoy a welcoming and casual environment, great benefits, wellness program offerings, company retreats, and the ability to interact with and learn from leaders in the startup community. We work hard and care about our mo",
+   "desc": " \n\n \n   Headquarters:  Remote - U.S.A.\n \n\n   Who We Are  \n  At Justworks, you\u2019ll enjoy a welcoming and casual environment, great benefits, wellness program offerings, company retreats, and the ability to interact with and learn from leaders in the startup community. We work hard and care about our m",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -343,6 +341,26 @@
    "salary_hint": false,
    "posted": "2026-11-26",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Executive Assistant",
+   "company": "LaunchDarkly",
+   "url": "https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "location": "Anywhere in the World",
+   "desc": " \n\n \n   Headquarters:  Remote - US\n \n\n  About the Job:  \n LaunchDarkly is seeking an Executive Assistant to partner closely with our Chief Revenue Officer and support the broader global Revenue organization as it scales. \n This role will help the CRO stay focused on the highest-priority work by mana",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-11-25",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "Workable",
@@ -391,7 +409,7 @@
    "company": "Coinbase",
    "url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  Remote - USA\n \n\n  Ready to do the most impactful work of your career? At  Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it\u2019s a place to be p",
+   "desc": " \n\n \n   Headquarters:  Remote - USA\n \n\n  Ready to do the most impactful work of your career? At  Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it\u2019s a place to be ",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -471,6 +489,26 @@
    "first_seen": "2026-11-17"
   },
   {
+   "source": "Ashby",
+   "title": "Billing Operations Manager",
+   "company": "elevenlabs",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613",
+   "location": "Remote London",
+   "desc": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Remote London"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": true,
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-08"
+  },
+  {
    "source": "Greenhouse",
    "title": "Project Manager - India",
    "company": "alpaca",
@@ -508,29 +546,6 @@
    "salary_hint": false,
    "posted": "2026-12-02",
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Executive Assistant",
-   "company": "LaunchDarkly",
-   "url": "https://jobicy.com/jobs/165117-executive-assistant-5",
-   "location": "USA",
-   "desc": "  About the Job:  \n  LaunchDarkly  is seeking an Executive Assistant to partner closely with our Chief Revenue Officer and support the broader global Revenue organization as it scales. \n This role will help the CRO stay focused on the highest-priority work by managing their calendar, travel, meeting",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [
-    "Location lists only: USA",
-    "Sources disagree about eligibility"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [
-    "WeWorkRemotely"
-   ],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Himalayas",
@@ -664,7 +679,7 @@
    "company": "Mercury",
    "url": "https://weworkremotely.com/remote-jobs/mercury-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
    "location": "Anywhere in the World",
-   "desc": "\n\n \n   Headquarters:  San Francisco, CA, New York, NY, Portland, OR, or Remote within United States\n \n\n At Mercury, we\u2019re building financial products that help businesses operate and grow.Delivering that work requires strong coordination across Product, Engineering and Design, along with thoughtful ",
+   "desc": " \n\n \n   Headquarters:  San Francisco, CA, New York, NY, Portland, OR, or Remote within United States\n \n\n At Mercury, we\u2019re building financial products that help businesses operate and grow.Delivering that work requires strong coordination across Product, Engineering and Design, along with thoughtful",
    "direct": false,
    "eligibility": "verify",
    "evidence": [
@@ -714,6 +729,106 @@
    "salary_hint": false,
    "posted": "2026-11-18",
    "first_seen": "2026-11-20"
+  },
+  {
+   "source": "Lever",
+   "title": "Operations Administrative Coordinator",
+   "company": "assist-world",
+   "url": "https://jobs.lever.co/assist-world/d7e5a910-015a-4615-8b2b-b9d0fedce6c8",
+   "location": "Philippines",
+   "desc": "Position Overview\nWe are seeking a highly organized, detail-oriented, and proactive Operations Administrative Coordinator to provide day-to-day administrative and operational support to our Director of Operations. This individual will help streamline communications, purchasing, documentation, report",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Philippines"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "Ashby",
+   "title": "Partner Operations Manager",
+   "company": "lovable",
+   "url": "https://jobs.ashbyhq.com/lovable/3b4a9b39-b1b9-4ec3-8f43-57f26c16ee66",
+   "location": "Stockholm",
+   "desc": "TL;DR: You\u2019ll build and run the systems behind Lovable\u2019s partner business. That covers two motions: our Solution Partner Program, which has grown past 6,000 agencies and consultancies in a matter of months, and our strategic partnerships with global technology and cloud companies. About 60% of the j",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Stockholm"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "Ashby",
+   "title": "Executive Assistant",
+   "company": "lovable",
+   "url": "https://jobs.ashbyhq.com/lovable/5b1bb207-b54d-426f-a263-6f7173717516",
+   "location": "New York City",
+   "desc": "TL;DR: We're looking for an exceptional Executive Operations partner for a career-defining chapter at Lovable. You will support two of our most senior leaders, Lauren Rhode (Head of Revenue) and Brad Armstrong (Chief Strategy Officer), as the partner who keeps their worlds running seamlessly: calend",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: New York City"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "Lever",
+   "title": "Virtual Administrative Assistant",
+   "company": "assist-world",
+   "url": "https://jobs.lever.co/assist-world/9155a543-3e43-47d1-9852-3268553b5942",
+   "location": "Philippines",
+   "desc": "Company Overview\n\u00a0\nThis is a consulting practice in Maine, founded by Marjorie Hunt, a nurse practitioner who specializes in geriatrics and dementia. The practice is consultative, not clinical, and guides families and clients through the complex, nuanced world of dementia care. It's a new kind of bu",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Philippines"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "Lever",
+   "title": "Sales & Marketing Project Coordinator",
+   "company": "assist-world",
+   "url": "https://jobs.lever.co/assist-world/e7c5a4d9-c10f-4d42-b17d-b61ebe991d7d",
+   "location": "Philippines",
+   "desc": "We're looking for a highly organised, creative and tech-savvy Sales & Marketing Project Coordinator to join a small, established residential construction company specialising in highend custom homes and renovations.\n\u00a0\nThis is a varied, hands-on role combining digital marketing, social media manageme",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Philippines"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-11-30",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "Greenhouse",
@@ -796,6 +911,46 @@
    "first_seen": "2026-11-17"
   },
   {
+   "source": "Lever",
+   "title": "Executive Assistant / Personal Assistant",
+   "company": "assist-world",
+   "url": "https://jobs.lever.co/assist-world/5713da92-69a2-4bec-a74d-bddb5c79838f",
+   "location": "South Africa",
+   "desc": "",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: South Africa"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-11-12",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "Lever",
+   "title": "Virtual Assistant \u2013 CRM, LinkedIn & AI Support",
+   "company": "assist-world",
+   "url": "https://jobs.lever.co/assist-world/246cc975-3817-4851-9a0c-5d573cbf259f",
+   "location": "South Africa",
+   "desc": "",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: South Africa"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-11-12",
+   "first_seen": "2026-12-08"
+  },
+  {
    "source": "Greenhouse",
    "title": "Senior Professional Services Project Manager, Paris",
    "company": "gitlab",
@@ -814,6 +969,26 @@
    "salary_hint": false,
    "posted": "2026-11-11",
    "first_seen": "2026-11-13"
+  },
+  {
+   "source": "Lever",
+   "title": "Executive Assistant & Operations Manager",
+   "company": "assist-world",
+   "url": "https://jobs.lever.co/assist-world/8c9d0905-33c7-4939-ba0a-fb3a74d108a2",
+   "location": "South Africa",
+   "desc": "Company Overview A multi-location boutique fitness and wellness company with studios on the US East Coast, and a new studio opening soon. Its culture values passion, accountability, authenticity, fun, and excellence. The Founder & CEO lives in Los Angeles. Alongside the studios, the Founder is an au",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: South Africa"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-11-09",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "WeWorkRemotely",
@@ -876,32 +1051,72 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "Jobicy",
-   "title": "Business Operations Manager",
-   "company": "Airalo",
-   "url": "https://jobicy.com/jobs/167850-business-operations-manager-4",
-   "location": "France,  Italy,  Poland,  Spain,  UK",
-   "desc": " Help Us Build The Future of Travel \n At  Airalo , we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. \n Today, we're a team of 400+ peop",
+   "source": "Arbeitnow",
+   "title": "Microsoft Principle Project Manager (m/w/d)",
+   "company": "mi.ro Personalvermittlung",
+   "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/microsoft-principle-project-manager-berlin-436251",
+   "location": "Remote Berlin",
+   "desc": "  Krisenprojekte | Microsoft-Technologien | Turnaround-Management   Hier \u00fcbernehmen Sie Verantwortung f\u00fcr strategisch wichtige Microsoft-Gro\u00dfprojekte, die aus dem Takt geraten sind \u2013 und bringen sie mit Ihrer Erfahrung, F\u00fchrungskraft und klarem Kurs zur\u00fcck auf Erfolgsspur.  Aufgaben   Sie \u00fcbernehmen",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: France,  Italy,  Poland,  Spain,  UK"
+    "Location lists only: Remote Berlin"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-07"
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Project Manager \u2013Transmission & Distribution (Remote)",
+   "company": "AECOM",
+   "url": "https://weworkremotely.com/remote-jobs/aecom-project-manager-transmission-distribution-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  Houston, TX, United States\n \n\n Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communi",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Project Manager",
+   "company": "Netrix Global",
+   "url": "https://weworkremotely.com/remote-jobs/netrix-global-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "Europe Only",
+   "desc": " \n\n \n   Headquarters:  Bulgaria\n \n\n  About The Opportunity    Netrix Global is looking for a    Project Manager    to join our Services Transition Team within Netrix Managed Services. The Managed Services Project Manager (MS PM) is responsible for managing the onboard or startup of Netrix managed se",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Europe Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "RemoteOK",
-   "title": "Senior Power Delivery Project Manager",
-   "company": "AECOM",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649",
+   "title": "Project Manager, Curriculum Adoption",
+   "company": "CommonLit",
+   "url": "https://remoteOK.com/remote-jobs/remote-project-manager-curriculum-adoption-commonlit-1138713",
    "location": "US Only",
-   "desc": " Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructur",
+   "desc": " CommonLit is a nonprofit education technology organization dedicated to ensuring that all students, especially students in Title I schools, graduate with the reading, writing, communication, and problem-solving skills they need to be successful in college and beyond. We envision a world where all s",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -912,8 +1127,8 @@
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-12-06",
-   "first_seen": "2026-12-07"
+   "posted": "2026-12-07",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "WeWorkRemotely",
@@ -921,7 +1136,7 @@
    "company": "Turner & Townsend",
    "url": "https://weworkremotely.com/remote-jobs/turner-townsend-technical-project-manager-network-and-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "UK Only",
-   "desc": "\n\n \n   Headquarters:  UK wide, UK, United Kingdom\n \n\n Company Description   At Turner   Townsend we\u2019re passionate about making the difference \u2013 we are committed to delivering Sustainable Net Zero outcomes for our clients, helping our people to realize their potential, and doing our part to create a ",
+   "desc": " \n\n \n   Headquarters:  UK wide, UK, United Kingdom\n \n\n Company Description   At Turner   Townsend we\u2019re passionate about making the difference \u2013 we are committed to delivering Sustainable Net Zero outcomes for our clients, helping our people to realize their potential, and doing our part to create a",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -1062,7 +1277,7 @@
    "company": "Turnitin, LLC",
    "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-technical-project-manager-technical-support-eastern-time-zone-usa-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "location": "USA Only",
-   "desc": "\n\n \n   Headquarters:  Washington, DC, United States\n \n\n Company Description  When you join Turnitin, you'll be welcomed into a company that is a recognized innovator in global education. For over 25 years, Turnitin has partnered with educators and institutions to develop learning integrity solutions",
+   "desc": " \n\n \n   Headquarters:  Washington, DC, United States\n \n\n Company Description  When you join Turnitin, you'll be welcomed into a company that is a recognized innovator in global education. For over 25 years, Turnitin has partnered with educators and institutions to develop learning integrity solution",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -1083,7 +1298,7 @@
    "company": "Anovia",
    "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
    "location": "Asia Only",
-   "desc": "\n\n \n   Headquarters:  India\n \n\n Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical suppor",
+   "desc": " \n\n \n   Headquarters:  India\n \n\n Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical suppo",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -1096,46 +1311,6 @@
    "salary_hint": false,
    "posted": "2026-12-01",
    "first_seen": "2026-12-05"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Associate Project Manager, Market Access Marketing",
-   "company": "Precision Medicine Group",
-   "url": "https://jobicy.com/jobs/165146-associate-project-manager-market-access-marketing",
-   "location": "USA",
-   "desc": " Do you believe the best ideas happen when people work together? We\u2019re looking for a Rhythm Coordinator who turns meetings into momentum and transforms diverse perspectives into shared success. If you love connecting dots, and people, this is your stage.  \n The  Associate Project Manager  oversees p",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Chief of Staff",
-   "company": "BJAK",
-   "url": "https://jobicy.com/jobs/165266-chief-of-staff-2",
-   "location": "Thailand",
-   "desc": "  About  BJAK   \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. \n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. T",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Thailand"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "WeWorkRemotely",
@@ -1163,7 +1338,7 @@
    "company": "M3USA",
    "url": "https://weworkremotely.com/remote-jobs/m3usa-project-manager-quantitative-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "USA Only",
-   "desc": "\n\n \n   Headquarters:  Fort Washington, PA, United States\n \n\n Company Description  M3 USA is at the forefront of healthcare innovation, offering digital solutions across healthcare, life sciences, pharmaceuticals, and more. Since our inception in 2000, we\u2019ve seen remarkable growth, fueled by our miss",
+   "desc": " \n\n \n   Headquarters:  Fort Washington, PA, United States\n \n\n Company Description  M3 USA is at the forefront of healthcare innovation, offering digital solutions across healthcare, life sciences, pharmaceuticals, and more. Since our inception in 2000, we\u2019ve seen remarkable growth, fueled by our mis",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -1284,7 +1459,7 @@
    "company": "Smart Suites",
    "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Asia Only",
-   "desc": "\n\n \n   Headquarters:  National Capital District, Philippines\n      URL:   https://smartsuites.com.au \n \n\n  About the Company   \n Smart Suites manages a portfolio of over 100 rooms for short-term vacation rentals across Rocklea, Sunnybank, Acacia Ridge, Carina, and Kuraby in Queensland, Australia. Gu",
+   "desc": " \n\n \n   Headquarters:  National Capital District, Philippines\n      URL:   https://smartsuites.com.au \n \n\n  About the Company   \n Smart Suites manages a portfolio of over 100 rooms for short-term vacation rentals across Rocklea, Sunnybank, Acacia Ridge, Carina, and Kuraby in Queensland, Australia. G",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
