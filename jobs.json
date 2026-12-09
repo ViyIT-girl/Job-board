@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-12-08T17:19:56.454497+00:00",
+ "updated": "2026-12-09T19:31:55.117302+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 90,
+   "raw": 78,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 27,
+   "raw": 21,
    "errors": [],
    "invalid": 0
   },
@@ -23,7 +23,7 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 696,
+   "raw": 704,
    "errors": [
     "404"
    ],
@@ -31,13 +31,13 @@
   },
   "Lever": {
    "status": "ok",
-   "raw": 51,
+   "raw": 50,
    "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 255,
+   "raw": 250,
    "errors": [],
    "invalid": 0
   },
@@ -52,31 +52,31 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 720,
+   "raw": 775,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 65,
+   "raw": 64,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 134,
+   "raw": 129,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 430,
+   "raw": 418,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 37,
+   "raw": 23,
    "errors": [],
    "invalid": 0
   },
@@ -118,7 +118,7 @@
   }
  },
  "stats": {
-  "raw": 2670,
+  "raw": 2677,
   "kept": 68
  },
  "jobs": [
@@ -343,26 +343,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "WeWorkRemotely",
-   "title": "Executive Assistant",
-   "company": "LaunchDarkly",
-   "url": "https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "location": "Anywhere in the World",
-   "desc": " \n\n \n   Headquarters:  Remote - US\n \n\n  About the Job:  \n LaunchDarkly is seeking an Executive Assistant to partner closely with our Chief Revenue Officer and support the broader global Revenue organization as it scales. \n This role will help the CRO stay focused on the highest-priority work by mana",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-25",
-   "first_seen": "2026-12-08"
-  },
-  {
    "source": "Workable",
    "title": "Operations Associate",
    "company": "pearltalent",
@@ -468,25 +448,43 @@
    "first_seen": "2026-11-17"
   },
   {
-   "source": "Ashby",
-   "title": "Property Operations Coordinator",
-   "company": "Scale%20Army%20Careers",
-   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/bd3d2c02-f67e-4d54-83bd-ae6b9694b9fc",
-   "location": "Remote Egypt",
-   "desc": "This role is open to candidates based in LATAM, Africa, and Eastern Europe. Please note that as this role supports U.S.-based clients, candidates must be available to work during U.S. business hours aligned with the client\u2019s time zone.\n\n\u00a0\n\nOur client is a hospitality and property management company ",
-   "direct": true,
+   "source": "Arbeitnow",
+   "title": "IT Operations Manager",
+   "company": "Joko",
+   "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-it-operations-manager-428626",
+   "location": "Remote Remote",
+   "desc": " At Joko, our mission is to help consumers save time and money when shopping online or in-store.   Founded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+",
+   "direct": false,
    "eligibility": "verify",
-   "evidence": [
-    "Description: This role is open to candidates based in LATAM, Africa, and Eastern Europe. Ple",
-    "Location lists only: Remote Egypt"
-   ],
-   "conflict": true,
+   "evidence": [],
+   "conflict": false,
    "open": false,
    "also_on": [],
-   "score": 2,
+   "score": 0,
    "salary_hint": false,
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-17"
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "Greenhouse",
+   "title": "Project Manager - LATAM",
+   "company": "alpaca",
+   "url": "https://job-boards.greenhouse.io/alpaca/jobs/6277381004",
+   "location": "Remote - Americas ",
+   "desc": " div class= content-intro   p  strong Who We Are: /strong  /p \n p  strong Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure nbsp; /strong for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more. br  br Amongst our subsidiaries, Alpaca is a licensed f",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Remote - Americas ",
+    "Title suggests a region: Project Manager - LATAM"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": true,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-09"
   },
   {
    "source": "Ashby",
@@ -693,24 +691,6 @@
    "salary_hint": false,
    "posted": "2026-11-23",
    "first_seen": "2026-12-05"
-  },
-  {
-   "source": "Himalayas",
-   "title": "Investment fund Operations Coordinator",
-   "company": "Kinship Ventures",
-   "url": "https://himalayas.app/companies/kinship-ventures/jobs/investment-fund-operations-coordinator?utm_source=api",
-   "location": "",
-   "desc": " Full-time \u00b7 Contractor \u00b7 Remote \u00b7 Monthly salary: $4,000 to $5,500 USD Worldwide, with partial overlap with Pacific Time required  About the role  You coordinate fund operations in the back office of  Kinship Ventures , engaged through Trolley. You own the records behind every investor, deal and re",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-11-21",
-   "first_seen": "2026-11-21"
   },
   {
    "source": "RemoteOK",
@@ -1031,32 +1011,12 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "WeWorkRemotely",
-   "title": "Operations Manager, Community",
-   "company": "Taste Labs",
-   "url": "https://weworkremotely.com/remote-jobs/taste-labs-operations-manager-community?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  United States\n      URL:   https://tastelabs.com/ \n \n\n  About the company   Taste Labs is building the data and infrastructure layer for taste.  Our goal is to end AI slop. To make AI feel right, not just be correct. We raised $18.5M in seed co-led by Amplify and CRV, and most",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-11-21",
-   "first_seen": "2026-12-05"
-  },
-  {
    "source": "Arbeitnow",
-   "title": "Microsoft Principle Project Manager (m/w/d)",
-   "company": "mi.ro Personalvermittlung",
-   "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/microsoft-principle-project-manager-berlin-436251",
+   "title": "Senior Customer Operations Manager (m/w/d) \u2013 Vollzeit, deutschlandweit im Home Office",
+   "company": "Hrmony GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
    "location": "Remote Berlin",
-   "desc": "  Krisenprojekte | Microsoft-Technologien | Turnaround-Management   Hier \u00fcbernehmen Sie Verantwortung f\u00fcr strategisch wichtige Microsoft-Gro\u00dfprojekte, die aus dem Takt geraten sind \u2013 und bringen sie mit Ihrer Erfahrung, F\u00fchrungskraft und klarem Kurs zur\u00fcck auf Erfolgsspur.  Aufgaben   Sie \u00fcbernehmen",
+   "desc": "  Dein typischer Arbeitstag bei Hrmony? K\u00f6nnte so aussehen:   Ein Firmenkunde meldet sich mit einem komplizierten Sonderfall bei der Abrechnung. Statt einer langen Mail-Kette greifst du zum H\u00f6rer, kl\u00e4rst die Situation im direkten Gespr\u00e4ch und entscheidest selbst, wie wir den Fall l\u00f6sen. Danach pr\u00fcfs",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -1067,8 +1027,68 @@
    "also_on": [],
    "score": -3,
    "salary_hint": false,
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Global Sales Project Manager",
+   "company": "Docplanner",
+   "url": "https://jobicy.com/jobs/168177-global-sales-project-manager",
+   "location": "Spain",
+   "desc": "  Company Description  \n At  Docplanner  Group, we\u2019re on a mission to help people live longer, healthier lives. As the world\u2019s largest healthcare platform, each month, we connect 24 million patients with 280k doctors across 13 countries (through brands like ZnanyLekarz, Doctoralia, MioDottore, Dokto",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Spain"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-09",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Senior Project Manager, Automation & AI Transformation",
+   "company": "Ensono",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
+   "location": "Europe",
+   "desc": "  \n \n  Ensono is a fast-paced, global hybrid IT services provider whose purpose is to be a  relentless ally ,  disrupt the status quo , and  unleash clients to do great things .  \n  The Senior Project Manager, Automation   AI Transformation leads cross-functional projects that improve how Ensono ope",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Europe"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
    "posted": "2026-12-08",
-   "first_seen": "2026-12-08"
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Chief of Staff",
+   "company": "Oscilar",
+   "url": "https://weworkremotely.com/remote-jobs/oscilar-chief-of-staff?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  Remote\n \n\n  About Oscilar   At  Oscilar , we're building the most advanced  AI Risk Decisioning\u2122 Platform . Banks, fintechs, and digitally native organizations rely on us to manage fraud, credit, and compliance risk using the power of AI.  We're bringing together exceptional t",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-09"
   },
   {
    "source": "WeWorkRemotely",
@@ -1109,6 +1129,26 @@
    "salary_hint": false,
    "posted": "2026-12-08",
    "first_seen": "2026-12-08"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Executive Assistant (100% remote)",
+   "company": "Tether Operations Limited",
+   "url": "https://weworkremotely.com/remote-jobs/tether-operations-limited-executive-assistant-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "location": "UK Only",
+   "desc": " \n\n \n   Headquarters:  London, Greater London, United Kingdom\n \n\n   Join Tether and Shape the Future of Digital Finance    At Tether, we\u2019re not just building products, we\u2019re pioneering a global financial revolution. Our cutting-edge solutions empower businesses\u2014from exchanges and wallets to payment ",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: UK Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-08",
+   "first_seen": "2026-12-09"
   },
   {
    "source": "RemoteOK",
@@ -1172,26 +1212,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "source": "RemoteOK",
-   "title": "Technical Project Manager (Agile Delivery)",
-   "company": "Urrly",
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-project-manager-agile-delivery-urrly-1138624",
-   "location": "US Only",
-   "desc": " Technical Project Manager (Agile Delivery) \n  Work model: Remote  \n Our client partners with health plans and provider groups to bring preventive care and follow-up to members at home, in clinics, and by video. Its clinical teams and technology help members get recommended screenings, identify heal",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: US Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-05",
-   "first_seen": "2026-12-06"
-  },
-  {
    "source": "Jobicy",
    "title": "Chief of Staff",
    "company": "LaunchDarkly",
@@ -1209,26 +1229,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Senior Project Manager, Platform",
-   "company": "Amplify",
-   "url": "https://jobicy.com/jobs/166460-senior-project-manager-platform",
-   "location": "USA",
-   "desc": "  About  Amplify   \n Amplify helps teachers bring delight and rigor to students every day. We have become a leader in K\u201312 literacy, biliteracy, math, and science by building inspiring teaching and learning experiences based on research. The Amplify Classroom platform combines curriculum, assessment",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-03",
    "first_seen": "2026-12-04"
   },
   {
