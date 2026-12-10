@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-12-09T19:31:55.117302+00:00",
+ "updated": "2026-12-10T21:31:43.027507+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 78,
+   "raw": 84,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 21,
+   "raw": 18,
    "errors": [],
    "invalid": 0
   },
@@ -23,7 +23,7 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 704,
+   "raw": 697,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 250,
+   "raw": 257,
    "errors": [],
    "invalid": 0
   },
@@ -52,31 +52,31 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 775,
+   "raw": 787,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 64,
+   "raw": 65,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 129,
+   "raw": 128,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 418,
+   "raw": 402,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 23,
+   "raw": 41,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2677,
-  "kept": 68
+  "raw": 2694,
+  "kept": 61
  },
  "jobs": [
   {
@@ -141,6 +141,26 @@
    "salary_hint": true,
    "posted": "2026-11-24",
    "first_seen": "2026-11-24"
+  },
+  {
+   "source": "Himalayas",
+   "title": "Virtual Assistant (Flex-Time) (Remote/Global)",
+   "company": "Motu Novu LLC",
+   "url": "https://himalayas.app/companies/motu-novu-llc/jobs/virtual-assistant-flex-remote-global?utm_source=api",
+   "location": "",
+   "desc": " Basics   Type:  Independent Contractor  Schedule:  Flex-Time (5-15 hours/week)  Education:  Any  Work Experience : Any  Location:  Remote  Motu Novu seeks a virtual assistant fluent in American English who will work remotely as an independent contractor to support the firm\u2019s partners in several day",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Title: Virtual Assistant (Flex-Time) (Remote/Global)"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 3,
+   "salary_hint": true,
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10"
   },
   {
    "source": "WeWorkRemotely",
@@ -243,6 +263,26 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "Himalayas",
+   "title": "Live Operations Manager",
+   "company": "Yodo1",
+   "url": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
+   "location": "",
+   "desc": " \ud83c\udf0d Work From Anywhere \ud83c\udf0d    You will: Join the live ops team behind Transformers: Earth Wars, a 10M+ downloads build-and-battle mobile game played by millions of players worldwide. You'll help drive revenue and engagement through the ideation and execution of bundles, in-game events, and seasonal cam",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Description: \ud83c\udf0d Work From Anywhere \ud83c\udf0d You will: Join the"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-02",
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "WeWorkRemotely",
    "title": "Fraud Operations Manager",
    "company": "Stripe",
@@ -300,26 +340,6 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-27",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Commercial Credit Operations Manager",
-   "company": "Stripe",
-   "url": "https://weworkremotely.com/remote-jobs/stripe-commercial-credit-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "Anywhere in the World",
-   "desc": " \n\n \n   Headquarters:  Chicago, Atlanta, US-Remote, Toronto \n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their rev",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-26",
    "first_seen": "2026-12-05"
   },
   {
@@ -404,6 +424,29 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "Greenhouse",
+   "title": "Executive Assistant, Office of the CTO ",
+   "company": "gitlab",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940703002",
+   "location": "Remote, Canada; Remote, United States",
+   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Location lists only: Remote, Canada; Remote, United States",
+    "Sources disagree about eligibility"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [
+    "WeWorkRemotely"
+   ],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-11-19",
+   "first_seen": "2026-11-19"
+  },
+  {
    "source": "Ashby",
    "title": "Production & Operations Manager",
    "company": "Scale%20Army%20Careers",
@@ -425,35 +468,12 @@
    "first_seen": "2026-11-19"
   },
   {
-   "source": "Greenhouse",
-   "title": "Enablement Operations Manager",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8943456002",
-   "location": "Remote, United States",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Location lists only: Remote, United States",
-    "Sources disagree about eligibility"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [
-    "WeWorkRemotely"
-   ],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "source": "Arbeitnow",
-   "title": "IT Operations Manager",
-   "company": "Joko",
-   "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-it-operations-manager-428626",
-   "location": "Remote Remote",
-   "desc": " At Joko, our mission is to help consumers save time and money when shopping online or in-store.   Founded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+",
+   "source": "Himalayas",
+   "title": "CPT-11837 Executive & Operations Virtual Assistant",
+   "company": "20four7VA",
+   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
+   "location": "",
+   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
    "direct": false,
    "eligibility": "verify",
    "evidence": [],
@@ -462,8 +482,8 @@
    "also_on": [],
    "score": 0,
    "salary_hint": false,
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-09"
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "Greenhouse",
@@ -544,24 +564,6 @@
    "salary_hint": false,
    "posted": "2026-12-02",
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "Himalayas",
-   "title": "CPT-11837 Executive & Operations Virtual Assistant",
-   "company": "20four7VA",
-   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
-   "location": "",
-   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
   },
   {
    "source": "Himalayas",
@@ -832,26 +834,6 @@
   },
   {
    "source": "Greenhouse",
-   "title": "Executive Assistant, Office of the CTO ",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940703002",
-   "location": "Remote, Canada; Remote, United States",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Remote, Canada; Remote, United States"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "source": "Greenhouse",
    "title": "Executive Assistant, Product and Marketing",
    "company": "gitlab",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8948559002",
@@ -951,26 +933,6 @@
    "first_seen": "2026-11-13"
   },
   {
-   "source": "Lever",
-   "title": "Executive Assistant & Operations Manager",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/8c9d0905-33c7-4939-ba0a-fb3a74d108a2",
-   "location": "South Africa",
-   "desc": "Company Overview A multi-location boutique fitness and wellness company with studios on the US East Coast, and a new studio opening soon. Its culture values passion, accountability, authenticity, fun, and excellence. The Founder & CEO lives in Los Angeles. Alongside the studios, the Founder is an au",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: South Africa"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-09",
-   "first_seen": "2026-12-08"
-  },
-  {
    "source": "WeWorkRemotely",
    "title": "Corporate & Integration Operations Associate",
    "company": "3Y Health",
@@ -1011,44 +973,24 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "Arbeitnow",
-   "title": "Senior Customer Operations Manager (m/w/d) \u2013 Vollzeit, deutschlandweit im Home Office",
-   "company": "Hrmony GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
-   "location": "Remote Berlin",
-   "desc": "  Dein typischer Arbeitstag bei Hrmony? K\u00f6nnte so aussehen:   Ein Firmenkunde meldet sich mit einem komplizierten Sonderfall bei der Abrechnung. Statt einer langen Mail-Kette greifst du zum H\u00f6rer, kl\u00e4rst die Situation im direkten Gespr\u00e4ch und entscheidest selbst, wie wir den Fall l\u00f6sen. Danach pr\u00fcfs",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Remote Berlin"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-09"
-  },
-  {
    "source": "Jobicy",
-   "title": "Global Sales Project Manager",
-   "company": "Docplanner",
-   "url": "https://jobicy.com/jobs/168177-global-sales-project-manager",
-   "location": "Spain",
-   "desc": "  Company Description  \n At  Docplanner  Group, we\u2019re on a mission to help people live longer, healthier lives. As the world\u2019s largest healthcare platform, each month, we connect 24 million patients with 280k doctors across 13 countries (through brands like ZnanyLekarz, Doctoralia, MioDottore, Dokto",
+   "title": "Financial Crime Operations Manager, Anti-Money Laundering",
+   "company": "Monzo",
+   "url": "https://jobicy.com/jobs/168320-financial-crime-operations-manager-anti-money-laundering",
+   "location": "UK",
+   "desc": "   \ud83d\ude80 We\u2019re on a mission to make money work for everyone.   \n We\u2019re waving goodbye to the complicated and confusing ways of traditional banking. \n After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as  personal  and  business  bank accounts,",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Spain"
+    "Location lists only: UK"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-12-09",
-   "first_seen": "2026-12-09"
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-10"
   },
   {
    "source": "RemoteOK",
@@ -1092,26 +1034,6 @@
   },
   {
    "source": "WeWorkRemotely",
-   "title": "Project Manager \u2013Transmission & Distribution (Remote)",
-   "company": "AECOM",
-   "url": "https://weworkremotely.com/remote-jobs/aecom-project-manager-transmission-distribution-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Houston, TX, United States\n \n\n Company Description   Work with Us. Change the World.   At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communi",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "WeWorkRemotely",
    "title": "Project Manager",
    "company": "Netrix Global",
    "url": "https://weworkremotely.com/remote-jobs/netrix-global-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
@@ -1128,46 +1050,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-08",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Executive Assistant (100% remote)",
-   "company": "Tether Operations Limited",
-   "url": "https://weworkremotely.com/remote-jobs/tether-operations-limited-executive-assistant-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "location": "UK Only",
-   "desc": " \n\n \n   Headquarters:  London, Greater London, United Kingdom\n \n\n   Join Tether and Shape the Future of Digital Finance    At Tether, we\u2019re not just building products, we\u2019re pioneering a global financial revolution. Our cutting-edge solutions empower businesses\u2014from exchanges and wallets to payment ",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: UK Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Project Manager, Curriculum Adoption",
-   "company": "CommonLit",
-   "url": "https://remoteOK.com/remote-jobs/remote-project-manager-curriculum-adoption-commonlit-1138713",
-   "location": "US Only",
-   "desc": " CommonLit is a nonprofit education technology organization dedicated to ensuring that all students, especially students in Title I schools, graduate with the reading, writing, communication, and problem-solving skills they need to be successful in college and beyond. We envision a world where all s",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: US Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-07",
    "first_seen": "2026-12-08"
   },
   {
@@ -1229,26 +1111,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Administrative Assistant",
-   "company": "Kairos Power",
-   "url": "https://jobicy.com/jobs/165564-administrative-assistant",
-   "location": "USA",
-   "desc": "  Company Overview  \n  Kairos Power  is a new nuclear energy technology and engineering company whose mission is to enable the world\u2019s transition to clean energy, with the ultimate goal to dramatically improve people\u2019s quality of life while protecting the environment. This goal will be accomplished ",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-03",
    "first_seen": "2026-12-04"
   },
   {
