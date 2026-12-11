@@ -1,29 +1,29 @@
 {
  "schema": 1,
- "updated": "2026-12-10T21:31:43.027507+00:00",
+ "updated": "2026-12-11T22:33:59.533332+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 84,
+   "raw": 78,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 18,
+   "raw": 21,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 162,
+   "raw": 166,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 697,
+   "raw": 691,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 257,
+   "raw": 261,
    "errors": [],
    "invalid": 0
   },
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 787,
+   "raw": 793,
    "errors": [],
    "invalid": 0
   },
@@ -64,19 +64,19 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 128,
+   "raw": 130,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 402,
+   "raw": 410,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 41,
+   "raw": 39,
    "errors": [],
    "invalid": 0
   },
@@ -99,8 +99,8 @@
    "invalid": 0
   },
   "Teamtailor": {
-   "status": "ok",
-   "raw": 1,
+   "status": "empty",
+   "raw": 0,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2694,
-  "kept": 61
+  "raw": 2706,
+  "kept": 62
  },
  "jobs": [
   {
@@ -203,6 +203,69 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "Ashby",
+   "title": "Project Manager",
+   "company": "Scale%20Army%20Careers",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/c011934c-2fec-4091-826c-360ce29b4f1c",
+   "location": "Remote Egypt",
+   "desc": "This role is open to candidates based in LATAM, Africa, and Eastern Europe. Please note that as this role supports U.S.-based clients, candidates must be available to work during U.S. business hours aligned with the client\u2019s time zone.\n\n\u00a0\n\nOur client is a mission-driven nonprofit organization that u",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Description: This role is open to candidates based in LATAM, Africa, and Eastern Europe. Ple",
+    "Location lists only: Remote Egypt"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Ashby",
+   "title": "AI-Native Executive Assistant",
+   "company": "Scale%20Army%20Careers",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/5b84a7a1-61b8-4720-b2e0-2e83233cf211",
+   "location": "Remote Egypt",
+   "desc": "This role is open to candidates based in LATAM, Africa, and Eastern Europe. Please note that as this role supports U.S.-based clients, candidates must be available to work during U.S. business hours aligned with the client\u2019s time zone.\n\n\u00a0\n\nOur client is a highly technical nonprofit organization that",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Description: This role is open to candidates based in LATAM, Africa, and Eastern Europe. Ple",
+    "Location lists only: Remote Egypt"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Workable",
+   "title": "AI Operations Associate - (SR) B140",
+   "company": "pearltalent",
+   "url": "https://apply.workable.com/j/12824488F1",
+   "location": "Remote",
+   "desc": "  Work From Anywhere in LATAM or the Philippines    Work Schedule:  EST | 9:00 AM \u2013 5:00 PM (Monday to Friday)     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggre",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Description: the top 1% of candidates from around the world and connects them with t",
+    "Description: Work From Anywhere in LATAM or the Philippines Wo"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11"
+  },
+  {
    "source": "WeWorkRemotely",
    "title": "Prime Operations Assistant",
    "company": "Coinbase",
@@ -229,26 +292,6 @@
    "url": "https://weworkremotely.com/remote-jobs/coinbase-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "Anywhere in the World",
    "desc": " \n\n \n   Headquarters:  Remote - Singapore\n \n\n  Ready to do the most impactful work of your career?   Coinbase   is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI a",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-12-03",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Customer Success Business Operations Manager",
-   "company": "Dropbox",
-   "url": "https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "location": "Anywhere in the World",
-   "desc": " \n\n \n   Headquarters:  Remote - Canada: Select locations\n \n\n  Role Description  \n  As a Business Operations Manager supporting Customer Success at Dropbox, you will own the day-to-day business operations of Planhat and related Customer Success applications. You will translate business needs into rel",
    "direct": false,
    "eligibility": "confirmed",
    "evidence": [
@@ -468,12 +511,12 @@
    "first_seen": "2026-11-19"
   },
   {
-   "source": "Himalayas",
-   "title": "CPT-11837 Executive & Operations Virtual Assistant",
-   "company": "20four7VA",
-   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
-   "location": "",
-   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
+   "source": "RemoteOK",
+   "title": "Business Operations & Admin Coordinator",
+   "company": "D2B",
+   "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+   "location": "Remote",
+   "desc": "   Position\t\t\t\t: Business Operations   Admin Coordinator\u00c2\u00a0  Salary\t\t\t\t: PHP 65,000 - PHP 75,000  Working Hours   Conditions: Observing AU business hours  Holidays\t\t\t\t: Observing AU holidays    ROLE OVERVIEW:  Our Client is a well-established, artisanal group of food, wine, and hospitality businesses",
    "direct": false,
    "eligibility": "verify",
    "evidence": [],
@@ -483,7 +526,7 @@
    "score": 0,
    "salary_hint": false,
    "posted": "2026-12-10",
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-11"
   },
   {
    "source": "Greenhouse",
@@ -913,24 +956,44 @@
    "first_seen": "2026-12-08"
   },
   {
-   "source": "Greenhouse",
-   "title": "Senior Professional Services Project Manager, Paris",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8936091002",
-   "location": "Remote, France",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": true,
+   "source": "Jobicy",
+   "title": "Client Operations Associate",
+   "company": "Rithum",
+   "url": "https://jobicy.com/jobs/168511-client-operations-associate",
+   "location": "USA",
+   "desc": "  Rithum \u2122 is the world\u2019s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimize operations across channels, sca",
+   "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Remote, France"
+    "Location lists only: USA"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-11",
-   "first_seen": "2026-11-13"
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Implementation Project Manager",
+   "company": "Latent",
+   "url": "https://jobicy.com/jobs/161170-implementation-project-manager",
+   "location": "USA",
+   "desc": "  About  Latent   \n Latent is the enterprise pharmacy intelligence platform, powered by a clinical agentic engine, that enables health systems to grow their pharmacy operations and serve more patients. One engine works across the pharmacy journey to identify patients who qualify for care, improve me",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "WeWorkRemotely",
@@ -973,24 +1036,44 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "Jobicy",
-   "title": "Financial Crime Operations Manager, Anti-Money Laundering",
-   "company": "Monzo",
-   "url": "https://jobicy.com/jobs/168320-financial-crime-operations-manager-anti-money-laundering",
-   "location": "UK",
-   "desc": "   \ud83d\ude80 We\u2019re on a mission to make money work for everyone.   \n We\u2019re waving goodbye to the complicated and confusing ways of traditional banking. \n After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as  personal  and  business  bank accounts,",
+   "source": "Arbeitnow",
+   "title": "AI & Project Manager (m/w/d)",
+   "company": "Alphapet Ventures GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/ai-project-manager-munich-143467",
+   "location": "Remote Munich",
+   "desc": " Werde Teil unseres Teams \n Festanstellung, unbefristet, Voll- oder Teilzeit, Remote in Deutschland (oder M\u00fcnchen) \n  Von der Chance zur Automation: Dein Impact f\u00fcr gesunde Tiernahrung.  Hinter jeder unserer Premium-Marken stehen Teams, die t\u00e4glich Kampagnen planen, Inhalte erstellen und Ergebnisse ",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: UK"
+    "Location lists only: Remote Munich"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-10"
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Jobicy",
+   "title": "IT Systems & Operations Manager NA & APJ (Contractor 3 days a week)",
+   "company": "Filigran",
+   "url": "https://jobicy.com/jobs/168402-it-systems-operations-manager-na-apj-contractor-3-days-a-week",
+   "location": "USA",
+   "desc": " \ud83c\udf00 The Company \n\n  Founded in 2022,  Filigran  is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action.  \n Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and th",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-11",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "RemoteOK",
@@ -1003,26 +1086,6 @@
    "eligibility": "excluded",
    "evidence": [
     "Location lists only: Europe"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Chief of Staff",
-   "company": "Oscilar",
-   "url": "https://weworkremotely.com/remote-jobs/oscilar-chief-of-staff?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Remote\n \n\n  About Oscilar   At  Oscilar , we're building the most advanced  AI Risk Decisioning\u2122 Platform . Banks, fintechs, and digitally native organizations rely on us to manage fraud, credit, and compliance risk using the power of AI.  We're bringing together exceptional t",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
    ],
    "conflict": false,
    "open": false,
@@ -1092,26 +1155,6 @@
    "salary_hint": false,
    "posted": "2026-12-06",
    "first_seen": "2026-12-06"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Chief of Staff",
-   "company": "LaunchDarkly",
-   "url": "https://jobicy.com/jobs/158589-chief-of-staff",
-   "location": "USA",
-   "desc": "  About the Job:  \n LaunchDarkly is hiring a Chief of Staff to report to the CEO and partner with the Executive Leadership Team (ELT) as the company continues to scale. This is a senior, individual contributor role for a strategic operator and trusted advisor who thrives at the intersection of strat",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-04",
-   "first_seen": "2026-12-04"
   },
   {
    "source": "WeWorkRemotely",
@@ -1313,27 +1356,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-12",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Vehicle Sourcing & Import Operations Manager",
-   "company": "Smart Suites",
-   "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "Asia Only",
-   "desc": " \n\n \n   Headquarters:  National Capital District, Philippines\n      URL:   https://smartsuites.com.au \n \n\n  About the Company   \n Smart Suites manages a portfolio of over 100 rooms for short-term vacation rentals across Rocklea, Sunnybank, Acacia Ridge, Carina, and Kuraby in Queensland, Australia. G",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Description: a. You will work remotely from the Philippines, partnering with auction",
-    "Location lists only: Asia Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-11",
    "first_seen": "2026-12-05"
   }
  ]
