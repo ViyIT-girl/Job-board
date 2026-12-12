@@ -1,23 +1,23 @@
 {
  "schema": 1,
- "updated": "2026-12-11T22:33:59.533332+00:00",
+ "updated": "2026-12-12T21:10:27.357254+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 78,
+   "raw": 72,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 21,
+   "raw": 16,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 166,
+   "raw": 167,
    "errors": [],
    "invalid": 0
   },
@@ -31,13 +31,13 @@
   },
   "Lever": {
    "status": "ok",
-   "raw": 50,
+   "raw": 49,
    "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 261,
+   "raw": 263,
    "errors": [],
    "invalid": 0
   },
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 793,
+   "raw": 796,
    "errors": [],
    "invalid": 0
   },
@@ -64,7 +64,7 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 130,
+   "raw": 133,
    "errors": [],
    "invalid": 0
   },
@@ -76,7 +76,7 @@
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 39,
+   "raw": 38,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2706,
-  "kept": 62
+  "raw": 2702,
+  "kept": 61
  },
  "jobs": [
   {
@@ -141,6 +141,26 @@
    "salary_hint": true,
    "posted": "2026-11-24",
    "first_seen": "2026-11-24"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Client Success Operations Manager",
+   "company": "Maven Clinic",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-client-success-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "Anywhere in the World",
+   "desc": " \n\n \n   Headquarters:  New York, NY; Remote, US (Hub cities)\n \n\n  Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide en",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 3,
+   "salary_hint": true,
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-12"
   },
   {
    "source": "Himalayas",
@@ -957,11 +977,11 @@
   },
   {
    "source": "Jobicy",
-   "title": "Client Operations Associate",
-   "company": "Rithum",
-   "url": "https://jobicy.com/jobs/168511-client-operations-associate",
+   "title": "Implementation Project Manager",
+   "company": "Latent",
+   "url": "https://jobicy.com/jobs/161170-implementation-project-manager",
    "location": "USA",
-   "desc": "  Rithum \u2122 is the world\u2019s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimize operations across channels, sca",
+   "desc": "  About  Latent   \n Latent is the enterprise pharmacy intelligence platform, powered by a clinical agentic engine, that enables health systems to grow their pharmacy operations and serve more patients. One engine works across the pharmacy journey to identify patients who qualify for care, improve me",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -977,11 +997,11 @@
   },
   {
    "source": "Jobicy",
-   "title": "Implementation Project Manager",
-   "company": "Latent",
-   "url": "https://jobicy.com/jobs/161170-implementation-project-manager",
+   "title": "Client Operations Associate",
+   "company": "Rithum",
+   "url": "https://jobicy.com/jobs/168511-client-operations-associate",
    "location": "USA",
-   "desc": "  About  Latent   \n Latent is the enterprise pharmacy intelligence platform, powered by a clinical agentic engine, that enables health systems to grow their pharmacy operations and serve more patients. One engine works across the pharmacy journey to identify patients who qualify for care, improve me",
+   "desc": "  Rithum \u2122 is the world\u2019s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimize operations across channels, sca",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -1036,16 +1056,16 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "Arbeitnow",
-   "title": "AI & Project Manager (m/w/d)",
-   "company": "Alphapet Ventures GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/ai-project-manager-munich-143467",
-   "location": "Remote Munich",
-   "desc": " Werde Teil unseres Teams \n Festanstellung, unbefristet, Voll- oder Teilzeit, Remote in Deutschland (oder M\u00fcnchen) \n  Von der Chance zur Automation: Dein Impact f\u00fcr gesunde Tiernahrung.  Hinter jeder unserer Premium-Marken stehen Teams, die t\u00e4glich Kampagnen planen, Inhalte erstellen und Ergebnisse ",
+   "source": "RemoteOK",
+   "title": "Executive Business Partner (Executive Assistant)",
+   "company": "The Nielsen Company",
+   "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+   "location": "US Only",
+   "desc": " Company Description  At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is dedicated to capturing audience engagement with content - w",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Remote Munich"
+    "Location lists only: US Only"
    ],
    "conflict": false,
    "open": false,
@@ -1053,27 +1073,7 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-11",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Jobicy",
-   "title": "IT Systems & Operations Manager NA & APJ (Contractor 3 days a week)",
-   "company": "Filigran",
-   "url": "https://jobicy.com/jobs/168402-it-systems-operations-manager-na-apj-contractor-3-days-a-week",
-   "location": "USA",
-   "desc": " \ud83c\udf00 The Company \n\n  Founded in 2022,  Filigran  is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action.  \n Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and th",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
    "source": "RemoteOK",
@@ -1336,26 +1336,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-20",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Cleaning Operations Coordinator",
-   "company": "Stayd Collective",
-   "url": "https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "Latin America Only",
-   "desc": "\n\n \n   Headquarters:  Argentina\n      URL:   https://stayd.co \n \n\n Cleaning Operations Coordinator  Haven  Full-time | Remote \u2014 LATAM   Department : Housekeeping   Field Ops   Schedule : Monday\u2013Friday, 8:00am\u20135:00pm ET | Occasional weekend coverage as needed   Reports to : COO, Cleaning   Compensati",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Latin America Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-12",
    "first_seen": "2026-12-05"
   }
  ]
