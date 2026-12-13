@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-12T21:10:27.357254+00:00",
+ "updated": "2026-12-13T20:30:42.432656+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,19 +11,19 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 16,
+   "raw": 12,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 167,
+   "raw": 163,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 691,
+   "raw": 692,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 263,
+   "raw": 262,
    "errors": [],
    "invalid": 0
   },
@@ -52,19 +52,19 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 796,
+   "raw": 811,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 65,
+   "raw": 68,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 133,
+   "raw": 137,
    "errors": [],
    "invalid": 0
   },
@@ -76,7 +76,7 @@
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 38,
+   "raw": 37,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2702,
-  "kept": 61
+  "raw": 2715,
+  "kept": 62
  },
  "jobs": [
   {
@@ -531,6 +531,24 @@
    "first_seen": "2026-11-19"
   },
   {
+   "source": "Himalayas",
+   "title": "Executive Assistant",
+   "company": "LAULAU",
+   "url": "https://himalayas.app/companies/laulau/jobs/executive-assistant?utm_source=api",
+   "location": "",
+   "desc": " Executive Assistant  We are seeking a proactive Executive Assistant to support a premier business and leadership coach. You will play a critical role in lead generation, content organization, and high-level administrative support to ensure seamless daily operations.  Key Responsibilities  \n Identif",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 1,
+   "salary_hint": true,
+   "posted": "2026-12-13",
+   "first_seen": "2026-12-13"
+  },
+  {
    "source": "RemoteOK",
    "title": "Business Operations & Admin Coordinator",
    "company": "D2B",
@@ -936,46 +954,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "source": "Lever",
-   "title": "Executive Assistant / Personal Assistant",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/5713da92-69a2-4bec-a74d-bddb5c79838f",
-   "location": "South Africa",
-   "desc": "",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: South Africa"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-12",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Lever",
-   "title": "Virtual Assistant \u2013 CRM, LinkedIn & AI Support",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/246cc975-3817-4851-9a0c-5d573cbf259f",
-   "location": "South Africa",
-   "desc": "",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: South Africa"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-12",
-   "first_seen": "2026-12-08"
-  },
-  {
    "source": "Jobicy",
    "title": "Implementation Project Manager",
    "company": "Latent",
@@ -1056,6 +1034,86 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "Arbeitnow",
+   "title": "Assistenz der Gesch\u00e4ftsf\u00fchrung / Founder's Associate (m/w/d)",
+   "company": "Peters und Partner",
+   "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
+   "location": "Remote Reichartshausen",
+   "desc": "  Remote von \u00fcberall auf der Welt, direkt an der Seite von zwei Gr\u00fcndern, die schon \u00fcber 20 Firmen aufgebaut haben.   \u00dcber uns  Wir bauen Firmen um Menschen herum, die eine gute Idee haben und sie selbst vorantreiben wollen. Unsere beiden Gr\u00fcnder sind Venture-Architekten: Sie bringen Kapital, Vertri",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Remote Reichartshausen"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-13",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Junior Business Operations Manager",
+   "company": "Solidgate",
+   "url": "https://jobicy.com/jobs/168730-junior-business-operations-manager",
+   "location": "Ukraine",
+   "desc": "  Our Mission and Vision  \n At  Solidgate , our mission is clear: to empower outstanding entrepreneurs to build exceptional internet companies. We exist to fuel the builders \u2014 the ones shaping the digital economy \u2014 with the financial infrastructure they deserve. To achieve that, we\u2019re on a bold path",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Ukraine"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-13",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "source": "Jobicy",
+   "title": "VP, Strategic Finance & Business Operations",
+   "company": "Updater",
+   "url": "https://jobicy.com/jobs/161695-vp-strategic-finance-business-operations",
+   "location": "USA",
+   "desc": "   View All Jobs   \n  Updater  is building a category-defining commerce platform with the ambition to become one of the world\u2019s most important commerce infrastructure companies. We\u2019re looking for an exceptional leader to build the company\u2019s Strategic Finance and Business Operations function and help",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-13",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Project Manager, Commercialization",
+   "company": "Lyra Health",
+   "url": "https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887",
+   "location": "US Only",
+   "desc": "   About Lyra Health   \n Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has delivered more than 15 million sessions",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-12",
+   "first_seen": "2026-12-13"
+  },
+  {
    "source": "RemoteOK",
    "title": "Executive Business Partner (Executive Assistant)",
    "company": "The Nielsen Company",
@@ -1074,26 +1132,6 @@
    "salary_hint": false,
    "posted": "2026-12-11",
    "first_seen": "2026-12-12"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Senior Project Manager, Automation & AI Transformation",
-   "company": "Ensono",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
-   "location": "Europe",
-   "desc": "  \n \n  Ensono is a fast-paced, global hybrid IT services provider whose purpose is to be a  relentless ally ,  disrupt the status quo , and  unleash clients to do great things .  \n  The Senior Project Manager, Automation   AI Transformation leads cross-functional projects that improve how Ensono ope",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Europe"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-08",
-   "first_seen": "2026-12-09"
   },
   {
    "source": "WeWorkRemotely",
@@ -1126,27 +1164,6 @@
    "eligibility": "excluded",
    "evidence": [
     "Location lists only: UK Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-06",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Chief of Staff, Office of the CTO - Mexico",
-   "company": "JumpCloud",
-   "url": "https://jobicy.com/jobs/167720-chief-of-staff-office-of-the-cto-mexico",
-   "location": "Mexico",
-   "desc": "  All roles at  JumpCloud \u00ae are Remote unless otherwise specified in the Job Description.  \n About JumpCloud\u00ae \n JumpCloud\u00ae is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligen",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Mexico",
-    "Title suggests a region: Chief of Staff, Office of the CTO - Mexico"
    ],
    "conflict": false,
    "open": false,
