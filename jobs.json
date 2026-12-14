@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-13T20:30:42.432656+00:00",
+ "updated": "2026-12-14T23:42:52.355880+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,7 +11,7 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 12,
+   "raw": 21,
    "errors": [],
    "invalid": 0
   },
@@ -23,7 +23,7 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 692,
+   "raw": 699,
    "errors": [
     "404"
    ],
@@ -31,13 +31,13 @@
   },
   "Lever": {
    "status": "ok",
-   "raw": 49,
+   "raw": 50,
    "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 262,
+   "raw": 274,
    "errors": [],
    "invalid": 0
   },
@@ -52,31 +52,31 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 811,
+   "raw": 773,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 68,
+   "raw": 69,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 137,
+   "raw": 131,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 410,
+   "raw": 404,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 37,
+   "raw": 38,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2715,
-  "kept": 62
+  "raw": 2696,
+  "kept": 57
  },
  "jobs": [
   {
@@ -203,24 +203,25 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "WeWorkRemotely",
-   "title": "Executive Assistant",
-   "company": "Maven Clinic",
-   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "Anywhere in the World",
-   "desc": " \n\n \n   Headquarters:  New York, New York, United States; New York, NY; Remote, US (Hub cities)\n \n\n  Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 emplo",
-   "direct": false,
-   "eligibility": "confirmed",
+   "source": "Ashby",
+   "title": "Senior IT Project Manager \u2013 Technology Integration",
+   "company": "Scale%20Army%20Careers",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/e2fd8f4d-945a-43e0-a314-d33a5df8ae47",
+   "location": "Remote Egypt",
+   "desc": "This role is open to candidates based in LATAM, Africa, and Eastern Europe. Please note that as this role supports U.S.-based clients, candidates must be available to work during U.S. business hours aligned with the client\u2019s time zone.\n\n\u00a0\n\nOur client is a California-based technology integration comp",
+   "direct": true,
+   "eligibility": "verify",
    "evidence": [
-    "Location: Anywhere in the World"
+    "Description: This role is open to candidates based in LATAM, Africa, and Eastern Europe. Ple",
+    "Location lists only: Remote Egypt"
    ],
-   "conflict": false,
-   "open": true,
+   "conflict": true,
+   "open": false,
    "also_on": [],
-   "score": 3,
-   "salary_hint": true,
-   "posted": "2026-11-22",
-   "first_seen": "2026-12-05"
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14"
   },
   {
    "source": "Ashby",
@@ -383,26 +384,6 @@
    "score": 2,
    "salary_hint": false,
    "posted": "2026-11-28",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Data Strategy Operations Manager",
-   "company": "Abnormal",
-   "url": "https://weworkremotely.com/remote-jobs/abnormal-data-strategy-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "Anywhere in the World",
-   "desc": " \n\n \n   Headquarters:  Remote - USA\n \n\n About the Role \n As the Data Strategy and Operations Manager at Abnormal AI, you will own our go-to-market data quality strategy and serve as the steward of data across Salesforce and the systems around it. You will design the processes, controls, and intellig",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-27",
    "first_seen": "2026-12-05"
   },
   {
@@ -586,26 +567,6 @@
    "salary_hint": true,
    "posted": "2026-12-08",
    "first_seen": "2026-12-09"
-  },
-  {
-   "source": "Ashby",
-   "title": "Billing Operations Manager",
-   "company": "elevenlabs",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/a2910e63-1dcc-4da2-a8ee-bc2a044e4613",
-   "location": "Remote London",
-   "desc": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Remote London"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": true,
-   "posted": "2026-12-07",
-   "first_seen": "2026-12-08"
   },
   {
    "source": "Greenhouse",
@@ -934,26 +895,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "source": "Greenhouse",
-   "title": "Executive Assistant, Marketing",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937764002",
-   "location": "Remote, Canada; Remote, United States",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Remote, Canada; Remote, United States"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-16",
-   "first_seen": "2026-11-17"
-  },
-  {
    "source": "Jobicy",
    "title": "Implementation Project Manager",
    "company": "Latent",
@@ -1034,64 +975,24 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "Arbeitnow",
-   "title": "Assistenz der Gesch\u00e4ftsf\u00fchrung / Founder's Associate (m/w/d)",
-   "company": "Peters und Partner",
-   "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
-   "location": "Remote Reichartshausen",
-   "desc": "  Remote von \u00fcberall auf der Welt, direkt an der Seite von zwei Gr\u00fcndern, die schon \u00fcber 20 Firmen aufgebaut haben.   \u00dcber uns  Wir bauen Firmen um Menschen herum, die eine gute Idee haben und sie selbst vorantreiben wollen. Unsere beiden Gr\u00fcnder sind Venture-Architekten: Sie bringen Kapital, Vertri",
+   "source": "WeWorkRemotely",
+   "title": "Project Manager",
+   "company": "Rootstock Software",
+   "url": "https://weworkremotely.com/remote-jobs/rootstock-software-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "location": "USA Only",
+   "desc": "\n\n \n   Headquarters:  Remote\n \n\n   About Rootstock     Rootstock Software builds Cloud ERP for manufacturers, distributors, and supply chain teams, native to the Salesforce Platform. Our customers run inventory, production, and supply chain operations on Rootstock, and we are investing heavily in AI",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Remote Reichartshausen"
+    "Location lists only: USA Only"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-12-13",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Junior Business Operations Manager",
-   "company": "Solidgate",
-   "url": "https://jobicy.com/jobs/168730-junior-business-operations-manager",
-   "location": "Ukraine",
-   "desc": "  Our Mission and Vision  \n At  Solidgate , our mission is clear: to empower outstanding entrepreneurs to build exceptional internet companies. We exist to fuel the builders \u2014 the ones shaping the digital economy \u2014 with the financial infrastructure they deserve. To achieve that, we\u2019re on a bold path",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Ukraine"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-13",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "source": "Jobicy",
-   "title": "VP, Strategic Finance & Business Operations",
-   "company": "Updater",
-   "url": "https://jobicy.com/jobs/161695-vp-strategic-finance-business-operations",
-   "location": "USA",
-   "desc": "   View All Jobs   \n  Updater  is building a category-defining commerce platform with the ambition to become one of the world\u2019s most important commerce infrastructure companies. We\u2019re looking for an exceptional leader to build the company\u2019s Strategic Finance and Business Operations function and help",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-13",
-   "first_seen": "2026-12-13"
+   "posted": "2026-12-14",
+   "first_seen": "2026-12-14"
   },
   {
    "source": "RemoteOK",
