@@ -1,29 +1,29 @@
 {
  "schema": 1,
- "updated": "2026-12-14T23:42:52.355880+00:00",
+ "updated": "2026-12-16T01:40:40.156412+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 72,
+   "raw": 66,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 21,
+   "raw": 20,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 163,
+   "raw": 164,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 699,
+   "raw": 714,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 274,
+   "raw": 277,
    "errors": [],
    "invalid": 0
   },
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 773,
+   "raw": 799,
    "errors": [],
    "invalid": 0
   },
@@ -64,19 +64,19 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 131,
+   "raw": 142,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 404,
+   "raw": 413,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 38,
+   "raw": 40,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2696,
-  "kept": 57
+  "raw": 2756,
+  "kept": 61
  },
  "jobs": [
   {
@@ -201,6 +201,48 @@
    "salary_hint": true,
    "posted": "2026-11-29",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "Ashby",
+   "title": "E-commerce Operations Coordinator",
+   "company": "Scale%20Army%20Careers",
+   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/18d1a600-e002-4684-8d61-f185017f4fae",
+   "location": "Remote Egypt",
+   "desc": "This role is open to candidates based in LATAM, Africa, and Eastern Europe. Please note that as this role supports U.S.-based clients, candidates must be available to work during U.S. business hours aligned with the client\u2019s time zone.\n\n\u00a0\n\nOur client is a consumer brand serving a luxury audience and",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Description: This role is open to candidates based in LATAM, Africa, and Eastern Europe. Ple",
+    "Location lists only: Remote Egypt"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Workable",
+   "title": "Executive Assistant -",
+   "company": "pearltalent",
+   "url": "https://apply.workable.com/j/C59161771F",
+   "location": "Remote",
+   "desc": "  Work From Anywhere in LATAM or the Philippines    Work Schedule:  EST | 9:00 AM \u2013 5:00 PM, Monday to Friday     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggreg",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Description: the top 1% of candidates from around the world and connects them with t",
+    "Description: Work From Anywhere in LATAM or the Philippines Wo"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-16"
   },
   {
    "source": "Ashby",
@@ -895,6 +937,66 @@
    "first_seen": "2026-11-20"
   },
   {
+   "source": "WeWorkRemotely",
+   "title": "Product & Business Operations Coordinator",
+   "company": "Neighborhoods.com",
+   "url": "https://weworkremotely.com/remote-jobs/neighborhoods-com-product-business-operations-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "location": "USA Only",
+   "desc": "\n\n \n   Headquarters:  Chicago, Illinois\n \n\n Job Description  Job Description Product   Business Operations Coordinator   Location:  Remote  Engagement Type:  Independent Contractor (Potential for Contract-to-Hire)  Initial Contract Term:  90 days  Estimated Weekly Engagement:  Up to 25 hours  Hourly",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Administrative Operations Coordinator - Organ Recovery",
+   "company": "Strata Critical",
+   "url": "https://weworkremotely.com/remote-jobs/strata-critical-administrative-operations-coordinator-organ-recovery?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "location": "USA Only",
+   "desc": "\n\n \n   Headquarters:  Houston, Texas\n \n\n Job Description  Job Description  Strata Critical is hiring an  Administrative Operations Coordinator  (AOC) to provide real-time operational leadership for our organ recovery, perfusion, preservation, and transportation services. You will be the first point ",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Founder's Associate, Strategy Team",
+   "company": "Flex",
+   "url": "https://jobicy.com/jobs/169160-founder-s-associate-strategy-team",
+   "location": "USA",
+   "desc": "  Flex  is building  AI-native financial services for business owners . \n We\u2019re re-architecting the entire financial system for entrepreneurs\u2014from the first dollar a business earns to how that value compounds, moves, and is ultimately spent in real life. Banking, credit, payments, personal finance, ",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-15",
+   "first_seen": "2026-12-16"
+  },
+  {
    "source": "Jobicy",
    "title": "Implementation Project Manager",
    "company": "Latent",
@@ -1013,26 +1115,6 @@
    "salary_hint": false,
    "posted": "2026-12-12",
    "first_seen": "2026-12-13"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Executive Business Partner (Executive Assistant)",
-   "company": "The Nielsen Company",
-   "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
-   "location": "US Only",
-   "desc": " Company Description  At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is dedicated to capturing audience engagement with content - w",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: US Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-12"
   },
   {
    "source": "WeWorkRemotely",
