@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-12-16T01:40:40.156412+00:00",
+ "updated": "2026-12-16T16:24:40.127032+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 66,
+   "raw": 72,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 20,
+   "raw": 33,
    "errors": [],
    "invalid": 0
   },
@@ -23,7 +23,7 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 714,
+   "raw": 715,
    "errors": [
     "404"
    ],
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 799,
+   "raw": 785,
    "errors": [],
    "invalid": 0
   },
@@ -64,19 +64,19 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 142,
+   "raw": 147,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 413,
+   "raw": 412,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 40,
+   "raw": 43,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2756,
-  "kept": 61
+  "raw": 2769,
+  "kept": 62
  },
  "jobs": [
   {
@@ -978,26 +978,6 @@
   },
   {
    "source": "Jobicy",
-   "title": "Founder's Associate, Strategy Team",
-   "company": "Flex",
-   "url": "https://jobicy.com/jobs/169160-founder-s-associate-strategy-team",
-   "location": "USA",
-   "desc": "  Flex  is building  AI-native financial services for business owners . \n We\u2019re re-architecting the entire financial system for entrepreneurs\u2014from the first dollar a business earns to how that value compounds, moves, and is ultimately spent in real life. Banking, credit, payments, personal finance, ",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Jobicy",
    "title": "Implementation Project Manager",
    "company": "Latent",
    "url": "https://jobicy.com/jobs/161170-implementation-project-manager",
@@ -1075,6 +1055,47 @@
    "salary_hint": true,
    "posted": "2026-11-26",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "Arbeitnow",
+   "title": "AI & Project Manager (m/w/d)",
+   "company": "Alphapet Ventures GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/ai-project-manager-munich-326013",
+   "location": "Remote Munich",
+   "desc": " Werde Teil unseres Teams \n Festanstellung, unbefristet, Voll- oder Teilzeit, Remote in Deutschland (oder M\u00fcnchen) \n  Von der Chance zur Automation: Dein Impact f\u00fcr gesunde Tiernahrung.  Hinter jeder unserer Premium-Marken stehen Teams, die t\u00e4glich Kampagnen planen, Inhalte erstellen und Ergebnisse ",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Remote Munich"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Executive Assistant to the CEO",
+   "company": "Supabase",
+   "url": "https://jobicy.com/jobs/155393-executive-assistant-to-the-ceo-3",
+   "location": "APAC",
+   "desc": "  About Supabase  \n Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. \n \n  About the Rol",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Description: y. This role must be based in an APJ / APAC timezone to provide strong timezone coverage for o",
+    "Location lists only: APAC"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-16",
+   "first_seen": "2026-12-16"
   },
   {
    "source": "WeWorkRemotely",
