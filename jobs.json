@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-16T16:24:40.127032+00:00",
+ "updated": "2026-12-17T11:59:20.455365+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,19 +11,19 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 33,
+   "raw": 17,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 164,
+   "raw": 163,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 715,
+   "raw": 716,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 277,
+   "raw": 270,
    "errors": [],
    "invalid": 0
   },
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 785,
+   "raw": 772,
    "errors": [],
    "invalid": 0
   },
@@ -64,7 +64,7 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 147,
+   "raw": 148,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2769,
-  "kept": 62
+  "raw": 2734,
+  "kept": 63
  },
  "jobs": [
   {
@@ -1058,23 +1058,43 @@
   },
   {
    "source": "Arbeitnow",
-   "title": "AI & Project Manager (m/w/d)",
-   "company": "Alphapet Ventures GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/ai-project-manager-munich-326013",
-   "location": "Remote Munich",
-   "desc": " Werde Teil unseres Teams \n Festanstellung, unbefristet, Voll- oder Teilzeit, Remote in Deutschland (oder M\u00fcnchen) \n  Von der Chance zur Automation: Dein Impact f\u00fcr gesunde Tiernahrung.  Hinter jeder unserer Premium-Marken stehen Teams, die t\u00e4glich Kampagnen planen, Inhalte erstellen und Ergebnisse ",
+   "title": "Founders Associate Praktikum (m/w/d)",
+   "company": "CBAM Estimator GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbam-estimator-gmbh/founders-associate-praktikum-stuttgart-131681",
+   "location": "Remote Stuttgart",
+   "desc": " Founders Associate Praktikum (m/w/d) \u2013 Vollzeit | Remote  CBAM Estimator ist ein innovatives Start-up, das Unternehmen dabei unterst\u00fctzt, die neuen Anforderungen des Carbon Border Adjustment Mechanism (CBAM) der EU zu bew\u00e4ltigen. Unser Ziel ist es, Nachhaltigkeit im internationalen Handel durch sma",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Remote Munich"
+    "Location lists only: Remote Stuttgart"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-16"
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Business Strategy & Operations Manager",
+   "company": "Motive",
+   "url": "https://jobicy.com/jobs/155446-business-strategy-operations-manager",
+   "location": "USA",
+   "desc": "  Who we are:  \n Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system. ",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-17",
+   "first_seen": "2026-12-17"
   },
   {
    "source": "Jobicy",
