@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-18T11:42:00.741848+00:00",
+ "updated": "2026-12-19T11:09:04.245951+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,19 +11,19 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 14,
+   "raw": 12,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 161,
+   "raw": 162,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 694,
+   "raw": 686,
    "errors": [
     "404"
    ],
@@ -31,13 +31,13 @@
   },
   "Lever": {
    "status": "ok",
-   "raw": 50,
+   "raw": 47,
    "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 271,
+   "raw": 267,
    "errors": [],
    "invalid": 0
   },
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 762,
+   "raw": 749,
    "errors": [],
    "invalid": 0
   },
@@ -64,19 +64,19 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 155,
+   "raw": 153,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 400,
+   "raw": 412,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 43,
+   "raw": 39,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2696,
-  "kept": 58
+  "raw": 2673,
+  "kept": 59
  },
  "jobs": [
   {
@@ -181,6 +181,27 @@
    "salary_hint": true,
    "posted": "2026-11-29",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "Workable",
+   "title": "Operations Manager - B148 (SR)",
+   "company": "pearltalent",
+   "url": "https://apply.workable.com/j/CBECEF6E6E",
+   "location": "Remote",
+   "desc": "  Work From Anywhere in LATAM    Work Schedule:  9 AM - 5 PM PST \u2502 Flexible hours with US overlap     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggregate and are ",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Description: the top 1% of candidates from around the world and connects them with t",
+    "Description: Work From Anywhere in LATAM Work Schedule: 9 AM"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "Ashby",
@@ -307,6 +328,26 @@
    "salary_hint": false,
    "posted": "2026-12-11",
    "first_seen": "2026-12-11"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Executive Assistant, Office of the CTO",
+   "company": "GitLab",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-executive-assistant-office-of-the-cto?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "location": "Anywhere in the World",
+   "desc": " \n\n \n   Headquarters:  Remote, Canada; Remote, United States\n \n\n  GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformatio",
+   "direct": false,
+   "eligibility": "confirmed",
+   "evidence": [
+    "Location: Anywhere in the World"
+   ],
+   "conflict": false,
+   "open": true,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-10",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "WeWorkRemotely",
@@ -491,50 +532,6 @@
   },
   {
    "source": "Greenhouse",
-   "title": "Executive Assistant, Office of the CTO ",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940703002",
-   "location": "Remote, Canada; Remote, United States",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Location lists only: Remote, Canada; Remote, United States",
-    "Sources disagree about eligibility"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [
-    "WeWorkRemotely"
-   ],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "source": "Ashby",
-   "title": "Production & Operations Manager",
-   "company": "Scale%20Army%20Careers",
-   "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/783d5645-fece-4182-93c2-4441112d014b",
-   "location": "Remote Argentina",
-   "desc": "This role is open to candidates based in LATAM, Africa, and Eastern Europe. Please note that as this role supports U.S.-based clients, candidates must be available to work during U.S. business hours aligned with the client\u2019s time zone.\n\n\u00a0\n\nOur client manages production projects that require coordina",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Description: This role is open to candidates based in LATAM, Africa, and Eastern Europe. Ple",
-    "Location lists only: Remote Argentina"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-18",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "source": "Greenhouse",
    "title": "Project Manager - LATAM",
    "company": "alpaca",
    "url": "https://job-boards.greenhouse.io/alpaca/jobs/6277381004",
@@ -702,22 +699,24 @@
    "first_seen": "2026-12-02"
   },
   {
-   "source": "RemoteOK",
-   "title": "Project Manager",
-   "company": "Syner-G",
-   "url": "https://remoteOK.com/remote-jobs/remote-project-manager-syner-g-1137806",
-   "location": "Remote",
-   "desc": "COMPANY DESCRIPTION:\nA career here is life-enhancing.\nAt Syner-G, we enable our people to build careers that impact positively on their quality of life. Through our expertise, insight, consulting and management skills, we accelerate breakthrough science and delivery of life-enhancing therapies to mo",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
+   "source": "Lever",
+   "title": "Chief of Staff",
+   "company": "assist-world",
+   "url": "https://jobs.lever.co/assist-world/5dedbb1e-0c69-4553-a498-c3d5d813294b",
+   "location": "Colombia",
+   "desc": "We\u2019re looking for a high-agency\u00a0Chief of Staff\u00a0to work directly alongside a U.S.-based business owner as their right hand across operations, projects, and day-to-day execution.\nThis isn't a checklist role. You\u2019ll be handed broad goals, messy problems, and moving priorities\u2014and expected to figure out",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Colombia"
+   ],
    "conflict": false,
    "open": false,
    "also_on": [],
-   "score": 0,
+   "score": -1,
    "salary_hint": false,
-   "posted": "2026-11-18",
-   "first_seen": "2026-11-20"
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "Lever",
@@ -840,38 +839,16 @@
    "first_seen": "2026-11-20"
   },
   {
-   "source": "Jobicy",
-   "title": "Corporate & Integration Operations Associate",
-   "company": "3Y Health",
-   "url": "https://jobicy.com/jobs/162988-corporate-integration-operations-associate",
-   "location": "Greece",
-   "desc": "  Remote role based in Athens, covering mostly US East Coast hours (afternoons and evenings in Athens). Independent contractor engagement at $3,500\u2013$4,500 per month (USD), depending on experience. As a contractor, you\u2019ll invoice us monthly and handle your own taxes and social security contributions.",
+   "source": "WeWorkRemotely",
+   "title": "Project Manager",
+   "company": "Third and Grove",
+   "url": "https://weworkremotely.com/remote-jobs/third-and-grove-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  United States\n \n\n Project Manager \n    This position is fully remote.  All applicants must live and work in the United States.   \n  About Third and Grove   \n Third and Grove is a fully remote full-service digital agency. Our vision is to use technology and design to make the w",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Greece"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [
-    "WeWorkRemotely"
-   ],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Client Service Operations Manager, Creditors Rights",
-   "company": "Proof",
-   "url": "https://jobicy.com/jobs/169705-client-service-operations-manager-creditors-rights",
-   "location": "USA",
-   "desc": "  ABOUT  PROOF   \n We're  Proof , a high-growth company in the legal tech industry, founded in 2017. We've built a best-in-class platform trusted by thousands of law firms across the United States for Service of Process, the formal delivery of legal documents, and E-Filing. We connect law firms with",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
+    "Location lists only: USA Only"
    ],
    "conflict": false,
    "open": false,
@@ -879,7 +856,7 @@
    "score": -2,
    "salary_hint": true,
    "posted": "2026-12-18",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-19"
   },
   {
    "source": "WeWorkRemotely",
@@ -923,6 +900,26 @@
   },
   {
    "source": "WeWorkRemotely",
+   "title": "Corporate & Integration Operations Associate",
+   "company": "3Y Health",
+   "url": "https://weworkremotely.com/remote-jobs/3y-health-corporate-integration-operations-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "location": "Europe Only",
+   "desc": " \n\n \n   Headquarters:  Remote - Athens\n \n\n  Remote role based in Athens, covering mostly US East Coast hours (afternoons and evenings in Athens). Independent contractor engagement at $3,500\u2013$4,500 per month (USD), depending on experience. As a contractor, you\u2019ll invoice us monthly and handle your ow",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Europe Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-11-28",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "WeWorkRemotely",
    "title": "Food Operations Manager",
    "company": "Foodsmart",
    "url": "https://weworkremotely.com/remote-jobs/foodsmart-food-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
@@ -942,16 +939,16 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "Jobicy",
-   "title": "Business Operations Associate",
-   "company": "Manifest Cyber",
-   "url": "https://jobicy.com/jobs/169683-business-operations-associate-3",
-   "location": "USA",
-   "desc": " About Manifest \n Manifest is on a mission to secure the global software and AI supply chain. Our platform automates the discovery and analysis of risks across internally built and third-party software and AI systems, giving security, product, and engineering teams complete visibility into the compo",
+   "source": "RemoteOK",
+   "title": "ReQlogic Program Coordinator",
+   "company": "sa.global",
+   "url": "https://remoteOK.com/remote-jobs/remote-reqlogic-program-coordinator-sa-global-1139225",
+   "location": "US Only",
+   "desc": "   ROLE PURPOSE     The ReQlogic Program Coordinator keeps ReQlogic\u00e2\u0080\u0099s customer lifecycle moving across orders, renewals, invoicing, implementation tracking and training administration. The role serves as the operational hub, validating commercial details, coordinating handoffs and ensuring custome",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: USA"
+    "Location lists only: US Only"
    ],
    "conflict": false,
    "open": false,
@@ -959,15 +956,55 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-18",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Project Manager - Business Strategy (CONTRACT)",
+   "company": "Intermedia",
+   "url": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
+   "location": "US Only",
+   "desc": "  Project Manager - ALSO Intermedia   Remote, United States\u00c2\u00a0 Full Time Contractor - 40 hours per week 6 months starting contract upto 12 months  About Intermedia  Are you looking for a company where  YOUR VOICE  is heard? Where you can  MAKE A DIFFERENCE ? Do you  THRIVE  in a  FAST-PACED  work env",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "Jobicy",
-   "title": "Renewal Operations Manager",
-   "company": "Skillsoft",
-   "url": "https://jobicy.com/jobs/169681-renewal-operations-manager",
+   "title": "Life Sciences Project Manager",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/169833-life-sciences-project-manager",
+   "location": "Argentina",
+   "desc": "  About Welo Life Sciences   \n\n Welo Life Sciences, a  Welo Global  brand, is a specialized language and technology partner serving pharmaceutical, CRO, and medical device organizations operating in regulated global markets. We deliver regulator-ready translation, linguistic validation, and localiza",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Argentina"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-18",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Business Operations Associate",
+   "company": "Manifest Cyber",
+   "url": "https://jobicy.com/jobs/169683-business-operations-associate-3",
    "location": "USA",
-   "desc": " At  Skillsoft , we believe skills fuel growth. Our mission is to empower every organization and every learner to turn constant change into continuous growth. As part of the team, your skills will help organizations understand what skills they have, what they need next, and how to apply them in ways",
+   "desc": " About Manifest \n Manifest is on a mission to secure the global software and AI supply chain. Our platform automates the discovery and analysis of risks across internally built and third-party software and AI systems, giving security, product, and engineering teams complete visibility into the compo",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -992,26 +1029,6 @@
    "eligibility": "excluded",
    "evidence": [
     "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Executive Assistant",
-   "company": "Mercury",
-   "url": "https://jobicy.com/jobs/169547-executive-assistant-6",
-   "location": "USA",
-   "desc": " At  Mercury , we\u2019re building financial products that help businesses operate and grow.Delivering that work requires strong coordination across Product, Engineering and Design, along with thoughtful executive support that helps our leaders remain focused on the company\u2019s highest priorities. \n We\u2019re ",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
    ],
    "conflict": false,
    "open": false,
