@@ -1,23 +1,23 @@
 {
  "schema": 1,
- "updated": "2026-12-19T11:09:04.245951+00:00",
+ "updated": "2026-12-20T11:17:17.492037+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 78,
+   "raw": 84,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 12,
+   "raw": 16,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 162,
+   "raw": 164,
    "errors": [],
    "invalid": 0
   },
@@ -52,19 +52,19 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 749,
+   "raw": 727,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 65,
+   "raw": 67,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 153,
+   "raw": 155,
    "errors": [],
    "invalid": 0
   },
@@ -76,7 +76,7 @@
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 39,
+   "raw": 38,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2673,
-  "kept": 59
+  "raw": 2666,
+  "kept": 63
  },
  "jobs": [
   {
@@ -531,6 +531,44 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "Arbeitnow",
+   "title": "Senior Professional Services Project Manager (EMEA)",
+   "company": "gitlab",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-professional-services-project-manager-emea-465268",
+   "location": "Remote Remote",
+   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [
+    "Title suggests a region: Senior Professional Services Project Manager (EMEA)"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-12-20",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "source": "Himalayas",
+   "title": "CPT-11837 Executive & Operations Virtual Assistant",
+   "company": "20four7VA",
+   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
+   "location": "",
+   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-12-20",
+   "first_seen": "2026-12-20"
+  },
+  {
    "source": "Greenhouse",
    "title": "Project Manager - LATAM",
    "company": "alpaca",
@@ -819,24 +857,24 @@
    "first_seen": "2026-11-24"
   },
   {
-   "source": "Greenhouse",
-   "title": "Executive Assistant, Product and Marketing",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8948559002",
-   "location": "Remote, Canada; Remote, United States",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": true,
+   "source": "Jobicy",
+   "title": "Executive Assistant",
+   "company": "Maven Clinic",
+   "url": "https://jobicy.com/jobs/163216-executive-assistant-4",
+   "location": "USA",
+   "desc": "  Maven Clinic  is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility ",
+   "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Remote, Canada; Remote, United States"
+    "Location lists only: USA"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-19",
-   "first_seen": "2026-11-20"
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-20",
+   "first_seen": "2026-12-20"
   },
   {
    "source": "WeWorkRemotely",
@@ -937,6 +975,46 @@
    "salary_hint": true,
    "posted": "2026-11-26",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
+   "company": "CrowdStrike",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+   "location": "US Only",
+   "desc": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u00e2\u0080\u0099t changed \u00e2\u0080\u0094 we\u00e2\u0080\u0099re here to stop breaches, and we\u00e2\u0080\u0099ve redefined modern security with the world\u00e2\u0080\u0099s most advanced AI-native platform. We",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Project Coordinator",
+   "company": "VergeSense",
+   "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
+   "location": "US Only",
+   "desc": " \n   About VergeSense   \n  VergeSense is the Workplace AI Platform for enterprise real estate teams. Global companies use Meridian to decide how much space they need, where they need it, and how to design it, in minutes instead of months. More than 200 enterprises in 50+ countries rely on us for bet",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-19",
+   "first_seen": "2026-12-20"
   },
   {
    "source": "RemoteOK",
