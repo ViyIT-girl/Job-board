@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-12-20T11:17:17.492037+00:00",
+ "updated": "2026-12-21T13:41:11.673265+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 84,
+   "raw": 78,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 16,
+   "raw": 10,
    "errors": [],
    "invalid": 0
   },
@@ -23,7 +23,7 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 686,
+   "raw": 688,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 267,
+   "raw": 263,
    "errors": [],
    "invalid": 0
   },
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 727,
+   "raw": 721,
    "errors": [],
    "invalid": 0
   },
@@ -64,13 +64,13 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 155,
+   "raw": 148,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 412,
+   "raw": 407,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2666,
-  "kept": 63
+  "raw": 2634,
+  "kept": 65
  },
  "jobs": [
   {
@@ -529,26 +529,6 @@
    "salary_hint": false,
    "posted": "2026-11-21",
    "first_seen": "2026-12-05"
-  },
-  {
-   "source": "Arbeitnow",
-   "title": "Senior Professional Services Project Manager (EMEA)",
-   "company": "gitlab",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-professional-services-project-manager-emea-465268",
-   "location": "Remote Remote",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [
-    "Title suggests a region: Senior Professional Services Project Manager (EMEA)"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-12-20",
-   "first_seen": "2026-12-20"
   },
   {
    "source": "Himalayas",
@@ -977,6 +957,106 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "Arbeitnow",
+   "title": "Founders Associate Pflichtpraktikum (all genders)",
+   "company": "Code Gaia",
+   "url": "https://www.arbeitnow.com/jobs/companies/code-gaia/founders-associate-pflichtpraktikum-all-genders-berlin-205972",
+   "location": "Remote Berlin",
+   "desc": " JOIN US \n Das Nachhaltigkeitsteam bei Code Gaia ist daf\u00fcr verantwortlich, dass die Arbeit, die wir leisten, genau den Bed\u00fcrfnissen unserer Partner und Nutzer entspricht. Das Team besteht aus erfahrenen und aufstrebenden Nachhaltigkeitsexpert:innen, die alle den Wunsch haben, die Art und Weise, wie ",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Remote Berlin"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Senior Business Operations Manager",
+   "company": "Guidewire",
+   "url": "https://weworkremotely.com/remote-jobs/guidewire-senior-business-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  United States - Remote\n \n\n  Summary    We are looking for a Senior Business Operations Manager to shape how our User and Knowledge Experience Teams capture, track, and use insights to improve how we work and grow our contribution to the business. The organization has approxima",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Auto Transport Dispatcher & Operations Coordinator (Remote)",
+   "company": "Norbeck Technologies Inc",
+   "url": "https://weworkremotely.com/remote-jobs/norbeck-technologies-inc-auto-transport-dispatcher-operations-coordinator-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  United States\n      URL:   https://www.norbecktech.com \n \n\n \n    Benefits:  \n   \n       Health insurance \n       Paid time off \n       401(k) \n       Dental insurance \n       Vision insurance \n   \n \n \n    Job Title: Auto Transport Dispatcher   Operations Coordinator (Remote)  ",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Senior Technical Project Manager, Datacenter",
+   "company": "NVIDIA",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-project-manager-datacenter-nvidia-1139305",
+   "location": "US Only",
+   "desc": " Do you want to join a team of highly motivated and experienced project managers who drive the successful introduction of NVIDIA's next generation GPU/CPU based products? We work closely with internal leaders to ensure the DCEO team collaborate with SME to deliver datacenter capacity to provide the ",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-20",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Digital Project Manager (remote)",
+   "company": "IntuitSolutions",
+   "url": "https://weworkremotely.com/remote-jobs/intuitsolutions-digital-project-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "location": "USA Only",
+   "desc": "\n\n \n   Headquarters:  Philadelphia, Pennsylvania\n \n\n Job Description  Job Description  Digital Project Manager (Remote)        Company Description:    IntuitSolutions is one of the nation\u2019s most innovative ecommerce agencies. Backed by the power of the BigCommerce platform, IntuitSolutions takes a s",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-20",
+   "first_seen": "2026-12-21"
+  },
+  {
    "source": "RemoteOK",
    "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
    "company": "CrowdStrike",
@@ -1075,26 +1155,6 @@
    "salary_hint": false,
    "posted": "2026-12-18",
    "first_seen": "2026-12-19"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Business Operations Associate",
-   "company": "Manifest Cyber",
-   "url": "https://jobicy.com/jobs/169683-business-operations-associate-3",
-   "location": "USA",
-   "desc": " About Manifest \n Manifest is on a mission to secure the global software and AI supply chain. Our platform automates the discovery and analysis of risks across internally built and third-party software and AI systems, giving security, product, and engineering teams complete visibility into the compo",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-18"
   },
   {
    "source": "WeWorkRemotely",
@@ -1357,27 +1417,6 @@
    "salary_hint": false,
    "posted": "2026-11-24",
    "first_seen": "2026-11-25"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Part-Time HUBZone Business Operations & Support Specialist",
-   "company": "Global Dimensions, LLC",
-   "url": "https://weworkremotely.com/remote-jobs/global-dimensions-llc-part-time-hubzone-business-operations-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Houston, Texas, United States\n      URL:   http://www.globaldllc.com \n \n\n  Location:  Remote \u2013 United States (Must reside in an SBA-designated HUBZone) \n  Schedule:  Part-Time | 10 Hours per Week | Flexible Monday\u2013Friday \n  Employment Type:  Part-Time W-2 Employee \n  Anticipat",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Description: United States (Must reside in an SBA-designated HUBZone) Schedule: Part-Time",
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-20",
-   "first_seen": "2026-12-05"
   }
  ]
 }
