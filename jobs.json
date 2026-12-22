@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21T13:41:11.673265+00:00",
+ "updated": "2026-12-22T13:04:33.397527+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,7 +11,7 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 10,
+   "raw": 22,
    "errors": [],
    "invalid": 0
   },
@@ -23,7 +23,7 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 688,
+   "raw": 691,
    "errors": [
     "404"
    ],
@@ -31,13 +31,13 @@
   },
   "Lever": {
    "status": "ok",
-   "raw": 47,
+   "raw": 46,
    "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 263,
+   "raw": 256,
    "errors": [],
    "invalid": 0
   },
@@ -52,31 +52,31 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 721,
+   "raw": 686,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 67,
+   "raw": 68,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 148,
+   "raw": 147,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 407,
+   "raw": 395,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 38,
+   "raw": 39,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2634,
-  "kept": 65
+  "raw": 2595,
+  "kept": 61
  },
  "jobs": [
   {
@@ -411,26 +411,6 @@
   },
   {
    "source": "WeWorkRemotely",
-   "title": "Fraud Operations Manager",
-   "company": "Stripe",
-   "url": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "Anywhere in the World",
-   "desc": " \n\n \n   Headquarters:  US-Remote\n \n\n  Who we are   \n  About Stripe  \n  Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new bus",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-29",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
    "title": "Senior Digital Project Manager",
    "company": "AirVu Media",
    "url": "https://weworkremotely.com/remote-jobs/airvu-media-senior-digital-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
@@ -492,43 +472,21 @@
   },
   {
    "source": "Himalayas",
-   "title": "Operations Manager",
-   "company": "Syd Life AI",
-   "url": "https://himalayas.app/companies/syd-life-ai/jobs/operations-manager?utm_source=api",
+   "title": "Chief of Staff",
+   "company": "Cozl Labs",
+   "url": "https://himalayas.app/companies/cozl-labs/jobs/chief-of-staff?utm_source=api",
    "location": "",
-   "desc": "  About Syd Life AI   We build life quality infrastructure that compounds validated research and action into better living .  Syd , our companion , draws on 2.7 million+ peer-reviewed studies and 14.3 billion+ person-years of longitudinal data , and turns that evidence into action across nine dimens",
+   "desc": " The role  Cozl is a causal AI startup. We help consumer brands find out which customers actually respond to a discount or offer, so they stop paying people who would have bought anyway. We're early, the product is working, and the next twelve months decide what the company becomes.  You'll work dir",
    "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Description: rms Remote , open to candidates anywhere in the world , with work"
-   ],
+   "eligibility": "verify",
+   "evidence": [],
    "conflict": false,
-   "open": true,
+   "open": false,
    "also_on": [],
-   "score": 2,
+   "score": 0,
    "salary_hint": false,
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Chief of Staff, CTO",
-   "company": "Coinbase",
-   "url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "Anywhere in the World",
-   "desc": " \n\n \n   Headquarters:  Remote - USA\n \n\n  Ready to do the most impactful work of your career? At  Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it\u2019s a place to be ",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-11-21",
-   "first_seen": "2026-12-05"
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22"
   },
   {
    "source": "Himalayas",
@@ -797,26 +755,6 @@
    "first_seen": "2026-12-08"
   },
   {
-   "source": "Lever",
-   "title": "Sales & Marketing Project Coordinator",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/e7c5a4d9-c10f-4d42-b17d-b61ebe991d7d",
-   "location": "Philippines",
-   "desc": "We're looking for a highly organised, creative and tech-savvy Sales & Marketing Project Coordinator to join a small, established residential construction company specialising in highend custom homes and renovations.\n\u00a0\nThis is a varied, hands-on role combining digital marketing, social media manageme",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Philippines"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-08"
-  },
-  {
    "source": "Greenhouse",
    "title": "Senior Executive Assistant, Office of the CRO (EST / CST)",
    "company": "gitlab",
@@ -835,6 +773,48 @@
    "salary_hint": false,
    "posted": "2026-11-23",
    "first_seen": "2026-11-24"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Corporate & Integration Operations Associate",
+   "company": "3Y Health",
+   "url": "https://jobicy.com/jobs/170349-corporate-integration-operations-associate-2",
+   "location": "USA",
+   "desc": "  ABOUT  3Y HEALTH   \n 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clin",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [
+    "WeWorkRemotely"
+   ],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Program Coordinator",
+   "company": "Rain",
+   "url": "https://jobicy.com/jobs/170291-program-coordinator",
+   "location": "USA",
+   "desc": "  About the Company  \n  Rain  is the global stablecoin payments platform for enterprises, neobanks, platforms, developers, and AI agents. Our technology allows partners to move, store, and use stablecoins instantly and compliantly through global payment cards, rewards, on/offramps, wallets, and cros",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-21",
+   "first_seen": "2026-12-22"
   },
   {
    "source": "Jobicy",
@@ -918,26 +898,6 @@
   },
   {
    "source": "WeWorkRemotely",
-   "title": "Corporate & Integration Operations Associate",
-   "company": "3Y Health",
-   "url": "https://weworkremotely.com/remote-jobs/3y-health-corporate-integration-operations-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "location": "Europe Only",
-   "desc": " \n\n \n   Headquarters:  Remote - Athens\n \n\n  Remote role based in Athens, covering mostly US East Coast hours (afternoons and evenings in Athens). Independent contractor engagement at $3,500\u2013$4,500 per month (USD), depending on experience. As a contractor, you\u2019ll invoice us monthly and handle your ow",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Europe Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-11-28",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "source": "WeWorkRemotely",
    "title": "Food Operations Manager",
    "company": "Foodsmart",
    "url": "https://weworkremotely.com/remote-jobs/foodsmart-food-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
@@ -957,24 +917,24 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "Arbeitnow",
-   "title": "Founders Associate Pflichtpraktikum (all genders)",
-   "company": "Code Gaia",
-   "url": "https://www.arbeitnow.com/jobs/companies/code-gaia/founders-associate-pflichtpraktikum-all-genders-berlin-205972",
-   "location": "Remote Berlin",
-   "desc": " JOIN US \n Das Nachhaltigkeitsteam bei Code Gaia ist daf\u00fcr verantwortlich, dass die Arbeit, die wir leisten, genau den Bed\u00fcrfnissen unserer Partner und Nutzer entspricht. Das Team besteht aus erfahrenen und aufstrebenden Nachhaltigkeitsexpert:innen, die alle den Wunsch haben, die Art und Weise, wie ",
+   "source": "WeWorkRemotely",
+   "title": "Business Operations Lead",
+   "company": "\u014cURA",
+   "url": "https://weworkremotely.com/remote-jobs/oura-business-operations-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  Remote - United States\n \n\n  Our mission at \u014cURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app.",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Remote Berlin"
+    "Location lists only: USA Only"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22"
   },
   {
    "source": "WeWorkRemotely",
@@ -1157,26 +1117,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "source": "WeWorkRemotely",
-   "title": "Project Manager",
-   "company": "Think Ahead",
-   "url": "https://weworkremotely.com/remote-jobs/think-ahead-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Phoenix, Arizona\n \n\n  AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation.  \n   \n  At AHEAD, we prioritize creat",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-17",
-   "first_seen": "2026-12-18"
-  },
-  {
    "source": "Jobicy",
    "title": "Executive Assistant to the CEO",
    "company": "Supabase",
@@ -1275,27 +1215,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-02",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Technical Project Manager \u2013 Technical Support, Eastern Time Zone (USA Remote)",
-   "company": "Turnitin, LLC",
-   "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-technical-project-manager-technical-support-eastern-time-zone-usa-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Washington, DC, United States\n \n\n Company Description  When you join Turnitin, you'll be welcomed into a company that is a recognized innovator in global education. For over 25 years, Turnitin has partnered with educators and institutions to develop learning integrity solution",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only",
-    "Title suggests a region: Technical Project Manager \u2013 Technical Support, Eastern Time Zone (USA "
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-01",
    "first_seen": "2026-12-05"
   },
   {
