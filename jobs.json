@@ -1,29 +1,29 @@
 {
  "schema": 1,
- "updated": "2026-12-22T13:04:33.397527+00:00",
+ "updated": "2026-12-23T12:48:11.226825+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 78,
+   "raw": 72,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 22,
+   "raw": 29,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 164,
+   "raw": 166,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 691,
+   "raw": 683,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 256,
+   "raw": 251,
    "errors": [],
    "invalid": 0
   },
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 686,
+   "raw": 660,
    "errors": [],
    "invalid": 0
   },
@@ -64,19 +64,19 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 147,
+   "raw": 131,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 395,
+   "raw": 384,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 39,
+   "raw": 37,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2595,
-  "kept": 61
+  "raw": 2530,
+  "kept": 62
  },
  "jobs": [
   {
@@ -485,7 +485,7 @@
    "also_on": [],
    "score": 0,
    "salary_hint": false,
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "first_seen": "2026-12-22"
   },
   {
@@ -776,25 +776,23 @@
   },
   {
    "source": "Jobicy",
-   "title": "Corporate & Integration Operations Associate",
-   "company": "3Y Health",
-   "url": "https://jobicy.com/jobs/170349-corporate-integration-operations-associate-2",
-   "location": "USA",
-   "desc": "  ABOUT  3Y HEALTH   \n 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clin",
+   "title": "Customer Onboarding Operations Manager",
+   "company": "Dandy",
+   "url": "https://jobicy.com/jobs/170545-customer-onboarding-operations-manager-3",
+   "location": "Mexico",
+   "desc": "  Dandy  is transforming the massive and antiquated dental industry\u2014an industry worth over $400B. Backed by some of the world\u2019s leading venture capital firms, we\u2019re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach glob",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: USA"
+    "Location lists only: Mexico"
    ],
    "conflict": false,
    "open": false,
-   "also_on": [
-    "WeWorkRemotely"
-   ],
+   "also_on": [],
    "score": -2,
    "salary_hint": true,
-   "posted": "2026-12-22",
-   "first_seen": "2026-12-22"
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "Jobicy",
@@ -898,6 +896,26 @@
   },
   {
    "source": "WeWorkRemotely",
+   "title": "Corporate & Integration Operations Associate",
+   "company": "3Y Health",
+   "url": "https://weworkremotely.com/remote-jobs/3y-health-corporate-integration-operations-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "location": "Europe Only",
+   "desc": " \n\n \n   Headquarters:  Remote - Athens\n \n\n  Remote role based in Athens, covering mostly US East Coast hours (afternoons and evenings in Athens). Independent contractor engagement at $3,500\u2013$4,500 per month (USD), depending on experience. As a contractor, you\u2019ll invoice us monthly and handle your ow",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Europe Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-11-28",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "WeWorkRemotely",
    "title": "Food Operations Manager",
    "company": "Foodsmart",
    "url": "https://weworkremotely.com/remote-jobs/foodsmart-food-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
@@ -915,6 +933,26 @@
    "salary_hint": true,
    "posted": "2026-11-26",
    "first_seen": "2026-12-05"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Product Operations Manager",
+   "company": "Quest Analytics",
+   "url": "https://jobicy.com/jobs/170735-product-operations-manager-2",
+   "location": "USA",
+   "desc": " At  Quest Analytics , our mission is to make healthcare more accessible for all Americans. We are looking for curious, innovative individuals who challenge the status quo, embrace new ideas, and are passionate about solving complex healthcare challenges. \n Are you someone who naturally identifies o",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "WeWorkRemotely",
@@ -935,6 +973,46 @@
    "salary_hint": false,
    "posted": "2026-12-22",
    "first_seen": "2026-12-22"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "[Contract] Senior Fraud, Waste, and Abuse Operations Associate",
+   "company": "Lyra Health",
+   "url": "https://weworkremotely.com/remote-jobs/lyra-health-contract-senior-fraud-waste-and-abuse-operations-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  United States\n \n\n   About Lyra Health   \n Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Project Coordinator",
+   "company": "Alimentiv",
+   "url": "https://jobicy.com/jobs/170502-project-coordinator",
+   "location": "Hungary,  Poland,  Romania",
+   "desc": "  Alimentiv  is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of I",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Hungary,  Poland,  Romania"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "WeWorkRemotely",
@@ -1057,46 +1135,6 @@
    "first_seen": "2026-12-20"
   },
   {
-   "source": "RemoteOK",
-   "title": "ReQlogic Program Coordinator",
-   "company": "sa.global",
-   "url": "https://remoteOK.com/remote-jobs/remote-reqlogic-program-coordinator-sa-global-1139225",
-   "location": "US Only",
-   "desc": "   ROLE PURPOSE     The ReQlogic Program Coordinator keeps ReQlogic\u00e2\u0080\u0099s customer lifecycle moving across orders, renewals, invoicing, implementation tracking and training administration. The role serves as the operational hub, validating commercial details, coordinating handoffs and ensuring custome",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: US Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Project Manager - Business Strategy (CONTRACT)",
-   "company": "Intermedia",
-   "url": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
-   "location": "US Only",
-   "desc": "  Project Manager - ALSO Intermedia   Remote, United States\u00c2\u00a0 Full Time Contractor - 40 hours per week 6 months starting contract upto 12 months  About Intermedia  Are you looking for a company where  YOUR VOICE  is heard? Where you can  MAKE A DIFFERENCE ? Do you  THRIVE  in a  FAST-PACED  work env",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: US Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-19"
-  },
-  {
    "source": "Jobicy",
    "title": "Life Sciences Project Manager",
    "company": "Welo Global",
@@ -1115,27 +1153,6 @@
    "salary_hint": false,
    "posted": "2026-12-18",
    "first_seen": "2026-12-19"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Executive Assistant to the CEO",
-   "company": "Supabase",
-   "url": "https://jobicy.com/jobs/155393-executive-assistant-to-the-ceo-3",
-   "location": "APAC",
-   "desc": "  About Supabase  \n Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. \n \n  About the Rol",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Description: y. This role must be based in an APJ / APAC timezone to provide strong timezone coverage for o",
-    "Location lists only: APAC"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-16",
-   "first_seen": "2026-12-16"
   },
   {
    "source": "WeWorkRemotely",
