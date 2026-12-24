@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-23T12:48:11.226825+00:00",
+ "updated": "2026-12-24T12:53:21.389923+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,19 +11,19 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 29,
+   "raw": 7,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 166,
+   "raw": 165,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 683,
+   "raw": 688,
    "errors": [
     "404"
    ],
@@ -31,13 +31,13 @@
   },
   "Lever": {
    "status": "ok",
-   "raw": 46,
+   "raw": 47,
    "errors": [],
    "invalid": 0
   },
   "Ashby": {
    "status": "ok",
-   "raw": 251,
+   "raw": 237,
    "errors": [],
    "invalid": 0
   },
@@ -52,25 +52,25 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 660,
+   "raw": 653,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 68,
+   "raw": 69,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 131,
+   "raw": 151,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 384,
+   "raw": 355,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2530,
-  "kept": 62
+  "raw": 2484,
+  "kept": 65
  },
  "jobs": [
   {
@@ -184,6 +184,27 @@
   },
   {
    "source": "Workable",
+   "title": "Remote Executive Assistant",
+   "company": "pearltalent",
+   "url": "https://apply.workable.com/j/3537F2A6F5",
+   "location": "Remote",
+   "desc": " Work From Anywhere in LATAM or the Philippines  Work Schedule: EST \u2502 9:00 AM \u2013 5:00 PM     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggregate and are backed by ",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Description: the top 1% of candidates from around the world and connects them with t",
+    "Description: Work From Anywhere in LATAM or the Philippines Work"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "source": "Workable",
    "title": "Operations Manager - B148 (SR)",
    "company": "pearltalent",
    "url": "https://apply.workable.com/j/CBECEF6E6E",
@@ -215,27 +236,6 @@
    "evidence": [
     "Description: This role is open to candidates based in LATAM, Africa, and Eastern Europe. Ple",
     "Location lists only: Remote Egypt"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Workable",
-   "title": "Executive Assistant -",
-   "company": "pearltalent",
-   "url": "https://apply.workable.com/j/C59161771F",
-   "location": "Remote",
-   "desc": "  Work From Anywhere in LATAM or the Philippines    Work Schedule:  EST | 9:00 AM \u2013 5:00 PM, Monday to Friday     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggreg",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Description: the top 1% of candidates from around the world and connects them with t",
-    "Description: Work From Anywhere in LATAM or the Philippines Wo"
    ],
    "conflict": true,
    "open": false,
@@ -472,6 +472,24 @@
   },
   {
    "source": "Himalayas",
+   "title": "Executive Assistant - Bookkeeping Support",
+   "company": "Veta Virtual",
+   "url": "https://himalayas.app/companies/veta-virtual/jobs/executive-assistant-bookkeeping-support?utm_source=api",
+   "location": "",
+   "desc": " Launch Your Next Successful Chapter with  Veta Virtual ! \ud83d\ude80    \ud83d\udcb8 Competitive Pay | \ud83c\udf0d 100% Remote | \ud83d\uddc2\ufe0f Executive   Personal Support |   \ud83d\udcda Bookkeeping   Veta Virtual  is hiring an   Executive Assistant - Bookkeeping Support   for one of our fast-growing clients. You will be the right hand to a very bu",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "source": "Himalayas",
    "title": "Chief of Staff",
    "company": "Cozl Labs",
    "url": "https://himalayas.app/companies/cozl-labs/jobs/chief-of-staff?utm_source=api",
@@ -640,24 +658,6 @@
   },
   {
    "source": "Himalayas",
-   "title": "CPT-11672 Social Media & Marketing Virtual Assistant",
-   "company": "20four7VA",
-   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11672-social-media-marketing-virtual-assistant?utm_source=api",
-   "location": "",
-   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Himalayas",
    "title": "CPT-11767 Photoshop Graphic Design & Photo Production Virtual Assistant",
    "company": "20four7VA",
    "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant?utm_source=api",
@@ -673,6 +673,26 @@
    "salary_hint": false,
    "posted": "2026-11-30",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "Lever",
+   "title": "Bilingual Customer Service & Administrative Coordinator",
+   "company": "assist-world",
+   "url": "https://jobs.lever.co/assist-world/d558b0fb-6f37-4963-810b-a0aabf2657ae",
+   "location": "Colombia",
+   "desc": "About the Role\nWe are a staffing agency hiring on behalf of an auto body shop looking for a bilingual Customer Service & Administrative Coordinator to run the phones and day-to-day office administration across two locations.\nThis is a role for someone who already understands how a collision repair o",
+   "direct": true,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Colombia"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -1,
+   "salary_hint": false,
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
   },
   {
    "source": "Lever",
@@ -755,24 +775,64 @@
    "first_seen": "2026-12-08"
   },
   {
-   "source": "Greenhouse",
-   "title": "Senior Executive Assistant, Office of the CRO (EST / CST)",
-   "company": "gitlab",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8954207002",
-   "location": "Remote, United States",
-   "desc": " div class= content-intro   p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered u",
-   "direct": true,
+   "source": "Jobicy",
+   "title": "Sr. Project Manager (Midwest)",
+   "company": "Kontakt.io",
+   "url": "https://jobicy.com/jobs/171081-sr-project-manager-midwest",
+   "location": "USA",
+   "desc": "  About    Kontakt.io   \n Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms.     Kontakt.io   is changing that. \n We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology heal",
+   "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Remote, United States"
+    "Location lists only: USA"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-11-23",
-   "first_seen": "2026-11-24"
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Sr. Project Manager (NY/NJ/CT)",
+   "company": "Kontakt.io",
+   "url": "https://jobicy.com/jobs/171078-sr-project-manager-ny-nj-ct",
+   "location": "USA",
+   "desc": "  About    Kontakt.io   \n Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms.     Kontakt.io   is changing that. \n We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology heal",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Sr. Project Manager (West)",
+   "company": "Kontakt.io",
+   "url": "https://jobicy.com/jobs/171074-sr-project-manager-west",
+   "location": "USA",
+   "desc": "  About    Kontakt.io   \n Inside health systems, where every second can matter, operations are still spread across dozens of disconnected tools and platforms.     Kontakt.io   is changing that. \n We combine proprietary hardware, AI-powered intelligence, and deep integrations with the technology heal",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-24"
   },
   {
    "source": "Jobicy",
@@ -935,6 +995,26 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "WeWorkRemotely",
+   "title": "Renewal Operations Manager",
+   "company": "Zoom",
+   "url": "https://weworkremotely.com/remote-jobs/zoom-renewal-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  Remote  (US)\n \n\n   What You Can Expect      This role is the operational backbone of Zoom\u2019s Renewals function, responsible for transforming how the business forecasts, interprets, and acts on renewal and churn performance across a global, multi-geo post-sales organization. You",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
+  },
+  {
    "source": "Jobicy",
    "title": "Product Operations Manager",
    "company": "Quest Analytics",
@@ -953,6 +1033,46 @@
    "salary_hint": false,
    "posted": "2026-12-23",
    "first_seen": "2026-12-23"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Project Manager, Architecture - Advanced Projects Group",
+   "company": "Ware Malcomb",
+   "url": "https://jobicy.com/jobs/170852-project-manager-architecture-advanced-projects-group",
+   "location": "USA",
+   "desc": " Are you ready to join a growth-oriented team where creativity meets innovation? At  Ware Malcomb , we are a dynamic and forward-thinking design firm committed to pushing the boundaries. Our team-oriented, collaborative approach ensures that every project is a blend of visionary design, seamless pro",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-23",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Senior Project Manager",
+   "company": "Think Ahead",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-think-ahead-1139415",
+   "location": "US Only",
+   "desc": "  AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation.  \n \u00c2\u00a0 \n  At\u00c2\u00a0AHEAD, we prioritize creating a culture of belonging,\u00c2\u00a0where all pe",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-24"
   },
   {
    "source": "WeWorkRemotely",
@@ -1093,46 +1213,6 @@
    "salary_hint": false,
    "posted": "2026-12-20",
    "first_seen": "2026-12-21"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
-   "company": "CrowdStrike",
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
-   "location": "US Only",
-   "desc": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u00e2\u0080\u0099t changed \u00e2\u0080\u0094 we\u00e2\u0080\u0099re here to stop breaches, and we\u00e2\u0080\u0099ve redefined modern security with the world\u00e2\u0080\u0099s most advanced AI-native platform. We",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: US Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-19",
-   "first_seen": "2026-12-20"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Project Coordinator",
-   "company": "VergeSense",
-   "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
-   "location": "US Only",
-   "desc": " \n   About VergeSense   \n  VergeSense is the Workplace AI Platform for enterprise real estate teams. Global companies use Meridian to decide how much space they need, where they need it, and how to design it, in minutes instead of months. More than 200 enterprises in 50+ countries rely on us for bet",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: US Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-19",
-   "first_seen": "2026-12-20"
   },
   {
    "source": "Jobicy",
@@ -1333,26 +1413,6 @@
    "salary_hint": false,
    "posted": "2026-11-26",
    "first_seen": "2026-12-05"
-  },
-  {
-   "source": "RemoteOK",
-   "title": "Real Estate Executive Assistant 21370",
-   "company": "Wing Assistant",
-   "url": "https://remoteOK.com/remote-jobs/remote-real-estate-executive-assistant-21370-wing-assistant-1138078",
-   "location": "Philippines",
-   "desc": " \n   Please whitelist the domains \"lever.co\" and \"hire.lever.co\" with your email provider to make sure you get our emails.  \n  Disclaimer: This is a generic job description for the position stated below. Actual tasks and tools will be discussed further when you reach the final interview stage. Pleas",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Philippines"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-24",
-   "first_seen": "2026-11-25"
   }
  ]
 }
