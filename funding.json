@@ -1,7 +1,16 @@
 {
  "schema": 1,
- "updated": "2026-12-25T12:45:48.728188+00:00",
+ "updated": "2026-12-26T12:02:12.341188+00:00",
  "companies": [
+  {
+   "company": "AI startup Petrichor",
+   "stage": "Pre-Seed",
+   "amount": "$2.6M",
+   "date": "2026-12-25",
+   "headline": "AI startup Petrichor raised \u20ac2.6 mn in pre-seed funding",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ2ppeVRZTVloLWEydG5ZNmt1X2hRY0x5Z1ZzQUZpTFc4TmxVRUw0NUltSTRheEdqdlI0bVVYT3BvR3h1Z1pjbmd0NjVwN0FaUFE2MGw4X0VYa3NwMktwT3pIT1FHX0c4MkYxTDQ1NlBjRzNOMFowUGtPMWtZOTkwV0Vnc1pzaldjVlE?oc=5",
+   "first_seen": "2026-12-23"
+  },
   {
    "company": "AI Recorder Maker Plaud",
    "stage": "Series A",
@@ -19,6 +28,24 @@
    "headline": "Japan's H2 raises $14.2M Series A for construction AI",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORGpfeFVaSi1GNlo0U3FWWHdrT21aSmlYSFJrNlRhQjlONEN3WW9jdW4yVG0yOC1mdS1HOUZybDZOT3JkakE2UTRJRlBORUVBS1hpNVhTamhReUhXTmxyNm9HalpOSTFsRGZ2OUxJNExKb3AtVlZybXhzWUk2dlItZW13RnVLTnlQZzBUUmVrQQ?oc=5",
    "first_seen": "2026-12-25"
+  },
+  {
+   "company": "Bites",
+   "stage": "Series A",
+   "amount": "$40M",
+   "date": "2026-12-25",
+   "headline": "Bites raises $40 million Series A for AI-powered frontline training",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0tRmxRZUdTUnkxNUgwZnlHdzMxUXpsaFJTeXpraU9ZZy10NWx3bmJiUHpoTk1yTTJfQXJ1LWphbzRDNk9K?oc=5",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "company": "Dispute Buddy",
+   "stage": "Seed",
+   "amount": "$442K",
+   "date": "2026-12-23",
+   "headline": "Dispute Buddy raises $442K seed to scale coercive-control legal AI",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU1tR0p2M2RPZGZuSzZTZXU0VXVsZ3o2aTJKdDd5ZGhDOTV5QlAzenkzbXBGQ1c0cUhFRVczWTZBdnZvaDYwaEF1ZU5TdTBTRDBoZTNKU1NLX0ptdzBnY0ZXTEJaLUZDRlJ5ZXd1LTVMMHlwcFpRckhMUFRRU1lYcFZ3RkFZQzJpQUJpLVV3NEU1Z1l2OHFIZHV1R1E1WUsx?oc=5",
+   "first_seen": "2026-12-26"
   },
   {
    "company": "UAE Fintech Byzanlink",
@@ -48,13 +75,13 @@
    "first_seen": "2026-12-23"
   },
   {
-   "company": "This Farm Startup",
+   "company": "Resolvd",
    "stage": "Seed",
-   "amount": "$4M",
+   "amount": "$7M",
    "date": "2026-12-23",
-   "headline": "This Farm Startup Raises $4M Seed Round for Physical AI From Karachi",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsYV85bXZ4TjFQSGZHSlVISjdkZHhCeE9wa2ZKdS0xRU9JWDJISTM4NjM4X0lYVEhaeFUtX0RnOUxJa2hqZ1dTZ1R4R19saUZScGZmUTFjeTBQZmVERy12QjdnRmZ4WkJUWElwNDJqTk1zWi1RUFBZ?oc=5",
-   "first_seen": "2026-12-23"
+   "headline": "Resolvd Raises $7 Million Seed Led by Flare Capital to Give Hospital Supply Chains an AI Workforce",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTG1BdnExVW9HaFFTa0JQeDJweWhFXzBkbVFaeEtYckNZaG1pY2VCUnBoWC03NVVVUjVWM1VZY3BnaWZsZ3lxdG5oN2pZNmUzTVlWNDlCdkVRM2RGMnpFb0JQR1VvRE5BOGRoY0FOLW0zWVZzbEpKcWhjWmRrU3J6QWpVRGoxa29NZUlGNE1hcmxzREY3ZXVJWE1MVURwbHNxVGFHZGxiQTZkMDhCdmhPMXNCczQ4dXNoS2hQd1FlQnVBRXZWeUtvRHdFN0YxeUFQN1Jvb01wVVQxOHFTRHZTRVhfWGZuX2l1bTZnbktyM3hsSWc?oc=5",
+   "first_seen": "2026-12-26"
   },
   {
    "company": "Belgrade AI Start-Up Petrichor",
@@ -71,7 +98,7 @@
    "amount": "$350,000M",
    "date": "2026-12-23",
    "headline": "Jaipur's healthcare startup Zoomedo raises $350,000 in Pre-Seed funding round",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ0FRejBRU2NSVGYzcHpIaktDV01zMTJqb1ZDUUMxN2RTOW9aV0FtS2RQQ0YtTldybjFvTVk3Q2xDaUFxT1RSNUN2UktEZTUzaUhEZ3FZT3EzSkhPeEw0NDQ4RHdGdnlxRm5NWi1GTVZIeW1RcEpXcHNiRnYzckM2X1hDVU1Pbk5Hc2pMSGJmZElyRk42eDRsN0Qya2FPN1RhNW5wZU5STEZDOU82QmwzT0FCMFkwMVdDUWhZNC1tdkNvQkhY?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkZLSDRfUzhTZEx6aGZYVUZjNU9FY01RaHpkVlg2ejhqQWNDeHFJcWpsWWpWWnFNcnlhUHZUaUhPRWRXNXNHUVJHMVBmeG9ZMnVVU1hZNnJQcTd2a2htR0g1TUpEZ0l4Uy1lVVlFQXRqb3UyNGJUZlFrZ3hMR0N4TE5hV2ROeVVtTmJKYnlPdmtYYzBQOU9KTFBUanA5MENhdGlqOXY4MEYzMlYyZjgyV3VBTGh2dzFrMnNVeWtBclpnak53?oc=5",
    "first_seen": "2026-12-23"
   },
   {
@@ -84,22 +111,13 @@
    "first_seen": "2026-12-23"
   },
   {
-   "company": "XEBO.ai",
-   "stage": "Series A",
-   "amount": "$10.5M",
+   "company": "Glorang",
+   "stage": "Early",
+   "amount": "$6.7M",
    "date": "2026-12-23",
-   "headline": "XEBO.ai Lands $10.5M Series A From Emirates Growth Fund to Push Into the GCC and US",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONXY3a0poOWloQ1FHTy1GaVZCTFRpVUxQMV9NVllPNjdsdnVfQzdkZ1dGMU5MRlhhQUluM3BPWWkyYzhyMWpoOVp1bWhrS1NhclU2eVgtblBMOXBTLUFJV1M1WFlMQldpNzJFUVRSQ1J4cWcwUWZycm9ZN0E0N2tVNWdYVGJhWWllbzRXLTZ6SHBBek9meWQ2cm9XaHFyTldoM1VBYTM2UjNKcDdpbVE?oc=5",
-   "first_seen": "2026-12-25"
-  },
-  {
-   "company": "Animoca Brands' Minds",
-   "stage": "Seed",
-   "amount": "$5M",
-   "date": "2026-12-23",
-   "headline": "Animoca Brands' Minds raises $5m seed to build user-owned AI agents",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWWpZQWllMVBKbU5qZmd0MVpGX0FXQVctZnU0NUlrWTNBQm1yOVJEWlFFVjhyLV9CV0VOWDlCQ3lPaXoyNVMtVHBZM0RsWVh6V2RQSXNCeEttY0FvZEhmQ0Nnd3pjbUhNamV6LUJRQXBZWW0xTVZKSWMwYTI0cjJLaGpIR2lEb2VYUDlaMU1RLVZZZUg2UmpLdHEtNW8?oc=5",
-   "first_seen": "2026-12-24"
+   "headline": "Glorang Raises $6.7 Million to Expand Its AI Assistant for Parents",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wOV92U1NOOEtaOTZwOUJtWTN6bFZrVFQ0eGluRHp6SGlqcnhuZ2doTnZ2OW1ORDFnNlpaV3FQenBqNm5ZUWdTSmpRdkw0VFBlcGRF?oc=5",
+   "first_seen": "2026-12-26"
   },
   {
    "company": "Burger Index",
@@ -117,15 +135,6 @@
    "date": "2026-12-22",
    "headline": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckpIZVVXQXpDWklMZi1ZNi1ZNU91UXVEUGxTOXVFdmY4QVZNTjBXVDE1VVNiOVM2MGYxUmpadWstaVVrTE1UbVAyMkRENnhQQVg1bXFjQVcxR24yaS1aUURXWGk1aTJpR0V5QzI4NnAtc2UtN0lFZzk5N196cUxvQzl0SEpsWkJfX3FxS3AtWjBuQ3pjbFlidUE5Yw?oc=5",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "AI startup Petrichor",
-   "stage": "Pre-Seed",
-   "amount": "$2.6M",
-   "date": "2026-12-22",
-   "headline": "AI startup Petrichor raises \u20ac2.6 million in record-breaking Western Balkan pre-Seed round - EU-Startups",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWFiZjdKM1I3cEFQU0Z6V1NjNDdpdlhseHhwRHAyTHZQR3Q2cURwX21XSHV1NF9NcTFSZDQ3cGhzSDYtTVdTRHJ5ZUNoeUowZEdwaGdkVHEwbE9zbVJNR1lEcGJ5clFPTVptZjg4NHdXV0RTOWw5SzJnTFRNOWV3WVluMEFPWEVqTTRiTEtPNHZlLVRVc3dNazF2bnI3Qjg0WHVmSlc5UHdxYmZfQnl4RjkzbEZEN2NWc0traDBNWGZMbEpXU0VrS05SY05SLUF6cDFZ?oc=5",
    "first_seen": "2026-12-23"
   },
   {
@@ -156,15 +165,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "company": "Jaipur-Based Healthcare Startup Zoomedo",
-   "stage": "Pre-Seed",
-   "amount": "$350,000M",
-   "date": "2026-12-22",
-   "headline": "Jaipur-Based Healthcare Startup Zoomedo Raises $350,000 in Pre-Seed Round Led by Utkarsh Classes Founders",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONk5DOGE2dlY3M3cwUlJZR2VjRW5iZHJkZmR3cHppempuRFd6a2pMTG9HbGxOcmM4T3h4MlhQcFFGVVd1RkpodlFKd1Y5a3R6dkR6UXdObjEzMm1VT0NFREJmcVB2anBoejBWUXpQRjhxTENXV3VXRkFLNmp5VDlBcjNUNG5DaVhza0MtMC0tYjZaRDdFZXQ1Q3pEbjA2dF8t?oc=5",
-   "first_seen": "2026-12-22"
-  },
-  {
    "company": "Zoomedo",
    "stage": "Pre-Seed",
    "amount": "$350,000M",
@@ -190,6 +190,15 @@
    "headline": "Healthcare Startup Zoomedo Raises $350,000 in Pre-Seed Funding Led by Utkarsh Classes Founders",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLWxvM1RBVDRITUl6cXhJa2dBcmZyLXh2M2RuN1RMOWFmamhPbWtGeDduaTlhREprV3dXV3Q1SndNTFlRZnRmQ0dWVGJFRmlRekFKTmM5Z2hqQk8xaUpJdU45dXZtUzJJb09EcE5tSUtfTXF3UjlGdmQ1dmp1VTRmSkt0Uno5RDFuSGZkc2V2eDIzX3NSSW9SVFRxNUl5cTV4TnZHLUVQdTllUFY2ZlY4MGI0ekRPTFdHZGxZMnJ3OU5acnNrWnZQQmVvRndFVnFodU1OVDJR?oc=5",
    "first_seen": "2026-12-23"
+  },
+  {
+   "company": "UAE Fintech Ziina",
+   "stage": "Series B",
+   "amount": "$52M",
+   "date": "2026-12-22",
+   "headline": "UAE Fintech Ziina Raises $52M Series B as Recurring Revenue Grows 18-Fold",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY01aMUtITmllZklYRmxyaDF1VXAtdlY4MzRneGNkak11UDJDc0ZlRjRDazhETzB5OHdIOTlFYjE4bnpRVC04V21YYk1CWkZMcnNLWC1kdVh0TTA4RXNkeFNWZkVPdU8wR1p5UDd5SWEtWmJ2YnFQWERnOUN0Nk9zT2dpUGFDVmRSaHBBSmExanpKNGRaY0pzTVFXQ0JYbDNk?oc=5",
+   "first_seen": "2026-12-26"
   },
   {
    "company": "Quantivly",
@@ -255,15 +264,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "company": "Sablefell",
-   "stage": "Pre-Seed",
-   "amount": "$7M",
-   "date": "2026-12-21",
-   "headline": "Sablefell Raises $7 Million Pre-Seed To Build AI Cyber Defenses For Critical Infrastructure",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xWXVDMVRDY19vVU0zN1YyRzNiN21ZSFpKbG9Fb3hVWXFkeW5Za19YR3VOTDNHWkZ1NDVJVDFiSjdBVkxvOHhaVl94dmtETXpLNkM3OFlleTc2a1dPSW9mb3g0ZmJ0QQ?oc=5",
-   "first_seen": "2026-12-18"
-  },
-  {
    "company": "Dutch AI startup Desert Ant Labs",
    "stage": "Early",
    "amount": "$21M",
@@ -318,13 +318,13 @@
    "first_seen": "2026-12-24"
   },
   {
-   "company": "KIME",
-   "stage": "Early",
-   "amount": "$6.2M",
-   "date": "2026-12-18",
-   "headline": "KIME raises $6.2M to chase AI recommendations, Tech Funding News reports",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1CMlVyZUI1QkVaWGI1Z29zeS1RUUljOXdkVU8zU1RJamR2dlV1QmdhdnczejRkWVhKM00xYTJ4MmxoME9U?oc=5",
-   "first_seen": "2026-12-18"
+   "company": "Mentiora",
+   "stage": "Seed",
+   "amount": "$12M",
+   "date": "2026-12-21",
+   "headline": "Mentiora Raises \u20ac12M Seed for Enterprise AI Data Layer",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUhXU1lXdmhQTF9ybVdSeVpaQVdzTnNobXlVelpxRkpyODJmcWpFam8tS2Jjb2Q2dHRXcVpEX1J4RWVPd25TOW9IaG13UTZIX000MlFtYmMzTTVZalJlMFA5anJrZjY1SEtlM2k2U24zUnVHMDlBNDlISmFvamxzM1htMmF6bkJ3UUpyTU9VUHBjS2xxT0ZwMmY0bjlNeTBQ?oc=5",
+   "first_seen": "2026-12-26"
   },
   {
    "company": "Edison Scientific",
@@ -336,6 +336,24 @@
    "first_seen": "2026-12-21"
   },
   {
+   "company": "Former SpaceX welder",
+   "stage": "Early",
+   "amount": "$4.5M",
+   "date": "2026-12-18",
+   "headline": "Former SpaceX welder raises $4.5M to automate fluid line manufacturing for rockets, reactors and data centers",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTzdSaXFPX1JhU1BCTE9ETF8tNjh1R09MSnJHQmVKMGhhdVptQ1pNbnNQMWFhbXBydlpHc3ppY0k2OHF2MUwtYkZpUkxJalFTTUQtSnA4MWc5LTU3eTYtb1c1aVFuUHJGWXlKTVluTHBWTHhsR3U1SEFnemR6a1JSUjRwMVY1Tk41dlV0cDN2aEF6Q241SGFYSVpJVmtibUhiWkV3N3prYWdVcEtWRnJsazZiTUJyWVp1ZDJmMExNQkZja3pvMnAyeVdrbzZtaVZRQXNHcg?oc=5",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "company": "Sablefell",
+   "stage": "Pre-Seed",
+   "amount": "$7M",
+   "date": "2026-12-18",
+   "headline": "Sablefell raises $7M pre-seed as Europe weighs reliance on overseas cyber AI",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmROU2dmMjY1Vy1Tc1JVc2t6WnBWUFY5N21wZHlPeEx5YnNma1V1aEZwSGEzZnNDMEFocUZtSmRWTXV3NmRmTjZLTnUzWi1UanhtclF1WDdLQUFjTXNIbnVMdFdCYVRwOHIxOVZYVUNubnM5N0lDcmtiX2djTmo0dFNaYm5obVE5ZzVJYUUxT0dQWkhwNHY3cmxB?oc=5",
+   "first_seen": "2026-12-18"
+  },
+  {
    "company": "Christine Company",
    "stage": "Series B",
    "amount": "$11.2M",
@@ -343,24 +361,6 @@
    "headline": "Christine Company raises $11.2M Series B to scale AI shoe manufacturing",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdFY0pfYzBSSG41UVFFU0hoel9MSjBuZVpucVVmanNIQWhENVRERFhXTEtLVWlQdm11Q3NxblRhLTZDR1FTbmswNTJYNHNIeUxVRzFQcjhjOUJXaXY3bV9ocEZwMGIycllPLTdFQTI0X2Z2WjFyY2NZUjktRXJJU0ZzVGlnRE4zVDk0WTFiajFjdHZQN1JGYmozOEJqMFN3dnB4dGJkOA?oc=5",
    "first_seen": "2026-12-18"
-  },
-  {
-   "company": "AI Recruiting Startup Kello",
-   "stage": "Seed",
-   "amount": "$3.71M",
-   "date": "2026-12-17",
-   "headline": "AI Recruiting Startup Kello Raises $3.71 Million Seed Round",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUluRzJRbktldl82UUR5WFh4RkpPdFRfWjlLRlRFUG8zcGEzS01IWlVSNlZNcmtYRWNPOEpfOXJsTzY4WW5BcHlZdXpHZDlZWmVyS2VnR08yTUw3YTJPb1YzeHFZNllxVmFENi00V0w1Nk9FSDRLdk5qajNWMlVNX3c5cDl4OXBpc093aU1UN0EtbTFsd3JOZDdBSWVRSmd3VENsS0J4Q2g2dDBIUGM3Qw?oc=5",
-   "first_seen": "2026-12-18"
-  },
-  {
-   "company": "Curium",
-   "stage": "Early",
-   "amount": "$9M",
-   "date": "2026-12-17",
-   "headline": "Curium raises $9M to get brands into AI answers, Inc42 reports",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB5Vk5FRUFHdFBMb3pUcmZScGpQZkZueDBKOU9XS3ZDQy1PX05Za3Qxc1JYVjI3V3B3LWRqNmlQbmFYZGd2?oc=5",
-   "first_seen": "2026-12-13"
   },
   {
    "company": "Nirvana co-founder",
@@ -381,12 +381,12 @@
    "first_seen": "2026-12-18"
   },
   {
-   "company": "Solid",
+   "company": "KIME",
    "stage": "Seed",
-   "amount": "$6M",
+   "amount": "$5.8M",
    "date": "2026-12-17",
-   "headline": "Solid Raises $6M Seed to Expand AI Agents for Business Operations",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb0VhNHRTVEFwb0s3UTN4bFVSVnlNVk96aGZtRmNLZ1NJdDE2WW9jckkwSl9oNnA2ZUlfR19lZUFJNnZ1V2xHVngzbF9zYi1aaldReVRjVWlKeXZKbEtveWFOeG5MdG9RS09CNGpZVDJyUEpsaWJhQVZtUzFKVUVyLUxzbFpMTkVEa1dNS1JDVQ?oc=5",
+   "headline": "KIME Raises \u20ac5.8M Seed Round to Scale AI Search Platform",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGRELXE5eTNfTXNEYVZiUXlZbWg4SVZOU3hUNXRaeWZkV3Bha0czaW0zLW9FLWYzdGxTV0diUFV3aE9sbmF0UldHcXl0QnBiWV9IZzJIUmQzMWtqYldVdTJZbGZhZElidUhzWWdleVJXVFNVeEdCZDg5SlM4azRoV0VObw?oc=5",
    "first_seen": "2026-12-18"
   },
   {
@@ -397,6 +397,15 @@
    "headline": "Effective AI Raises $10M Seed to Build Governed Platform for Insurers",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjdtaW12YzJFa2FyVFlDMnRncmpyUzRockRwamY2UVJhSFNlUFRXNjk1dHg3Z0lfekZnVlpuTllJbkIycVhYY1JMNUl2ZDhVbHFvZzBvNXJycHdPRDIyNE9rSVE2bDZNbnBxT0RGMWc4bWZIR0NtRUQzYjhEVjlNaEJLYi1STE1peUlaVVFyeVBsN2RV?oc=5",
    "first_seen": "2026-12-18"
+  },
+  {
+   "company": "Finland's Lyyli AI",
+   "stage": "Pre-Seed",
+   "amount": "$160,000M",
+   "date": "2026-12-17",
+   "headline": "Finland's Lyyli AI raises \u20ac160,000 pre-seed to push sales abroad",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdGNBX29MRndhQzI2bzRoNjBkRzV3aDQwY24xYW9qZVRMTEhOd3Y2bHBMSlI5U0lXSGJaSkZkdnV0cGxnWUFzZmVmYTlIaGlkcXNFaEJJQlpQZWJYZUQ3YmZ3eFgxeWhidVNfa3lPLUlZeGhUWXZzVzIxSkJnVDdscENNcjlvM25teFNWVXhkazFtTmZ0Vmp5aDJDTVoyZw?oc=5",
+   "first_seen": "2026-12-17"
   },
   {
    "company": "Nordic AI startup",
@@ -417,13 +426,31 @@
    "first_seen": "2026-12-18"
   },
   {
-   "company": "Finland's Lyyli AI",
-   "stage": "Pre-Seed",
-   "amount": "$160,000M",
+   "company": "AI Recruiting Startup Kello",
+   "stage": "Seed",
+   "amount": "$3.71M",
    "date": "2026-12-17",
-   "headline": "Finland's Lyyli AI raises \u20ac160,000 pre-seed to push sales abroad",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdGNBX29MRndhQzI2bzRoNjBkRzV3aDQwY24xYW9qZVRMTEhOd3Y2bHBMSlI5U0lXSGJaSkZkdnV0cGxnWUFzZmVmYTlIaGlkcXNFaEJJQlpQZWJYZUQ3YmZ3eFgxeWhidVNfa3lPLUlZeGhUWXZzVzIxSkJnVDdscENNcjlvM25teFNWVXhkazFtTmZ0Vmp5aDJDTVoyZw?oc=5",
-   "first_seen": "2026-12-17"
+   "headline": "AI Recruiting Startup Kello Raises $3.71 Million Seed Round",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUluRzJRbktldl82UUR5WFh4RkpPdFRfWjlLRlRFUG8zcGEzS01IWlVSNlZNcmtYRWNPOEpfOXJsTzY4WW5BcHlZdXpHZDlZWmVyS2VnR08yTUw3YTJPb1YzeHFZNllxVmFENi00V0w1Nk9FSDRLdk5qajNWMlVNX3c5cDl4OXBpc093aU1UN0EtbTFsd3JOZDdBSWVRSmd3VENsS0J4Q2g2dDBIUGM3Qw?oc=5",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "company": "Danish startup KIME",
+   "stage": "Early",
+   "amount": "$6.2M",
+   "date": "2026-12-17",
+   "headline": "Danish startup KIME raises $6.2M to bring AI agents and paid AI ads together",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFjYVM5UG5lT1l5aG5TUUNQeW9DdDg1SHdDNGhOOXNpUC1nTUpHa1RXVlgwbWZmUDRWcWJZYjN3T3ppWUFOakI0RXRaSnJlZG5hOWNpNzVaQ1pVZHVmMHJ2MEszUG56a0tZRm5SOFlUYVlJclNmUUNTSVgyeTdmYjctUmhZb3pmVFF5M08xdDZoaUU4UDBwX2lQMnFSclNENGE3MEFnYw?oc=5",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "company": "Curium",
+   "stage": "Early",
+   "amount": "$9M",
+   "date": "2026-12-17",
+   "headline": "Curium raises $9M to get brands into AI answers, Inc42 reports",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB5Vk5FRUFHdFBMb3pUcmZScGpQZkZueDBKOU9XS3ZDQy1PX05Za3Qxc1JYVjI3V3B3LWRqNmlQbmFYZGd2?oc=5",
+   "first_seen": "2026-12-13"
   },
   {
    "company": "brightplace",
@@ -489,6 +516,24 @@
    "first_seen": "2026-12-18"
   },
   {
+   "company": "Andrew Ng-chaired Kira",
+   "stage": "Series B",
+   "amount": "$35M",
+   "date": "2026-12-17",
+   "headline": "Andrew Ng-chaired Kira raises $35M Series B for its AI school platform",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXYzdmdXVkppN3ppV0NoOWNBVXdzcHZoVXJxaGtocjlOOGhHdktKMS1PMGFzXzRXb1pHdl82azBlb3E1b0pXQ2N0V1NjdDJOTDdOUF9RbnV0c0hVSlhETlZaaFFMWlZOb0twd2twMml0T2diQzJIdUl4bV8xZG5sZXU3MnpER2NnWkpYeG9iX2VzWlZT?oc=5",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "company": "AI law firm Bonsai Legal",
+   "stage": "Seed",
+   "amount": "$2M",
+   "date": "2026-12-16",
+   "headline": "AI law firm Bonsai Legal raises $2 million Seed round",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdEVLZDVKZ2NxVWtoTUs1eThoNzFpNl9HNWRVMEE4dkEyTzFzMkpTQkE4TTk5dnoyemFEV0Rjb3lLZ1ZORVZuY3JBc0NSTl9zM2VWeXk4bXdSQk52OE9sTlA0NjN0a1d3QmY0MklSU0ZTS3dERU5EdFFmcXJkSXVuZ3ZWbW1OTlYwRGotXzAwbDFyQ2dmdWFuUzJGeTI?oc=5",
+   "first_seen": "2026-12-16"
+  },
+  {
    "company": "Calcore",
    "stage": "Seed",
    "amount": "$31M",
@@ -507,15 +552,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "company": "One100's AI phone assistant for doctors",
-   "stage": "Pre-Seed",
-   "amount": "$2M",
-   "date": "2026-12-16",
-   "headline": "One100's AI phone assistant for doctors raises \u20ac2M pre-seed",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjVWQi12dFF3bkxHNUh3WjY1UFphc1VBYTYzemotQTZPMFBPWHhfbzFHVlVUZzVtSHlxOW5wUG0yajU4c3hwbUw3bjAyMml3a0I1QmFPRlFIUDkzX2pHY05wY2pYX3c0QWI4bDIyS1hEZ2VyU1RCckRBSHRPX0czX2R3dDNnTmtZdDhyYVprdFhVV1plRHhN?oc=5",
-   "first_seen": "2026-12-16"
-  },
-  {
    "company": "Egyptian Islamic fintech Bokra",
    "stage": "Series A",
    "amount": "$7.4M",
@@ -523,15 +559,6 @@
    "headline": "Egyptian Islamic fintech Bokra raises $7.4m pre-Series A round ahead of Nigeria launch -",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHBOaEZuSzQtalBrRjZuazNWWUxVQURacl8waE9XcEEtckVlT1hFNjhGdGd2YmhsUTlKUnNTaXNRdFdZbzlPX0pfRVRHNk51MVZFclF0aTIzUHNjTU9selBTa0t3RnpnQXhmbVdfdnEyRC13QkRnODAzczhRdDFwZWc1bTRjb29NNmNUMVkzME1ERmQ5UGVGTkxSRTNSeVZ6SEpkUGsxZlpaZEZMemFWRjRTVzZJdk43bC1rVG10VE0?oc=5",
    "first_seen": "2026-12-16"
-  },
-  {
-   "company": "Tera AI",
-   "stage": "Series A",
-   "amount": "$16M",
-   "date": "2026-12-16",
-   "headline": "Tera AI Raises $16M Series A at $96M Valuation to Expand Navigation AI",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3dCb2FDY1hjQVZlcUZrbnNBNWZjcW5kdHRJc3pwamFLa2hWS1FqVDZoQk1sUlBuY3FBV3hZMncxVW9wd29FYkR1QUN0SVVJRjhVZE9BVEFsTTlkTzVSZHFBdGw4RThWaXpPRzJHbHFtTG5KMjBZaERreTIwejFlUVRFRnVpTW11VlF0djFBY25tb0ty?oc=5",
-   "first_seen": "2026-12-17"
   },
   {
    "company": "Coinflow",
@@ -543,22 +570,13 @@
    "first_seen": "2026-12-23"
   },
   {
-   "company": "Copley",
-   "stage": "Early",
-   "amount": "$5M",
+   "company": "Tera AI",
+   "stage": "Series A",
+   "amount": "$16M",
    "date": "2026-12-16",
-   "headline": "Copley Raises $5 Million to Expand AI-Powered B2B Marketing Platform",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWTFDeHRqUng0d2VFcmRuNExPeVB6TVJjVWRqQk1NbVJncmhmZ09RTC1LaHZJM1d6Z0pTamdKUHBHVTI3V25fV3NXRTIwS0U1dTlUc1FuM01oekU2NTVtMDVMNzBPWHZlMWF0SmZKeHB6d3U3TEFvRmJDQUxZbVhKXzhmOGdhMVIwSHBkTm1jYUd3aXd3b0FGbGhvdmJNNHIycDZqVXJjbi1iQQ?oc=5",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "company": "AI law firm Bonsai Legal",
-   "stage": "Seed",
-   "amount": "$2M",
-   "date": "2026-12-15",
-   "headline": "AI law firm Bonsai Legal raises $2 million Seed round",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdEVLZDVKZ2NxVWtoTUs1eThoNzFpNl9HNWRVMEE4dkEyTzFzMkpTQkE4TTk5dnoyemFEV0Rjb3lLZ1ZORVZuY3JBc0NSTl9zM2VWeXk4bXdSQk52OE9sTlA0NjN0a1d3QmY0MklSU0ZTS3dERU5EdFFmcXJkSXVuZ3ZWbW1OTlYwRGotXzAwbDFyQ2dmdWFuUzJGeTI?oc=5",
-   "first_seen": "2026-12-16"
+   "headline": "Tera AI Raises $16M Series A at $96M Valuation to Expand Navigation AI",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3dCb2FDY1hjQVZlcUZrbnNBNWZjcW5kdHRJc3pwamFLa2hWS1FqVDZoQk1sUlBuY3FBV3hZMncxVW9wd29FYkR1QUN0SVVJRjhVZE9BVEFsTTlkTzVSZHFBdGw4RThWaXpPRzJHbHFtTG5KMjBZaERreTIwejFlUVRFRnVpTW11VlF0djFBY25tb0ty?oc=5",
+   "first_seen": "2026-12-17"
   },
   {
    "company": "Neuralwatt",
@@ -606,13 +624,13 @@
    "first_seen": "2026-12-24"
   },
   {
-   "company": "Freebuff",
-   "stage": "Early",
-   "amount": "$15M",
+   "company": "Aurascape",
+   "stage": "Series B",
+   "amount": "$55M",
    "date": "2026-12-15",
-   "headline": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ0hpcWwzblRyVF9iNlhCMFBneE1pTXZ3VG1hSEFmdEpVQzJZM3RBeDViRGF2d0tYR3pHam5WOFF3YUZPRGpFLVZsaXZGV0xxOGtyV1ptZWp6djc3THM1LUpFQmVkVGpUcFpWUkk2UXI4M055U2dDSWdLRWlPbFV6N3VnRWY2UWJBajdDaGVoQ3lnMjZYcUlrbXV3bw?oc=5",
-   "first_seen": "2026-12-25"
+   "headline": "Aurascape Raises $55 Million Series B to Expand AI Security Globally",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRWhDWm5iTnp3eGdjZkJ1MmpGemVESnlxY2I0UjNiMDJySnZtd1FyaGxVYW5YaF9wak1VVlhFaS1kNFNjRjBxcFIyUVBueTFfa0E2bjBUVTY3cWVWYW9ycVVMZldZUHUwN1B5NFBaak5mQXFNLTAyVExfckI3cjl4V1daVGoteWNuV1FfTHpQakZ1emxsbFRIN2JR?oc=5",
+   "first_seen": "2026-12-21"
   },
   {
    "company": "AI Clearing",
@@ -621,24 +639,6 @@
    "date": "2026-12-15",
    "headline": "AI Clearing Raises $32 Million Series B to Scale Its AI-Native Platform for the Global Infrastructure Buildout",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM3BOWlpiVEI5UXRoN1BfX3A5WGVQWERnS3l2SU1wZEF3Ym5Gd0loQ0VlcndvTlJRV3dVXzFiU0FXSjNRQjdhRnJyQ01wZGZSa0FNWGtzVE4wd01YSno4QzUtcEhTX3FYSWxmWHAtcGNXM3NEWUMxUlRMWl9iZXFVUjREOXJGYW5WX250bDJRX3k5V1VaRmhSRg?oc=5",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "company": "Converge",
-   "stage": "Series B",
-   "amount": "$25M",
-   "date": "2026-12-15",
-   "headline": "Converge Raises $25M Series B to Expand AI Cyber Risk Models",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnlORWl6T3c3aU9ZLUZqTENjMjZWMDR6OUhvb0FUSVpqTHNrZkNCUEJkWXMzQlpZRUtDU21ya1BXWV90dkhBcnZDT1V2U1dPUThaVkhJQU5VR3ZCSC14ajFJU0p6VWIyMGstdV83UGFmSjNzUXo2V2NaNWZ2UENseEFOS0RONTN6?oc=5",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "company": "Inlets.ai",
-   "stage": "Early",
-   "amount": "$800K",
-   "date": "2026-12-15",
-   "headline": "Inlets.ai raises $800K to help hospitals show up in AI search",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMVBVR0lyR1ZKeEVuaU5SX3AxSUJsWl94d1VXMnZpVmJRQlN5dE5XS0wwUl9lNm9LNDVORmVsOVNYSDR5R2x4OHdDYm1qQlFQcHpSOVdNX0ZqRFBXMENxWENDQVF3WEJkcjlhOHZCYlh4V08xU2g4V0g5Y1N1emtLYkt4Q0w3WHhWSXBrUnlwME8zLThHQ3BsVDV3?oc=5",
    "first_seen": "2026-12-16"
   },
   {
@@ -651,40 +651,22 @@
    "first_seen": "2026-12-16"
   },
   {
-   "company": "Aurascape",
-   "stage": "Series B",
-   "amount": "$55M",
-   "date": "2026-12-15",
-   "headline": "Aurascape Raises $55 Million Series B to Expand AI Security Globally",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRWhDWm5iTnp3eGdjZkJ1MmpGemVESnlxY2I0UjNiMDJySnZtd1FyaGxVYW5YaF9wak1VVlhFaS1kNFNjRjBxcFIyUVBueTFfa0E2bjBUVTY3cWVWYW9ycVVMZldZUHUwN1B5NFBaak5mQXFNLTAyVExfckI3cjl4V1daVGoteWNuV1FfTHpQakZ1emxsbFRIN2JR?oc=5",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "company": "Aktoria Robotics",
-   "stage": "Seed",
-   "amount": "$6M",
-   "date": "2026-12-15",
-   "headline": "Aktoria Robotics raises $6 million seed led by Accel to collect the robot data that\u2019s hardest to get",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTzZXMUFwMG40bWtSSmR0YkZGMldVS2RuNkliS1BWYWZtTzdSdkNjWHlKdTFjaGQwd0ZGX2dxblQ0NVR4Sy05SGt0NUpDNkJmQ1BZNXhJUkcxUU5MYzFQRUVaSzZkQlhnWk9vTzBkejBISURra1NzeVA1ZDEwcm5RTW5GbGF6X1pUb0VOT2t3b0dQRkd3V2xqa094VUpWRjRPZXkxOXpqYjJwRXQ2MXlDSEVhb3pEUW9GNXZSYTY5akh4X3FhTTlFZjBWaE1vNjc2TUhrV0JFeVYtMXF1Mlc5TmVn?oc=5",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "company": "BVIO",
+   "company": "Inlets.ai",
    "stage": "Early",
-   "amount": "$22M",
+   "amount": "$800K",
    "date": "2026-12-15",
-   "headline": "BVIO raises $22 million to commercialise desktop AI hardware",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1RCYmFVbjkxcXRiWFp1Wi1jczZFVVotRklQNWxwcDI5Z08tS1lCam9KaVRVUUl2aHpsTzlXWVZkSDlvc2pDaktzV3FkaEVGVHNPdXp4T0w4SjBUUFFoMk5FaEFlTFlhUURGU0NSaVNNODFKNjZ2VEotZnRfazlfelRXVGlHWkpUUWhvWmQzWmFUZDNEMWpn?oc=5",
-   "first_seen": "2026-12-17"
+   "headline": "Inlets.ai raises $800K to help hospitals show up in AI search",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMVBVR0lyR1ZKeEVuaU5SX3AxSUJsWl94d1VXMnZpVmJRQlN5dE5XS0wwUl9lNm9LNDVORmVsOVNYSDR5R2x4OHdDYm1qQlFQcHpSOVdNX0ZqRFBXMENxWENDQVF3WEJkcjlhOHZCYlh4V08xU2g4V0g5Y1N1emtLYkt4Q0w3WHhWSXBrUnlwME8zLThHQ3BsVDV3?oc=5",
+   "first_seen": "2026-12-16"
   },
   {
-   "company": "Breathment",
-   "stage": "Early",
-   "amount": "$1.2M",
+   "company": "Zinco",
+   "stage": "Series A",
+   "amount": "$25M",
    "date": "2026-12-15",
-   "headline": "Breathment Secures \u20ac1.2 Million for AI Pulmonary Therapy Software",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2JsQ0R4N0t4RVVkTEhLNGhRTTRSZ1lVOG5jUEd5UjhkQVZNTGtXdmtVR1pjNXJ2UVZSX3Y0aU14RlpfelBuNmZ4R1hfYmpCOUExMkdmazZvMGIwTWFGWDJ2anpfdFlISndNcWZUS3hyRFR4RlBEdTdVMGdLWWZvT2JrVnlJOE5ldFowRjVxcmZhOENoMmZSWFhTdGw?oc=5",
-   "first_seen": "2026-12-22"
+   "headline": "Zinco Raises $25 Million Series A To Acquire And Modernize Spanish Advisory Firms With AI",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNREJYQnZzTE5aVkRnVmlPNVVMclh0Yk1SQ0FqbDNYSHFlS2lLdDZ3YzFKZVkxMFNfbVBZNW1YdFl5WkhHQWIxN2poZ0lxa0dwaTZYdUxQeHM2dWdpWnVHTlZPM2VmR3dRSDVPdEFvRGJPTE5KSnF0LWZMckpTVGl6a2RMa1ZQUWhidm9sdjJpcWRmQ3ZzdlFoUThKemJjVDgzcWh6QXhjcUU5WEhh?oc=5",
+   "first_seen": "2026-12-26"
   },
   {
    "company": "Kara",
@@ -721,6 +703,15 @@
    "headline": "Opmed raises $30 million Series B to put AI agents into hospital operations",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTlhpdHg1Qllnb2ZSdTd5cFFobGJuOUlta2xYaW9JVkp3dkotdjlmVnVTYlpWOWlqM3VqMnMzZGpqeGNoaEtJZGdUY3NaQXlzZXBadXJGQkJkSzlUcDJLMkE0TklNYXAzNXEzYm4yRnhJbGUwdFpDcDV6R25mR25tQVc5Y3Rha1RINk8tQ3pCNFFUUzNOV19nX1lZSHB1LXhEUkZ0a3Jn?oc=5",
    "first_seen": "2026-12-13"
+  },
+  {
+   "company": "Tapstitch",
+   "stage": "Series A",
+   "amount": "$42M",
+   "date": "2026-12-14",
+   "headline": "Tapstitch Raises $42 Million Series A to Scale AI Fashion-on-Demand",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTy0tWTVvQkJtRGJSSG1jcXVKT3VScXY4azBoMm5TS3hwOXJQRWhKMjVZelYzVFI3ZnBvaUZ6R0lxU0E4V2Zkcm1Bb0hoNVJmd0NfT2liR3Jhd2JDRFhDYzdPU0d0czFSb0tuYkI3UHViQnU0V0pCZVJUa1RRSXplTzZWcklYdlRjYVRoR3FYOGJNenFWcDVHTDNvNA?oc=5",
+   "first_seen": "2026-12-26"
   },
   {
    "company": "China's MATARIA",

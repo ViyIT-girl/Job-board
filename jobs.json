@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "updated": "2026-12-25T12:45:05.545649+00:00",
+ "updated": "2026-12-26T12:01:14.416415+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 72,
+   "raw": 66,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 16,
+   "raw": 14,
    "errors": [],
    "invalid": 0
   },
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 626,
+   "raw": 597,
    "errors": [],
    "invalid": 0
   },
@@ -64,7 +64,7 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 151,
+   "raw": 152,
    "errors": [],
    "invalid": 0
   },
@@ -76,7 +76,7 @@
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 37,
+   "raw": 36,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2472,
-  "kept": 61
+  "raw": 2435,
+  "kept": 60
  },
  "jobs": [
   {
@@ -430,24 +430,22 @@
    "first_seen": "2026-12-05"
   },
   {
-   "source": "WeWorkRemotely",
-   "title": "Project Manager, Financial Benefits",
-   "company": "Justworks",
-   "url": "https://weworkremotely.com/remote-jobs/justworks-project-manager-financial-benefits?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "location": "Anywhere in the World",
-   "desc": " \n\n \n   Headquarters:  Remote - U.S.A.\n \n\n   Who We Are  \n  At Justworks, you\u2019ll enjoy a welcoming and casual environment, great benefits, wellness program offerings, company retreats, and the ability to interact with and learn from leaders in the startup community. We work hard and care about our m",
+   "source": "Arbeitnow",
+   "title": "Project Manager EMEA, Production",
+   "company": "LILT (Production)",
+   "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-project-manager-emea-production-409124",
+   "location": "Remote Remote",
+   "desc": "  RESPONSIBILITIES :    Orchestrate complex workflows including translation, QA, DTP, multimedia, and linguistic sign-off for LILT\u2019s largest enterprise customers.    Engage directly with customers to clarify project requirements, ensure all assets are received, and provide accurate status updates an",
    "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
+   "eligibility": "verify",
+   "evidence": [],
    "conflict": false,
-   "open": true,
+   "open": false,
    "also_on": [],
-   "score": 2,
+   "score": 0,
    "salary_hint": false,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-05"
+   "posted": "2026-12-25",
+   "first_seen": "2026-12-26"
   },
   {
    "source": "Himalayas",
@@ -914,6 +912,26 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "Jobicy",
+   "title": "Senior Project Manager",
+   "company": "Career Team",
+   "url": "https://jobicy.com/jobs/171723-senior-project-manager-4",
+   "location": "USA",
+   "desc": "  Career Team  is a leading workforce development organization on a mission to transform lives. We blend cutting-edge technology with compassionate, high-touch services to drive real, measurable outcomes in the lives of job seekers across the country. At Career Team, we\u2019re solving today\u2019s unemployme",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-26",
+   "first_seen": "2026-12-26"
+  },
+  {
    "source": "Himalayas",
    "title": "Executive Assistant to the Founder \u2013 Operations & Outreach",
    "company": "Luudo LLC",
@@ -1134,26 +1152,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "source": "Jobicy",
-   "title": "Life Sciences Project Manager",
-   "company": "Welo Global",
-   "url": "https://jobicy.com/jobs/169833-life-sciences-project-manager",
-   "location": "Argentina",
-   "desc": "  About Welo Life Sciences   \n\n Welo Life Sciences, a  Welo Global  brand, is a specialized language and technology partner serving pharmaceutical, CRO, and medical device organizations operating in regulated global markets. We deliver regulator-ready translation, linguistic validation, and localiza",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Argentina"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-19"
-  },
-  {
    "source": "WeWorkRemotely",
    "title": "Project Manager",
    "company": "Rootstock Software",
@@ -1304,26 +1302,6 @@
    "eligibility": "excluded",
    "evidence": [
     "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Senior Webflow Project Manager (Contract)",
-   "company": "N4 Studio",
-   "url": "https://weworkremotely.com/remote-jobs/n4-studio-senior-webflow-project-manager-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "Canada Only",
-   "desc": " \n\n \n   Headquarters:  Vancouver, British Columbia, Canada\n      URL:   http://www.n4.studio \n \n\n  Role Overview     We\u2019re looking for a  contract   Senior Project Manager  to own the end-to-end delivery of website and digital projects at N4 Studio, from initial scoping through to launch.  You\u2019ll be",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Canada Only"
    ],
    "conflict": false,
    "open": false,
