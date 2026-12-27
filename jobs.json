@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-26T12:01:14.416415+00:00",
+ "updated": "2026-12-27T12:15:07.490109+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,7 +11,7 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 14,
+   "raw": 17,
    "errors": [],
    "invalid": 0
   },
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 597,
+   "raw": 594,
    "errors": [],
    "invalid": 0
   },
@@ -64,7 +64,7 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 152,
+   "raw": 154,
    "errors": [],
    "invalid": 0
   },
@@ -76,7 +76,7 @@
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 36,
+   "raw": 35,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2435,
-  "kept": 60
+  "raw": 2436,
+  "kept": 56
  },
  "jobs": [
   {
@@ -428,24 +428,6 @@
    "salary_hint": false,
    "posted": "2026-11-28",
    "first_seen": "2026-12-05"
-  },
-  {
-   "source": "Arbeitnow",
-   "title": "Project Manager EMEA, Production",
-   "company": "LILT (Production)",
-   "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-project-manager-emea-production-409124",
-   "location": "Remote Remote",
-   "desc": "  RESPONSIBILITIES :    Orchestrate complex workflows including translation, QA, DTP, multimedia, and linguistic sign-off for LILT\u2019s largest enterprise customers.    Engage directly with customers to clarify project requirements, ensure all assets are received, and provide accurate status updates an",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-12-25",
-   "first_seen": "2026-12-26"
   },
   {
    "source": "Himalayas",
@@ -792,26 +774,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "source": "Jobicy",
-   "title": "Executive Assistant",
-   "company": "Maven Clinic",
-   "url": "https://jobicy.com/jobs/163216-executive-assistant-4",
-   "location": "USA",
-   "desc": "  Maven Clinic  is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility ",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-12-20",
-   "first_seen": "2026-12-20"
-  },
-  {
    "source": "WeWorkRemotely",
    "title": "Project Manager",
    "company": "Third and Grove",
@@ -892,32 +854,12 @@
    "first_seen": "2026-12-23"
   },
   {
-   "source": "WeWorkRemotely",
-   "title": "Food Operations Manager",
-   "company": "Foodsmart",
-   "url": "https://weworkremotely.com/remote-jobs/foodsmart-food-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Remote (US)\n \n\n \n  About Foodsmart:  Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change ",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-11-26",
-   "first_seen": "2026-12-05"
-  },
-  {
    "source": "Jobicy",
-   "title": "Senior Project Manager",
-   "company": "Career Team",
-   "url": "https://jobicy.com/jobs/171723-senior-project-manager-4",
+   "title": "Senior Sales Strategy and Operations Manager",
+   "company": "Armada",
+   "url": "https://jobicy.com/jobs/172104-senior-sales-strategy-and-operations-manager",
    "location": "USA",
-   "desc": "  Career Team  is a leading workforce development organization on a mission to transform lives. We blend cutting-edge technology with compassionate, high-touch services to drive real, measurable outcomes in the lives of job seekers across the country. At Career Team, we\u2019re solving today\u2019s unemployme",
+   "desc": "  About  Armada   \n Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and ",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -928,8 +870,28 @@
    "also_on": [],
    "score": -3,
    "salary_hint": false,
+   "posted": "2026-12-27",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "source": "RemoteOK",
+   "title": "Professional Services Associate Project Manager (Remote)",
+   "company": "CrowdStrike",
+   "url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
+   "location": "US Only",
+   "desc": " As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u00e2\u0080\u0099t changed \u00e2\u0080\u0094 we\u00e2\u0080\u0099re here to stop breaches, and we\u00e2\u0080\u0099ve redefined modern security with the world\u00e2\u0080\u0099s most advanced AI-native platform. We",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: US Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
    "posted": "2026-12-26",
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-27"
   },
   {
    "source": "Himalayas",
@@ -990,26 +952,6 @@
    "salary_hint": false,
    "posted": "2026-12-23",
    "first_seen": "2026-12-23"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Project Manager, Architecture - Advanced Projects Group",
-   "company": "Ware Malcomb",
-   "url": "https://jobicy.com/jobs/170852-project-manager-architecture-advanced-projects-group",
-   "location": "USA",
-   "desc": " Are you ready to join a growth-oriented team where creativity meets innovation? At  Ware Malcomb , we are a dynamic and forward-thinking design firm committed to pushing the boundaries. Our team-oriented, collaborative approach ensures that every project is a blend of visionary design, seamless pro",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-24"
   },
   {
    "source": "RemoteOK",
@@ -1289,26 +1231,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-29",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Pursuit & Channel Operations Manager (R-20201)",
-   "company": "Dun & Bradstreet",
-   "url": "https://weworkremotely.com/remote-jobs/dun-bradstreet-pursuit-channel-operations-manager-r-20201?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Vienna - Virginia - United States\n \n\n  Shape the Future with Dun   Bradstreet  \n  At Dun   Bradstreet, we believe data has the power to create a better tomorrow. As a global leader in business decisioning data and analytics, we help companies worldwide grow, manage risk, and i",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-26",
    "first_seen": "2026-12-05"
   }
  ]
