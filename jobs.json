@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-28T14:58:14.684800+00:00",
+ "updated": "2026-12-29T14:06:17.533487+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,19 +11,19 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 20,
+   "raw": 19,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 167,
+   "raw": 164,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 693,
+   "raw": 686,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 232,
+   "raw": 236,
    "errors": [],
    "invalid": 0
   },
@@ -52,19 +52,19 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 568,
+   "raw": 478,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 72,
+   "raw": 74,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 162,
+   "raw": 183,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2413,
-  "kept": 56
+  "raw": 2339,
+  "kept": 52
  },
  "jobs": [
   {
@@ -715,6 +715,46 @@
   },
   {
    "source": "Jobicy",
+   "title": "Project Manager, International Production",
+   "company": "BAMKO",
+   "url": "https://jobicy.com/jobs/173091-project-manager-international-production",
+   "location": "USA",
+   "desc": "  Who is  BAMKO ?  \n BAMKO is one of the top 10 largest companies in the branded merchandise space and the fastest growing of any of the top 50 companies in the $25 billion dollar industry. Over the last 5 years, BAMKO has won countless awards, including Best Places to Work   Best Client Promotions.",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-29",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Creative Operations Manager",
+   "company": "Phantom",
+   "url": "https://jobicy.com/jobs/172485-creative-operations-manager-2",
+   "location": "USA",
+   "desc": "  Phantom  is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are able to discover t",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -2,
+   "salary_hint": true,
+   "posted": "2026-12-28",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "Jobicy",
    "title": "Customer Onboarding Operations Manager",
    "company": "Dandy",
    "url": "https://jobicy.com/jobs/170545-customer-onboarding-operations-manager-3",
@@ -755,11 +795,11 @@
   },
   {
    "source": "WeWorkRemotely",
-   "title": "Product & Business Operations Coordinator",
-   "company": "Neighborhoods.com",
-   "url": "https://weworkremotely.com/remote-jobs/neighborhoods-com-product-business-operations-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "title": "Operations Associate",
+   "company": "ProphetX",
+   "url": "https://weworkremotely.com/remote-jobs/prophetx-operations-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
    "location": "USA Only",
-   "desc": "\n\n \n   Headquarters:  Chicago, Illinois\n \n\n Job Description  Job Description Product   Business Operations Coordinator   Location:  Remote  Engagement Type:  Independent Contractor (Potential for Contract-to-Hire)  Initial Contract Term:  90 days  Estimated Weekly Engagement:  Up to 25 hours  Hourly",
+   "desc": " \n\n \n   Headquarters:  Remote - USA\n \n\n  Role Overview   We\u2019re looking for a highly motivated, detail-oriented Operations Associate to join our Operations team. You\u2019ll keep the platform running day to day: booking and settling events, curating the site, fulfilling promotions, and supporting Customer",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -768,63 +808,22 @@
    "conflict": false,
    "open": false,
    "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Administrative Operations Coordinator - Organ Recovery",
-   "company": "Strata Critical",
-   "url": "https://weworkremotely.com/remote-jobs/strata-critical-administrative-operations-coordinator-organ-recovery?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "location": "USA Only",
-   "desc": "\n\n \n   Headquarters:  Houston, Texas\n \n\n Job Description  Job Description  Strata Critical is hiring an  Administrative Operations Coordinator  (AOC) to provide real-time operational leadership for our organ recovery, perfusion, preservation, and transportation services. You will be the first point ",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-12-15",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Arbeitnow",
-   "title": "1279 | Technical Project Manager / Technical Lead",
-   "company": "Intetics 2",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1279-technical-project-manager-technical-lead-france-214518",
-   "location": "Remote France",
-   "desc": " Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and \u201call-things-digital\u201d solutions, is on the lookout for a Technical Project Manager / Technical Lead to join ",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Remote France"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-28",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-12-29"
   },
   {
    "source": "Jobicy",
-   "title": "Strategy & Operations Associate",
-   "company": "BJAK",
-   "url": "https://jobicy.com/jobs/172441-strategy-operations-associate-2",
-   "location": "China",
-   "desc": "  About  BJAK   \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. \n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. T",
+   "title": "Executive Administrative Assistant",
+   "company": "Binance",
+   "url": "https://jobicy.com/jobs/172675-executive-administrative-assistant",
+   "location": "UAE",
+   "desc": "  Binance  is a leading global blockchain ecosystem behind the world\u2019s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and ",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Description: but candidates must be based in China . We are hiring specifically for this market, so applicants",
-    "Location lists only: China"
+    "Location lists only: UAE"
    ],
    "conflict": false,
    "open": false,
@@ -832,19 +831,19 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-28",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-12-29"
   },
   {
    "source": "Jobicy",
-   "title": "Business Operations Manager",
-   "company": "Motive",
-   "url": "https://jobicy.com/jobs/172351-business-operations-manager-5",
-   "location": "USA",
-   "desc": "  Who we are:  \n  Motive  empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles, equipment, and fleet related spend in a single system",
+   "title": "Monitor Liaison Office - Project Coordinator",
+   "company": "Binance",
+   "url": "https://jobicy.com/jobs/172693-monitor-liaison-office-project-coordinator",
+   "location": "Singapore,  UAE,  UK",
+   "desc": "  Binance  is a leading global blockchain ecosystem behind the world\u2019s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and ",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: USA"
+    "Location lists only: Singapore,  UAE,  UK"
    ],
    "conflict": false,
    "open": false,
@@ -852,7 +851,7 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-28",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-12-29"
   },
   {
    "source": "Jobicy",
@@ -955,26 +954,6 @@
    "first_seen": "2026-12-23"
   },
   {
-   "source": "RemoteOK",
-   "title": "Senior Project Manager",
-   "company": "Think Ahead",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-think-ahead-1139415",
-   "location": "US Only",
-   "desc": "  AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation.  \n \u00c2\u00a0 \n  At\u00c2\u00a0AHEAD, we prioritize creating a culture of belonging,\u00c2\u00a0where all pe",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: US Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-22",
-   "first_seen": "2026-12-24"
-  },
-  {
    "source": "WeWorkRemotely",
    "title": "Business Operations Lead",
    "company": "\u014cURA",
@@ -993,46 +972,6 @@
    "salary_hint": false,
    "posted": "2026-12-22",
    "first_seen": "2026-12-22"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "[Contract] Senior Fraud, Waste, and Abuse Operations Associate",
-   "company": "Lyra Health",
-   "url": "https://weworkremotely.com/remote-jobs/lyra-health-contract-senior-fraud-waste-and-abuse-operations-associate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  United States\n \n\n   About Lyra Health   \n Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-22",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Project Coordinator",
-   "company": "Alimentiv",
-   "url": "https://jobicy.com/jobs/170502-project-coordinator",
-   "location": "Hungary,  Poland,  Romania",
-   "desc": "  Alimentiv  is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of I",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Hungary,  Poland,  Romania"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-22",
-   "first_seen": "2026-12-23"
   },
   {
    "source": "WeWorkRemotely",
@@ -1072,26 +1011,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-21",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Digital Project Manager (remote)",
-   "company": "IntuitSolutions",
-   "url": "https://weworkremotely.com/remote-jobs/intuitsolutions-digital-project-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "location": "USA Only",
-   "desc": "\n\n \n   Headquarters:  Philadelphia, Pennsylvania\n \n\n Job Description  Job Description  Digital Project Manager (Remote)        Company Description:    IntuitSolutions is one of the nation\u2019s most innovative ecommerce agencies. Backed by the power of the BigCommerce platform, IntuitSolutions takes a s",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-20",
    "first_seen": "2026-12-21"
   },
   {
