@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-29T14:06:17.533487+00:00",
+ "updated": "2026-12-30T13:16:57.801670+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,7 +11,7 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 19,
+   "raw": 30,
    "errors": [],
    "invalid": 0
   },
@@ -23,7 +23,7 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 686,
+   "raw": 689,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 236,
+   "raw": 240,
    "errors": [],
    "invalid": 0
   },
@@ -52,31 +52,31 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 478,
+   "raw": 464,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 74,
+   "raw": 73,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 183,
+   "raw": 188,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
    "status": "ok",
-   "raw": 355,
+   "raw": 286,
    "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 34,
+   "raw": 35,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2339,
-  "kept": 52
+  "raw": 2279,
+  "kept": 49
  },
  "jobs": [
   {
@@ -161,26 +161,6 @@
    "salary_hint": true,
    "posted": "2026-12-10",
    "first_seen": "2026-12-10"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Senior Provider Operations Manager",
-   "company": "Maven Clinic",
-   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "Anywhere in the World",
-   "desc": " \n\n \n   Headquarters:  New York, NY; Remote, US (Hub cities)\n \n\n  Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide en",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 3,
-   "salary_hint": true,
-   "posted": "2026-11-29",
-   "first_seen": "2026-12-05"
   },
   {
    "source": "Workable",
@@ -715,15 +695,15 @@
   },
   {
    "source": "Jobicy",
-   "title": "Project Manager, International Production",
-   "company": "BAMKO",
-   "url": "https://jobicy.com/jobs/173091-project-manager-international-production",
-   "location": "USA",
-   "desc": "  Who is  BAMKO ?  \n BAMKO is one of the top 10 largest companies in the branded merchandise space and the fastest growing of any of the top 50 companies in the $25 billion dollar industry. Over the last 5 years, BAMKO has won countless awards, including Best Places to Work   Best Client Promotions.",
+   "title": "Advertising Operations Associate",
+   "company": "Rithum",
+   "url": "https://jobicy.com/jobs/173264-advertising-operations-associate",
+   "location": "UK",
+   "desc": "  Rithum \u2122 is the world\u2019s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimise operations across channels, sca",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: USA"
+    "Location lists only: UK"
    ],
    "conflict": false,
    "open": false,
@@ -731,7 +711,7 @@
    "score": -2,
    "salary_hint": true,
    "posted": "2026-12-29",
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   },
   {
    "source": "Jobicy",
@@ -754,26 +734,6 @@
    "first_seen": "2026-12-29"
   },
   {
-   "source": "Jobicy",
-   "title": "Customer Onboarding Operations Manager",
-   "company": "Dandy",
-   "url": "https://jobicy.com/jobs/170545-customer-onboarding-operations-manager-3",
-   "location": "Mexico",
-   "desc": "  Dandy  is transforming the massive and antiquated dental industry\u2014an industry worth over $400B. Backed by some of the world\u2019s leading venture capital firms, we\u2019re on an ambitious mission to simplify and modernize every function of the dental practice through technology. As we expand our reach glob",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Mexico"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-23"
-  },
-  {
    "source": "WeWorkRemotely",
    "title": "Project Manager",
    "company": "Third and Grove",
@@ -792,6 +752,46 @@
    "salary_hint": true,
    "posted": "2026-12-18",
    "first_seen": "2026-12-19"
+  },
+  {
+   "source": "Arbeitnow",
+   "title": "Project Manager (Contractor, part-time) - French-speaking",
+   "company": "P1 Security",
+   "url": "https://www.arbeitnow.fr/jobs/companies/p1-security/project-manager-contractor-part-time-french-speaking-paris-497824",
+   "location": "Remote Paris",
+   "desc": " About P1 Security  P1 Security is a France-based telecom security specialist, founded in 2011. We secure mobile networks for operators, governments, regulators and enterprises worldwide, across every generation and protocol: from legacy SS7, Diameter and GTP to IMS/VoLTE, 5G and private 5G, RAN and",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Remote Paris"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30"
+  },
+  {
+   "source": "WeWorkRemotely",
+   "title": "Deployment Project Manager",
+   "company": "WarrCloud",
+   "url": "https://weworkremotely.com/remote-jobs/warrcloud-deployment-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "location": "USA Only",
+   "desc": " \n\n \n   Headquarters:  United States\n      URL:   https://jobs.workable.com/company/gHmUCemdBX6fLqthmcB6xc/jobs-at-warrcloud \n \n\n  About WarrCloud WarrCloud is the industry's first automated platform delivering unparalleled warranty claim results for automotive dealerships and OEMs. We are a fast-gr",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA Only"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-30",
+   "first_seen": "2026-12-30"
   },
   {
    "source": "WeWorkRemotely",
@@ -894,26 +894,6 @@
    "first_seen": "2026-12-27"
   },
   {
-   "source": "Himalayas",
-   "title": "Executive Assistant to the Founder \u2013 Operations & Outreach",
-   "company": "Luudo LLC",
-   "url": "https://himalayas.app/companies/luudo-llc/jobs/executive-assistant-to-the-founder-operations-outreach?utm_source=api",
-   "location": "",
-   "desc": " Luudo LLC | Remote from Latin America or the Philippines | USD $4\u2013$6 per hour | 20\u201340 hours per week | Monday\u2013Friday  I\u2019m Nazeer, founder of Luudo, a Florida software and marketing company. I\u2019m looking for a resourceful generalist to work directly with me across multiple businesses and projects. I\u2019",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Description: Luudo LLC | Remote from Latin America or the Philippines | USD"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-24",
-   "first_seen": "2026-12-25"
-  },
-  {
    "source": "WeWorkRemotely",
    "title": "Renewal Operations Manager",
    "company": "Zoom",
@@ -932,26 +912,6 @@
    "salary_hint": false,
    "posted": "2026-12-23",
    "first_seen": "2026-12-24"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Product Operations Manager",
-   "company": "Quest Analytics",
-   "url": "https://jobicy.com/jobs/170735-product-operations-manager-2",
-   "location": "USA",
-   "desc": " At  Quest Analytics , our mission is to make healthcare more accessible for all Americans. We are looking for curious, innovative individuals who challenge the status quo, embrace new ideas, and are passionate about solving complex healthcare challenges. \n Are you someone who naturally identifies o",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-23"
   },
   {
    "source": "WeWorkRemotely",
@@ -1131,26 +1091,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-11-30",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Project Manager, Quantitative (Remote)",
-   "company": "M3USA",
-   "url": "https://weworkremotely.com/remote-jobs/m3usa-project-manager-quantitative-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Fort Washington, PA, United States\n \n\n Company Description  M3 USA is at the forefront of healthcare innovation, offering digital solutions across healthcare, life sciences, pharmaceuticals, and more. Since our inception in 2000, we\u2019ve seen remarkable growth, fueled by our mis",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-29",
    "first_seen": "2026-12-05"
   }
  ]
