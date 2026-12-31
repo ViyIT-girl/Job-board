@@ -1,29 +1,29 @@
 {
  "schema": 1,
- "updated": "2026-12-30T13:16:57.801670+00:00",
+ "updated": "2026-12-31T13:35:32.245872+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
    "status": "ok",
-   "raw": 60,
+   "raw": 54,
    "errors": [],
    "invalid": 0
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 30,
+   "raw": 26,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 164,
+   "raw": 167,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 689,
+   "raw": 685,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 240,
+   "raw": 239,
    "errors": [],
    "invalid": 0
   },
@@ -52,26 +52,28 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 464,
+   "raw": 451,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 73,
+   "raw": 72,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 188,
+   "raw": 179,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
-   "status": "ok",
-   "raw": 286,
-   "errors": [],
+   "status": "failed",
+   "raw": 0,
+   "errors": [
+    "429"
+   ],
    "invalid": 0
   },
   "WorkingNomads": {
@@ -118,8 +120,8 @@
   }
  },
  "stats": {
-  "raw": 2279,
-  "kept": 49
+  "raw": 1958,
+  "kept": 42
  },
  "jobs": [
   {
@@ -161,48 +163,6 @@
    "salary_hint": true,
    "posted": "2026-12-10",
    "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Workable",
-   "title": "Remote Executive Assistant",
-   "company": "pearltalent",
-   "url": "https://apply.workable.com/j/3537F2A6F5",
-   "location": "Remote",
-   "desc": " Work From Anywhere in LATAM or the Philippines  Work Schedule: EST \u2502 9:00 AM \u2013 5:00 PM     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggregate and are backed by ",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Description: the top 1% of candidates from around the world and connects them with t",
-    "Description: Work From Anywhere in LATAM or the Philippines Work"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "source": "Workable",
-   "title": "Operations Manager - B148 (SR)",
-   "company": "pearltalent",
-   "url": "https://apply.workable.com/j/CBECEF6E6E",
-   "location": "Remote",
-   "desc": "  Work From Anywhere in LATAM    Work Schedule:  9 AM - 5 PM PST \u2502 Flexible hours with US overlap     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggregate and are ",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Description: the top 1% of candidates from around the world and connects them with t",
-    "Description: Work From Anywhere in LATAM Work Schedule: 9 AM"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-12-18",
-   "first_seen": "2026-12-19"
   },
   {
    "source": "Ashby",
@@ -289,47 +249,6 @@
    "first_seen": "2026-12-11"
   },
   {
-   "source": "Workable",
-   "title": "AI Operations Associate - (SR) B140",
-   "company": "pearltalent",
-   "url": "https://apply.workable.com/j/12824488F1",
-   "location": "Remote",
-   "desc": "  Work From Anywhere in LATAM or the Philippines    Work Schedule:  EST | 9:00 AM \u2013 5:00 PM (Monday to Friday)     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggre",
-   "direct": true,
-   "eligibility": "verify",
-   "evidence": [
-    "Description: the top 1% of candidates from around the world and connects them with t",
-    "Description: Work From Anywhere in LATAM or the Philippines Wo"
-   ],
-   "conflict": true,
-   "open": false,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-12-11",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Executive Assistant, Office of the CTO",
-   "company": "GitLab",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-executive-assistant-office-of-the-cto?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "location": "Anywhere in the World",
-   "desc": " \n\n \n   Headquarters:  Remote, Canada; Remote, United States\n \n\n  GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformatio",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Location: Anywhere in the World"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-12-10",
-   "first_seen": "2026-12-19"
-  },
-  {
    "source": "WeWorkRemotely",
    "title": "Prime Operations Assistant",
    "company": "Coinbase",
@@ -388,6 +307,29 @@
    "salary_hint": false,
    "posted": "2026-12-02",
    "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Executive Assistant, Office of the CTO",
+   "company": "GitLab",
+   "url": "https://jobicy.com/jobs/173709-executive-assistant-office-of-the-cto",
+   "location": "Canada,  USA",
+   "desc": "  GitLab  is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of t",
+   "direct": false,
+   "eligibility": "verify",
+   "evidence": [
+    "Location lists only: Canada,  USA",
+    "Sources disagree about eligibility"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [
+    "WeWorkRemotely"
+   ],
+   "score": 0,
+   "salary_hint": false,
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
   },
   {
    "source": "Himalayas",
@@ -504,96 +446,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "source": "Himalayas",
-   "title": "CPT-11691 Administrative & Client Communications Virtual Assistant",
-   "company": "20four7VA",
-   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11691-administrative-client-communications-virtual-assistant?utm_source=api",
-   "location": "",
-   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Himalayas",
-   "title": "CPT-11762 Medical Scribe & Charting Virtual Assistant",
-   "company": "20four7VA",
-   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11762-medical-scribe-charting-virtual-assistant?utm_source=api",
-   "location": "",
-   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-12-01",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Himalayas",
-   "title": "CPT-11092 Bookkeeping & Administrative Support Virtual Assistant",
-   "company": "20four7VA",
-   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11092-bookkeeping-administrative-support-virtual-assistant?utm_source=api",
-   "location": "",
-   "desc": " \n  APPLICATION INSTRUCTIONS:  If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. Use any valid email address to log ",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Himalayas",
-   "title": "T-CPT-11654 Kajabi Website Development & Automation Virtual Assistant",
-   "company": "20four7VA",
-   "url": "https://himalayas.app/companies/20four7va/jobs/t-cpt-11654-kajabi-website-development-automation-virtual-assistant?utm_source=api",
-   "location": "",
-   "desc": " \n  APPLICATION INSTRUCTIONS:  If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -iss",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "source": "Himalayas",
-   "title": "CPT-11767 Photoshop Graphic Design & Photo Production Virtual Assistant",
-   "company": "20four7VA",
-   "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11767-photoshop-graphic-design-photo-production-virtual-assistant?utm_source=api",
-   "location": "",
-   "desc": " \n   APPLICATION INSTRUCTIONS:   If you\u2019ve already completed the  20four7VA  Recruiting Process\u2014including the Final Interview\u2014or have previously been contracted by a  20four7VA  Client, please make sure to apply via the  20four7VA  Team Portal for faster processing. \n Log in using your  20four7VA -i",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-11-30",
-   "first_seen": "2026-12-02"
-  },
-  {
    "source": "Lever",
    "title": "Bilingual Customer Service & Administrative Coordinator",
    "company": "assist-world",
@@ -695,26 +547,6 @@
   },
   {
    "source": "Jobicy",
-   "title": "Advertising Operations Associate",
-   "company": "Rithum",
-   "url": "https://jobicy.com/jobs/173264-advertising-operations-associate",
-   "location": "UK",
-   "desc": "  Rithum \u2122 is the world\u2019s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimise operations across channels, sca",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: UK"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -2,
-   "salary_hint": true,
-   "posted": "2026-12-29",
-   "first_seen": "2026-12-30"
-  },
-  {
-   "source": "Jobicy",
    "title": "Creative Operations Manager",
    "company": "Phantom",
    "url": "https://jobicy.com/jobs/172485-creative-operations-manager-2",
@@ -754,24 +586,84 @@
    "first_seen": "2026-12-19"
   },
   {
-   "source": "Arbeitnow",
-   "title": "Project Manager (Contractor, part-time) - French-speaking",
-   "company": "P1 Security",
-   "url": "https://www.arbeitnow.fr/jobs/companies/p1-security/project-manager-contractor-part-time-french-speaking-paris-497824",
-   "location": "Remote Paris",
-   "desc": " About P1 Security  P1 Security is a France-based telecom security specialist, founded in 2011. We secure mobile networks for operators, governments, regulators and enterprises worldwide, across every generation and protocol: from legacy SS7, Diameter and GTP to IMS/VoLTE, 5G and private 5G, RAN and",
+   "source": "Himalayas",
+   "title": "Executive Assistant to the Founder \u2013 Operations & Outreach",
+   "company": "Luudo LLC",
+   "url": "https://himalayas.app/companies/luudo-llc/jobs/executive-assistant-to-the-founder-operations-outreach?utm_source=api",
+   "location": "",
+   "desc": " Luudo LLC | Remote from Latin America or the Philippines | USD $4\u2013$6 per hour | 20\u201340 hours per week | Monday\u2013Friday  I\u2019m Nazeer, founder of Luudo, a Florida software and marketing company. I\u2019m looking for a resourceful generalist to work directly with me across multiple businesses and projects. I\u2019",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Remote Paris"
+    "Description: Luudo LLC | Remote from Latin America or the Philippines | USD"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-12-30",
-   "first_seen": "2026-12-30"
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Executive Assistant, Product and Marketing",
+   "company": "GitLab",
+   "url": "https://jobicy.com/jobs/173710-executive-assistant-product-and-marketing",
+   "location": "Canada,  USA",
+   "desc": "  GitLab  is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of t",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Canada,  USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Operations Coordinator",
+   "company": "Upchurch",
+   "url": "https://jobicy.com/jobs/173747-operations-coordinator",
+   "location": "USA",
+   "desc": "  Company Overview  \n  Upchurch  is a  rapidly growing , full-service building engineering company providing  mechanical, plumbing, HVAC, and electrical services  across the southeastern United States.  Founded in 1970  and headquartered in Horn Lake, MS, Upchurch has grown through both  organic exp",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: USA"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Senior Project Manager - Product & Tech",
+   "company": "Convera",
+   "url": "https://jobicy.com/jobs/173736-senior-project-manager-product-tech",
+   "location": "Canada",
+   "desc": "  About the Role   \n The Senior Project Manager is responsible for driving execution of high-priority Product and Technology initiatives that span multiple teams, stakeholders, and business functions. Acting as a trusted delivery partner to Product, Engineering, and Technology leaders, this role bri",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Canada"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2026-12-31",
+   "first_seen": "2026-12-31"
   },
   {
    "source": "WeWorkRemotely",
@@ -1071,26 +963,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-01",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Project Manager, Business Transformation",
-   "company": "Apryse",
-   "url": "https://weworkremotely.com/remote-jobs/apryse-project-manager-business-transformation?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  North Carolina\n \n\n  The Role:  \n \n \n  The Project Manager, Business Transformation is a hands-on execution leader responsible for driving assigned cross-functional transformation initiatives from planning through implementation, stabilization, and outcome validation.     \n \n \n",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-11-30",
    "first_seen": "2026-12-05"
   }
  ]
