@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-31T13:35:32.245872+00:00",
+ "updated": "2027-01-01T14:03:12.206626+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,19 +11,19 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 26,
+   "raw": 16,
    "errors": [],
    "invalid": 0
   },
   "RemoteOK": {
    "status": "ok",
-   "raw": 167,
+   "raw": 165,
    "errors": [],
    "invalid": 0
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 685,
+   "raw": 687,
    "errors": [
     "404"
    ],
@@ -37,7 +37,7 @@
   },
   "Ashby": {
    "status": "ok",
-   "raw": 239,
+   "raw": 236,
    "errors": [],
    "invalid": 0
   },
@@ -52,28 +52,26 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 451,
+   "raw": 424,
    "errors": [],
    "invalid": 0
   },
   "Himalayas": {
    "status": "ok",
-   "raw": 72,
+   "raw": 70,
    "errors": [],
    "invalid": 0
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 179,
+   "raw": 187,
    "errors": [],
    "invalid": 0
   },
   "Workable": {
-   "status": "failed",
-   "raw": 0,
-   "errors": [
-    "429"
-   ],
+   "status": "ok",
+   "raw": 305,
+   "errors": [],
    "invalid": 0
   },
   "WorkingNomads": {
@@ -120,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 1958,
-  "kept": 42
+  "raw": 2229,
+  "kept": 44
  },
  "jobs": [
   {
@@ -163,6 +161,48 @@
    "salary_hint": true,
    "posted": "2026-12-10",
    "first_seen": "2026-12-10"
+  },
+  {
+   "source": "Workable",
+   "title": "Remote Executive Assistant",
+   "company": "pearltalent",
+   "url": "https://apply.workable.com/j/3537F2A6F5",
+   "location": "Remote",
+   "desc": " Work From Anywhere in LATAM or the Philippines  Work Schedule: EST \u2502 9:00 AM \u2013 5:00 PM     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggregate and are backed by ",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Description: the top 1% of candidates from around the world and connects them with t",
+    "Description: Work From Anywhere in LATAM or the Philippines Work"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-23",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "source": "Workable",
+   "title": "Operations Manager - B148 (SR)",
+   "company": "pearltalent",
+   "url": "https://apply.workable.com/j/CBECEF6E6E",
+   "location": "Remote",
+   "desc": "  Work From Anywhere in LATAM    Work Schedule:  9 AM - 5 PM PST \u2502 Flexible hours with US overlap     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggregate and are ",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Description: the top 1% of candidates from around the world and connects them with t",
+    "Description: Work From Anywhere in LATAM Work Schedule: 9 AM"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-18",
+   "first_seen": "2027-01-01"
   },
   {
    "source": "Ashby",
@@ -249,6 +289,27 @@
    "first_seen": "2026-12-11"
   },
   {
+   "source": "Workable",
+   "title": "AI Operations Associate - (SR) B140",
+   "company": "pearltalent",
+   "url": "https://apply.workable.com/j/12824488F1",
+   "location": "Remote",
+   "desc": "  Work From Anywhere in LATAM or the Philippines    Work Schedule:  EST | 9:00 AM \u2013 5:00 PM (Monday to Friday)     About Pearl Talent   Pearl works with the top 1% of candidates from around the world and connects them with the best startups in the US and EU. Our clients have raised over $5B in aggre",
+   "direct": true,
+   "eligibility": "verify",
+   "evidence": [
+    "Description: the top 1% of candidates from around the world and connects them with t",
+    "Description: Work From Anywhere in LATAM or the Philippines Wo"
+   ],
+   "conflict": true,
+   "open": false,
+   "also_on": [],
+   "score": 2,
+   "salary_hint": false,
+   "posted": "2026-12-11",
+   "first_seen": "2027-01-01"
+  },
+  {
    "source": "WeWorkRemotely",
    "title": "Prime Operations Assistant",
    "company": "Coinbase",
@@ -287,26 +348,6 @@
    "salary_hint": false,
    "posted": "2026-12-03",
    "first_seen": "2026-12-05"
-  },
-  {
-   "source": "Himalayas",
-   "title": "Live Operations Manager",
-   "company": "Yodo1",
-   "url": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
-   "location": "",
-   "desc": " \ud83c\udf0d Work From Anywhere \ud83c\udf0d    You will: Join the live ops team behind Transformers: Earth Wars, a 10M+ downloads build-and-battle mobile game played by millions of players worldwide. You'll help drive revenue and engagement through the ideation and execution of bundles, in-game events, and seasonal cam",
-   "direct": false,
-   "eligibility": "confirmed",
-   "evidence": [
-    "Description: \ud83c\udf0d Work From Anywhere \ud83c\udf0d You will: Join the"
-   ],
-   "conflict": false,
-   "open": true,
-   "also_on": [],
-   "score": 2,
-   "salary_hint": false,
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-10"
   },
   {
    "source": "Jobicy",
@@ -586,24 +627,65 @@
    "first_seen": "2026-12-19"
   },
   {
-   "source": "Himalayas",
-   "title": "Executive Assistant to the Founder \u2013 Operations & Outreach",
-   "company": "Luudo LLC",
-   "url": "https://himalayas.app/companies/luudo-llc/jobs/executive-assistant-to-the-founder-operations-outreach?utm_source=api",
-   "location": "",
-   "desc": " Luudo LLC | Remote from Latin America or the Philippines | USD $4\u2013$6 per hour | 20\u201340 hours per week | Monday\u2013Friday  I\u2019m Nazeer, founder of Luudo, a Florida software and marketing company. I\u2019m looking for a resourceful generalist to work directly with me across multiple businesses and projects. I\u2019",
+   "source": "Jobicy",
+   "title": "Executive Assistant",
+   "company": "Ping Identity",
+   "url": "https://jobicy.com/jobs/174180-executive-assistant",
+   "location": "Australia",
+   "desc": "  About  Ping Identity :   \n At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to ",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Description: Luudo LLC | Remote from Latin America or the Philippines | USD"
+    "Location lists only: Australia"
    ],
    "conflict": false,
    "open": false,
    "also_on": [],
    "score": -3,
    "salary_hint": false,
-   "posted": "2026-12-31",
-   "first_seen": "2026-12-31"
+   "posted": "2027-01-01",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Business Operations Associate",
+   "company": "BJAK",
+   "url": "https://jobicy.com/jobs/174106-business-operations-associate-4",
+   "location": "Singapore",
+   "desc": "  About  BJAK   \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. \n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. T",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Description: but candidates must be based in Singapore . We are hiring specifically for this market, so applica",
+    "Location lists only: Singapore"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2027-01-01",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "source": "Jobicy",
+   "title": "Chief of Staff",
+   "company": "BJAK",
+   "url": "https://jobicy.com/jobs/174104-chief-of-staff-3",
+   "location": "Thailand",
+   "desc": "  About  BJAK   \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. \n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. T",
+   "direct": false,
+   "eligibility": "excluded",
+   "evidence": [
+    "Location lists only: Thailand"
+   ],
+   "conflict": false,
+   "open": false,
+   "also_on": [],
+   "score": -3,
+   "salary_hint": false,
+   "posted": "2027-01-01",
+   "first_seen": "2027-01-01"
   },
   {
    "source": "Jobicy",
@@ -627,11 +709,11 @@
   },
   {
    "source": "Jobicy",
-   "title": "Operations Coordinator",
-   "company": "Upchurch",
-   "url": "https://jobicy.com/jobs/173747-operations-coordinator",
+   "title": "Regulatory Operations Coordinator",
+   "company": "Inizio Evoke",
+   "url": "https://jobicy.com/jobs/174019-regulatory-operations-coordinator",
    "location": "USA",
-   "desc": "  Company Overview  \n  Upchurch  is a  rapidly growing , full-service building engineering company providing  mechanical, plumbing, HVAC, and electrical services  across the southeastern United States.  Founded in 1970  and headquartered in Horn Lake, MS, Upchurch has grown through both  organic exp",
+   "desc": "\n This is a remote role working East Coast hours. \n  About  Inizio Evoke   \n In the journey of life, your career should make a difference. \n We believe everyone has a purpose at Evoke, and it's everyone's role to make health more human\u2122. When you join Evoke, you become part of a dynamic global healt",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
@@ -643,19 +725,19 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-31",
-   "first_seen": "2026-12-31"
+   "first_seen": "2027-01-01"
   },
   {
    "source": "Jobicy",
-   "title": "Senior Project Manager - Product & Tech",
-   "company": "Convera",
-   "url": "https://jobicy.com/jobs/173736-senior-project-manager-product-tech",
-   "location": "Canada",
-   "desc": "  About the Role   \n The Senior Project Manager is responsible for driving execution of high-priority Product and Technology initiatives that span multiple teams, stakeholders, and business functions. Acting as a trusted delivery partner to Product, Engineering, and Technology leaders, this role bri",
+   "title": "Operations Coordinator",
+   "company": "Upchurch",
+   "url": "https://jobicy.com/jobs/173747-operations-coordinator",
+   "location": "USA",
+   "desc": "  Company Overview  \n  Upchurch  is a  rapidly growing , full-service building engineering company providing  mechanical, plumbing, HVAC, and electrical services  across the southeastern United States.  Founded in 1970  and headquartered in Horn Lake, MS, Upchurch has grown through both  organic exp",
    "direct": false,
    "eligibility": "excluded",
    "evidence": [
-    "Location lists only: Canada"
+    "Location lists only: USA"
    ],
    "conflict": false,
    "open": false,
@@ -784,26 +866,6 @@
    "salary_hint": false,
    "posted": "2026-12-26",
    "first_seen": "2026-12-27"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Renewal Operations Manager",
-   "company": "Zoom",
-   "url": "https://weworkremotely.com/remote-jobs/zoom-renewal-operations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  Remote  (US)\n \n\n   What You Can Expect      This role is the operational backbone of Zoom\u2019s Renewals function, responsible for transforming how the business forecasts, interprets, and acts on renewal and churn performance across a global, multi-geo post-sales organization. You",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-23",
-   "first_seen": "2026-12-24"
   },
   {
    "source": "WeWorkRemotely",
@@ -943,26 +1005,6 @@
    "score": -3,
    "salary_hint": false,
    "posted": "2026-12-02",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Project Coordinator",
-   "company": "Anovia",
-   "url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "location": "Asia Only",
-   "desc": " \n\n \n   Headquarters:  India\n \n\n Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge processes, as well as technical suppo",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Asia Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-01",
    "first_seen": "2026-12-05"
   }
  ]
