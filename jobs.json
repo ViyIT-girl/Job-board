@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2027-01-01T14:03:12.206626+00:00",
+ "updated": "2027-01-02T12:43:45.201500+00:00",
  "unrecognised_urls": [],
  "sources": {
   "Remotive": {
@@ -11,7 +11,7 @@
   },
   "Arbeitnow": {
    "status": "ok",
-   "raw": 16,
+   "raw": 15,
    "errors": [],
    "invalid": 0
   },
@@ -23,7 +23,7 @@
   },
   "Greenhouse": {
    "status": "partial",
-   "raw": 687,
+   "raw": 685,
    "errors": [
     "404"
    ],
@@ -52,7 +52,7 @@
   },
   "WeWorkRemotely": {
    "status": "ok",
-   "raw": 424,
+   "raw": 400,
    "errors": [],
    "invalid": 0
   },
@@ -64,7 +64,7 @@
   },
   "Jobicy": {
    "status": "ok",
-   "raw": 187,
+   "raw": 194,
    "errors": [],
    "invalid": 0
   },
@@ -76,7 +76,7 @@
   },
   "WorkingNomads": {
    "status": "ok",
-   "raw": 35,
+   "raw": 34,
    "errors": [],
    "invalid": 0
   },
@@ -118,8 +118,8 @@
   }
  },
  "stats": {
-  "raw": 2229,
-  "kept": 44
+  "raw": 2208,
+  "kept": 39
  },
  "jobs": [
   {
@@ -448,45 +448,6 @@
    "first_seen": "2026-12-09"
   },
   {
-   "source": "Greenhouse",
-   "title": "Project Manager - India",
-   "company": "alpaca",
-   "url": "https://job-boards.greenhouse.io/alpaca/jobs/6277380004",
-   "location": "Remote - India",
-   "desc": " div class= content-intro   p  strong Who We Are: /strong  /p \n p  strong Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure nbsp; /strong for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more. br  br Amongst our subsidiaries, Alpaca is a licensed f",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Remote - India",
-    "Title suggests a region: Project Manager - India"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": true,
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Himalayas",
-   "title": "Senior Executive Assistant",
-   "company": "International Youth Federation",
-   "url": "https://himalayas.app/companies/international-youth-federation/jobs/senior-executive-assistant?utm_source=api",
-   "location": "",
-   "desc": " Position title: Senior Executive Assistant to Secretary-General  Location: Worldwide  Category: FTA International  Level: S5  Duration: 4 Years  Supervisor/Report to: Secretary-General  Job type: volunteer Service (VS) Part-Time  Deadline:  30 April 2022   The  International Youth Federation  is an",
-   "direct": false,
-   "eligibility": "verify",
-   "evidence": [],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": 0,
-   "salary_hint": false,
-   "posted": "2026-12-02",
-   "first_seen": "2026-11-20"
-  },
-  {
    "source": "Lever",
    "title": "Bilingual Customer Service & Administrative Coordinator",
    "company": "assist-world",
@@ -567,26 +528,6 @@
    "first_seen": "2026-12-08"
   },
   {
-   "source": "Lever",
-   "title": "Virtual Administrative Assistant",
-   "company": "assist-world",
-   "url": "https://jobs.lever.co/assist-world/9155a543-3e43-47d1-9852-3268553b5942",
-   "location": "Philippines",
-   "desc": "Company Overview\n\u00a0\nThis is a consulting practice in Maine, founded by Marjorie Hunt, a nurse practitioner who specializes in geriatrics and dementia. The practice is consultative, not clinical, and guides families and clients through the complex, nuanced world of dementia care. It's a new kind of bu",
-   "direct": true,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: Philippines"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -1,
-   "salary_hint": false,
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-08"
-  },
-  {
    "source": "Jobicy",
    "title": "Creative Operations Manager",
    "company": "Phantom",
@@ -637,27 +578,6 @@
    "eligibility": "excluded",
    "evidence": [
     "Location lists only: Australia"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2027-01-01",
-   "first_seen": "2027-01-01"
-  },
-  {
-   "source": "Jobicy",
-   "title": "Business Operations Associate",
-   "company": "BJAK",
-   "url": "https://jobicy.com/jobs/174106-business-operations-associate-4",
-   "location": "Singapore",
-   "desc": "  About  BJAK   \n The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. \n Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. T",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Description: but candidates must be based in Singapore . We are hiring specifically for this market, so applica",
-    "Location lists only: Singapore"
    ],
    "conflict": false,
    "open": false,
@@ -986,26 +906,6 @@
    "salary_hint": false,
    "posted": "2026-12-06",
    "first_seen": "2026-12-06"
-  },
-  {
-   "source": "WeWorkRemotely",
-   "title": "Senior Business Operations & Strategy Manager",
-   "company": "Tailscale",
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-senior-business-operations-strategy-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-   "location": "USA Only",
-   "desc": " \n\n \n   Headquarters:  United States\n      URL:   https://tailscale.com \n \n\n  Thank you for considering Tailscale. If this job description resonates with you, please apply.  Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs on",
-   "direct": false,
-   "eligibility": "excluded",
-   "evidence": [
-    "Location lists only: USA Only"
-   ],
-   "conflict": false,
-   "open": false,
-   "also_on": [],
-   "score": -3,
-   "salary_hint": false,
-   "posted": "2026-12-02",
-   "first_seen": "2026-12-05"
   }
  ]
 }

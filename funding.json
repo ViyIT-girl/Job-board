@@ -1,16 +1,7 @@
 {
  "schema": 1,
- "updated": "2027-01-01T14:03:56.416312+00:00",
+ "updated": "2027-01-02T12:44:41.533286+00:00",
  "companies": [
-  {
-   "company": "Vocals",
-   "stage": "Pre-Seed",
-   "amount": "$1.3M",
-   "date": "2027-01-01",
-   "headline": "Vocals Raises \u20ac1.3M Pre-Seed for Voice AI Copilot",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjdWY05iQ0xtOWNFeEU0dWZTM1J5T1JsRXBpbmI0OWlvbzlsS0hiMzItRldVbHNrWXpOTVF6b1drWG80Q3M5Nm5VS3pLRUJSWGlSSmpBRGJJTVZ5SnQtWklGcGcwZHNVaWRpNTVxTzZmNGUxSEZQNVVKcGREYU5yZ3FySmlpV2FPM19xaQ?oc=5",
-   "first_seen": "2027-01-01"
-  },
   {
    "company": "BrainCrew",
    "stage": "Series A",
@@ -18,6 +9,15 @@
    "date": "2027-01-01",
    "headline": "BrainCrew raises $1.88M Series A for enterprise AI agent platform",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTG9LOW90UDJpU1U1dXRieHNiazFtTUdTdUpZdG1mb2QwX3NHMVlVTEdsVVlrVDFDYVRwR0ZUQjZwdndfM3B3cXA0RFRqUEZKLXB4bVRKcmVsalhPbUxvd1g4bVlNS0ZUb1VQc3QtRDRnX3lNdTFmZzNObGpUbUFUcGtzZzB1MGJ5Tjl3TUlkamhfVDVqMEZ5SjJaMjg1cVE?oc=5",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "company": "Vocals",
+   "stage": "Early",
+   "amount": "$1.4M",
+   "date": "2026-12-31",
+   "headline": "Vocals raises $1.4 million to expand its voice AI copilot for technicians",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnlYdmx2ZjFESEZkeXhpWDc0UkRZOU5HVkJvY0RSbS1BeWctVGFzNWJpdlFieXo1Z3ZWN2tWZWo1eDB3SE0zMHo3XzBrZFZCMjNHMjRyOG1BSm1wamR4dEdKeS1wSFV1aUY0MmJlaE5yMWRMWG9zQk11ZncyT3dEYlpVWGsyX1hRaG1lVlFVQlk?oc=5",
    "first_seen": "2027-01-01"
   },
   {
@@ -37,15 +37,6 @@
    "headline": "Dvar AI raises $6M pre-seed to build AI deployment tools",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcm1aNG1POVhqZkphSVAydEpvVkdyVWF2NzdCdUpEZktNSkxlcWQzTk42cGlQQ3RaYm9jTUlDdXdxZnBrSzJXajB4bDNNc2FKcWRJdHBUOE94RVN6cjNaVzhPd3Bwb3lGeFFsdDc3amt6WlNkOE5fUG82ZG11Z0hYUWptemVtUG5rYlhoVDhVZ2U5Ym8?oc=5",
    "first_seen": "2026-12-31"
-  },
-  {
-   "company": "DALPHA",
-   "stage": "Series A",
-   "amount": "$35M",
-   "date": "2026-12-31",
-   "headline": "DALPHA Raises $35M in Series A Funding to Develop AI That Predicts Human Behavior",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXBvU0Q4V2xCQnBqcm1fOW9MOGM0VElFQ2dYRGdoMERPckhjLVVJcDI1QkVIRkFjVjBLRmdvaGdnWVNsSjVjVUZDd0ZNRFB2Z293YUpYbHVaUDRybTB0MW5IWGdSTkNqdG9xdkNoTzFEOHM3SGxHdGtSLWdtNzhydjNwdHctVmdfN3JiTGdBVEtqa1FVUTNJMWgzc2ZSTVpvMVMxTXZ2d2txc1lJcGtncG1rSW1BYUQ5VVE?oc=5",
-   "first_seen": "2026-12-21"
   },
   {
    "company": "Forward deployed AI startup AuxoAI",
@@ -73,15 +64,6 @@
    "headline": "GoDutch raises \u20ac12m Series A to build payment rail and win DNB licence",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeTR6U0VWMUF2QnNtTndjMFo1aldUdjR5TGZiVk9SRzNjcEVHdDg1em9aY1hESXhXRGFlVVJGQUMwS1gxVXBKV05UZlg4TkxIWnd2akZRVVhKNWlqZm5zUzZqRGJTWUxNUTNlbkFQUzhKTWNRRmx4N1ctZWdFSHhnOUZfQkxEeVlWaldsM2k5TzZ3STJneVNuSXRYVHFYLTRNUEtUUjJn?oc=5",
    "first_seen": "2026-12-30"
-  },
-  {
-   "company": "Brazilian fintech IKKB",
-   "stage": "Seed",
-   "amount": "$3M",
-   "date": "2026-12-30",
-   "headline": "Brazilian fintech IKKB raises $3mn in Canary-led seed round",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeUxVWm5HczVZQThpM2lTeEVLYkswUFNYMEh2a0hIWkRxUS1hdGsyaXV0Z3dROW1ZdjNEektWaWJCLV9TdlBEQjd2cDk4RmxEckp4aW5ucnR0amU4YmlYekFmQl9DSWdUd3Ffd0lZcnZTcldjMlFzZ2d0LUVSNmJwVXQzMklfYmw0MFFOUktwS2g2X1BWOWI3S2p3?oc=5",
-   "first_seen": "2026-12-31"
   },
   {
    "company": "Rerun",
@@ -192,15 +174,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "company": "Ant Group-Backed Robbyant",
-   "stage": "Series A",
-   "amount": "$840M",
-   "date": "2026-12-29",
-   "headline": "Ant Group-Backed Robbyant Raises $840 Million in Series A Funding to Advance Embodied AI Technology",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXI3QkY1ZXpBUjhWU3kyZ19Ga2NiTWNObnIzS2QyWGo3ZU52WnQ4T05NajhIbGtyYTE0NmZ0N0puaGlIbmowYWVHYnZsNG0zSUtrNkU4ZnhWSVdfWkRnSWhmdlRIRWVfX1JKdzhValVjZmZTbjZMQkZNdnVWYUZIcGxzQkNtZTBOQTFzbVZXSTE1S0xpN3p6dFByN1RFdmRhblZvYkFUY1M3SW1Ka1dHeDFuM1hpYXYxaW1fYl9BQjAzUU55TEpSZ2R5QjBsTlowQXVOOVln?oc=5",
-   "first_seen": "2026-12-30"
-  },
-  {
    "company": "Chinese robot AI startup Robbyant",
    "stage": "Series A",
    "amount": "$840M",
@@ -219,22 +192,13 @@
    "first_seen": "2026-12-29"
   },
   {
-   "company": "Robbyant",
-   "stage": "Series A",
-   "amount": "$898M",
-   "date": "2026-12-29",
-   "headline": "Robbyant Raises $898 Million Series A To Advance Robotics With Robot AI Models",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JQW93NmFTcXFUVjZ6ZHU2b0d2Z1BDZlJvMXdycjNxWjZsWjQ2dUMxTkJjSE42bHJXbUxmckJqMkJ5ZTROVGQ3bV9vYmRPMEZZNF9FMTdfYWgxSHNpOUNLU0s1UkF3UjNLcE1aYkZWLW5qZllXbWRRSERR0gF6QVVfeXFMT0lBb3c2YVNxcVRWNnpkdTZvR3ZnUENmUm8xd3JyM3FaNmxaNDZ1QzFOQmNITjZscldtTGZyQmoyQnllNE5UZDdtX29iZE8wRlk0X0UxN19haDFIc2k5Q0tTSzVSQXdSM0twTVpiRlYtbmpmWVdtZFFIRFE?oc=5",
-   "first_seen": "2026-12-29"
-  },
-  {
-   "company": "Chinese AI company RobbyAnt",
+   "company": "Ant Group-Backed Robbyant",
    "stage": "Series A",
    "amount": "$840M",
    "date": "2026-12-29",
-   "headline": "Chinese AI company RobbyAnt raises $840 million in Series A round \u2014 Channel NewsAsia",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmNabE50UW8ySm1Oek16YVc1ZHZkc25peGJ1VGJPVVJGdVJpUGE3MVI3c2dCNjJGYnNLSTA5WXFhaDQ1S19pcVRFQmVudWIxLWNiTjA1REI0UHFDQVpmVHFMc0tieXNKNmRTQU15T1lpcFNkVGVzWUFya3JJOG4xMXlidGQwZGE2RWl4b1RHSS1DZnRQdUNfZTJoVFhOaFVrQjc3OW9YbEZMMU9yZVBYbXZ1bThNa2R1czYyX2tLc2VHa0U?oc=5",
-   "first_seen": "2026-12-29"
+   "headline": "Ant Group-Backed Robbyant Raises $840 Million in Series A Funding to Advance Embodied AI Technology",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXI3QkY1ZXpBUjhWU3kyZ19Ga2NiTWNObnIzS2QyWGo3ZU52WnQ4T05NajhIbGtyYTE0NmZ0N0puaGlIbmowYWVHYnZsNG0zSUtrNkU4ZnhWSVdfWkRnSWhmdlRIRWVfX1JKdzhValVjZmZTbjZMQkZNdnVWYUZIcGxzQkNtZTBOQTFzbVZXSTE1S0xpN3p6dFByN1RFdmRhblZvYkFUY1M3SW1Ka1dHeDFuM1hpYXYxaW1fYl9BQjAzUU55TEpSZ2R5QjBsTlowQXVOOVln?oc=5",
+   "first_seen": "2026-12-30"
   },
   {
    "company": "Papaya",
@@ -244,6 +208,15 @@
    "headline": "Papaya raises $3M pre-Series A for restaurant software, The SaaS News reports",
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5yWTBuMlRPWDY5OVpKNzhsLWZxUWRMZmd0aXloQlBjaDlZZkxIQTFncGdhVWFCcTF3U0lkNENJRXhXeTBY?oc=5",
    "first_seen": "2026-12-30"
+  },
+  {
+   "company": "Chinese AI company RobbyAnt",
+   "stage": "Series A",
+   "amount": "$840M",
+   "date": "2026-12-29",
+   "headline": "Chinese AI company RobbyAnt raises $840 million in Series A round \u2014 Channel NewsAsia",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmNabE50UW8ySm1Oek16YVc1ZHZkc25peGJ1VGJPVVJGdVJpUGE3MVI3c2dCNjJGYnNLSTA5WXFhaDQ1S19pcVRFQmVudWIxLWNiTjA1REI0UHFDQVpmVHFMc0tieXNKNmRTQU15T1lpcFNkVGVzWUFya3JJOG4xMXlidGQwZGE2RWl4b1RHSS1DZnRQdUNfZTJoVFhOaFVrQjc3OW9YbEZMMU9yZVBYbXZ1bThNa2R1czYyX2tLc2VHa0U?oc=5",
+   "first_seen": "2026-12-29"
   },
   {
    "company": "Aniai",
@@ -300,24 +273,6 @@
    "first_seen": "2027-01-01"
   },
   {
-   "company": "China's Robbyant",
-   "stage": "Series A",
-   "amount": "$840M",
-   "date": "2026-12-28",
-   "headline": "China's Robbyant Raises $840 Million in Series A to Develop Robot AI",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEJONGdhel9SUzYxdU5EMURHcXB4OE8wdG9uSmhmem5hbUdCTkw4cWJZdk1WM0lOd1JjYnUyenEtZjJ4NzZNNmZwTXpNR1djalhvWWU1aFZoUjhnMUhDeEFndjkwTm5UVTZTcnJOMmZITDZMWnVkSFZCNklqWnNuMnowOHdyRWk1WHowdUVwSWhZMXAyYTNrQzE5Vjc1dm5BXzRiZTcxN3BwQmVIRnlmcjlwSUc1aWU3ZjZjb1gwY1Y?oc=5",
-   "first_seen": "2026-12-29"
-  },
-  {
-   "company": "Tradomate",
-   "stage": "Seed",
-   "amount": "$2.5M",
-   "date": "2026-12-28",
-   "headline": "Tradomate Raises $2.5 Million Seed Funding Led by Roots Ventures to Expand Stockbroking Platform",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRnU3dDVucmVJUHg0VmpTWmxGM1FJQWxLWkVmMnE2LWdOaklZUWZOVDd5eVpuaV9UQms1TDhhclNRR3pTQnQtdkxLVkxTdmp5Nl92QnhMbVVoMTEwY3dTa2hyUHRvTUJzcXYyWFZCal9UR2pJUHk3TXlkTG04ZUhZRnJmRmhBNGd3Rm5BeFdrakNKY0ZNaHhRZ1FhdVpwMzhoN0xWUGQ0RTRnZ3pkRWR6czJJcXVMU181N2MxVVNKYUtyZTl5SF9hX0FNWTJ2NXVEeWc?oc=5",
-   "first_seen": "2026-12-28"
-  },
-  {
    "company": "Desert Ant Labs",
    "stage": "Early",
    "amount": "$21M",
@@ -336,13 +291,13 @@
    "first_seen": "2026-12-27"
   },
   {
-   "company": "AI Recorder Maker Plaud",
-   "stage": "Series A",
-   "amount": "$73M",
+   "company": "AI startup Petrichor",
+   "stage": "Pre-Seed",
+   "amount": "$2.6M",
    "date": "2026-12-25",
-   "headline": "AI Recorder Maker Plaud Raises $73M in Series A Funding",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YbmIydFkzZmROV2dENWRlTUxrT3Y3bUgzXzBGbnFseDFCS2pxSHNIWlZIaXBCLS1UUWl1bUlVd0VYV014QlVFOEU2Ulp2UjFvTWIw?oc=5",
-   "first_seen": "2026-12-25"
+   "headline": "AI startup Petrichor raised \u20ac2.6 mn in pre-seed funding",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ2ppeVRZTVloLWEydG5ZNmt1X2hRY0x5Z1ZzQUZpTFc4TmxVRUw0NUltSTRheEdqdlI0bVVYT3BvR3h1Z1pjbmd0NjVwN0FaUFE2MGw4X0VYa3NwMktwT3pIT1FHX0c4MkYxTDQ1NlBjRzNOMFowUGtPMWtZOTkwV0Vnc1pzaldjVlE?oc=5",
+   "first_seen": "2026-12-23"
   },
   {
    "company": "Japan's H2",
@@ -354,13 +309,13 @@
    "first_seen": "2026-12-25"
   },
   {
-   "company": "TypeSafe AI",
+   "company": "AI Recorder Maker Plaud",
    "stage": "Series A",
-   "amount": "$870M",
+   "amount": "$73M",
    "date": "2026-12-25",
-   "headline": "TypeSafe AI raises $870 million Series A funding",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR21tM1BwdGkzN0V5YmNmaDEzVFkzY20yTzBQVjRQT2FqbTEwODA4MVBSN1g1UW1ZVWdrYlBMcFVfRTVPLWZiRDhDRXM3NDJscDZ5X0w3aE1WVzQzbXhTSzlnb0NtbUVVMU5XczUtR0hVbUd4X3RoV0FHenVHVFU2N2xuODRQdw?oc=5",
-   "first_seen": "2026-12-28"
+   "headline": "AI Recorder Maker Plaud Raises $73M in Series A Funding",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YbmIydFkzZmROV2dENWRlTUxrT3Y3bUgzXzBGbnFseDFCS2pxSHNIWlZIaXBCLS1UUWl1bUlVd0VYV014QlVFOEU2Ulp2UjFvTWIw?oc=5",
+   "first_seen": "2026-12-25"
   },
   {
    "company": "Quantivly",
@@ -405,15 +360,6 @@
    "date": "2026-12-22",
    "headline": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckpIZVVXQXpDWklMZi1ZNi1ZNU91UXVEUGxTOXVFdmY4QVZNTjBXVDE1VVNiOVM2MGYxUmpadWstaVVrTE1UbVAyMkRENnhQQVg1bXFjQVcxR24yaS1aUURXWGk1aTJpR0V5QzI4NnAtc2UtN0lFZzk5N196cUxvQzl0SEpsWkJfX3FxS3AtWjBuQ3pjbFlidUE5Yw?oc=5",
-   "first_seen": "2026-12-23"
-  },
-  {
-   "company": "AI startup Petrichor",
-   "stage": "Pre-Seed",
-   "amount": "$2.6M",
-   "date": "2026-12-22",
-   "headline": "AI startup Petrichor raises \u20ac2.6 million in record-breaking Western Balkan pre-Seed round - EU-Startups",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWFiZjdKM1I3cEFQU0Z6V1NjNDdpdlhseHhwRHAyTHZQR3Q2cURwX21XSHV1NF9NcTFSZDQ3cGhzSDYtTVdTRHJ5ZUNoeUowZEdwaGdkVHEwbE9zbVJNR1lEcGJ5clFPTVptZjg4NHdXV0RTOWw5SzJnTFRNOWV3WVluMEFPWEVqTTRiTEtPNHZlLVRVc3dNazF2bnI3Qjg0WHVmSlc5UHdxYmZfQnl4RjkzbEZEN2NWc0traDBNWGZMbEpXU0VrS05SY05SLUF6cDFZ?oc=5",
    "first_seen": "2026-12-23"
   },
   {
@@ -507,21 +453,21 @@
    "first_seen": "2026-12-26"
   },
   {
-   "company": "Soutag",
-   "stage": "Series A",
-   "amount": "$3.52M",
-   "date": "2026-12-21",
-   "headline": "Soutag raises $3.52M Series A for fuel-payment fintech in Brazil",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzd2V1E3cnpkMVJVZmJCTHB4ZnpnemJ6ZkVIaFFtX1NubEE1WjVsYjYwb2RZSTdQenI0VkRHUnZhU1hfcDE4aDlPV0w0Mk1GaFdlNXhsSVVzQ2RobExGNFlIUE1pZ2c2Qnhlc1V3TDBicUlsU0RkX1lkMTM2d0VDc2pVT1BGZVBfdk0tMFB1OWdyNmpjTXlsWHI5alhiZw?oc=5",
-   "first_seen": "2026-12-22"
-  },
-  {
    "company": "Plaud",
    "stage": "Series A",
    "amount": "$73M",
    "date": "2026-12-21",
    "headline": "Plaud raises $73M series A to scale its AI note-taking hardware",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUVvSHF5X3luMnJjX2tGbEtCQ2syLWhLNTM2UDVJb19JZmVLamJ5LUJCa1VaTHNtX0JVdXdSc0c0eGZrRFgxbWQxLU5XMDFobEkwYjZ2MlFKTm5HRGYtQkpwWEtfZFJnRzdxNGtPMVVmVXpJYVdEODlRVXdyTlEtOG1EcUN5X1hXVEZfRjBsUVZDdXBpT1RISjh6Wnk?oc=5",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "company": "DALPHA",
+   "stage": "Series A",
+   "amount": "$35M",
+   "date": "2026-12-21",
+   "headline": "DALPHA Raises $35 Million in Series A Funding to Develop AI That Predicts Human Behavior",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQUREa051TTZMLWxfSDU1ZDZ2bEl0eE9Ya0dIU2t6VWJUQ0VPSElaN3U4eFhHT3BHZ3BWTk1zMkdlbnFCUjZkTHpYMnhwWHJKZ291aEJfTDVGSDVRbGthdWxKTk1wbFRXM2pIREkyb2VEc0ROMjhsSXBsb3Z6TjgtZ2lwa29LVzJXY0tkMm82YjVZRjliNFlSV1pzSTlLR3ZsdEhKN2hVNWNDM2lNZzVzVENBTTJaR3p1NGRPWmJTbVc4R0xjYy1kTEZzb1VOLTMyMXNUVm9BX0c5dXM?oc=5",
    "first_seen": "2026-12-21"
   },
   {
